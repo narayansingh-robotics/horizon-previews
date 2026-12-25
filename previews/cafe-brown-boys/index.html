@@ -1,81 +1,787 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cafe Brown Boys — HUDA Market, Gurugram</title><meta name="description" content="Cafe Brown Boys, HUDA Market, Gurugram. The HUDA Market café students swear by — burgers, momos, pasta and cold coffee.">
-<style>:root{--ac:#ff8a3d}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{background:#0a0a0b;color:#f5f1e8;font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
-.sans{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:linear-gradient(#000c,#0000)}
-.logo{font-size:15px;letter-spacing:.35em;font-weight:700}.logo b{color:var(--ac)}
-nav a{color:#f5f1e8;text-decoration:none;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-left:26px}
-.btn{display:inline-block;background:var(--ac);color:#111;padding:16px 34px;border-radius:999px;text-decoration:none;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;transition:.3s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 14px 34px #000a}
-.btn.ghost{background:transparent;color:#fff;border:1px solid #ffffff88}
-.hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;padding:0 5vw 9vh;overflow:hidden}
-.hero img.bg{position:absolute;inset:0;width:100%;height:112%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
-.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0007,#0002 40%,#0a0a0b 96%)}
-.hero .in{position:relative;z-index:2;max-width:900px}
-.eyebrow{letter-spacing:.4em;text-transform:uppercase;font-size:12px;color:var(--ac);margin-bottom:18px}
-h1{font-size:clamp(44px,9vw,104px);line-height:.98;font-weight:800;letter-spacing:-.01em}
-h1 em{color:var(--ac);font-style:italic}
-.sub{font-size:clamp(16px,2.4vw,21px);opacity:.88;margin:22px 0 32px;max-width:620px;line-height:1.55}
-.meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.chip{border:1px solid #ffffff44;border-radius:999px;padding:9px 18px;font-size:13px;background:#0006}
-.marquee{overflow:hidden;border-block:1px solid #ffffff22;padding:16px 0;white-space:nowrap}
-.marquee div{display:inline-block;animation:mq 26s linear infinite;font-size:15px;letter-spacing:.35em;text-transform:uppercase;color:#ffffffbb}
-@keyframes mq{to{transform:translateX(-50%)}}
-section{padding:11vh 5vw}
-h2{font-size:clamp(32px,5.5vw,58px);line-height:1.05;margin-bottom:14px}h2 em{color:var(--ac);font-style:italic}
-.lead{opacity:.8;max-width:640px;line-height:1.65;margin-bottom:48px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
-.card{border-radius:20px;overflow:hidden;background:#141416;border:1px solid #ffffff18;transition:.35s}
-.card:hover{transform:translateY(-8px);border-color:var(--ac)}
-.card img{width:100%;height:210px;object-fit:cover;display:block}
-.card .p{padding:24px}.card h3{font-size:22px;margin-bottom:8px}.card p{opacity:.78;line-height:1.6;font-size:15px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
-.split img{width:100%;height:520px;object-fit:cover;border-radius:24px}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.gal img{width:100%;height:280px;object-fit:cover;border-radius:18px;transition:.4s}
-.gal img:hover{transform:scale(1.03)}
-.book{background:linear-gradient(135deg,#17171a,#101012);border:1px solid #ffffff1e;border-radius:28px;padding:6vh 5vw;display:grid;grid-template-columns:1.1fr .9fr;gap:5vw}
-input,select{width:100%;padding:16px;border-radius:12px;border:1px solid #ffffff2a;background:#0d0d0f;color:#fff;margin-bottom:14px;font-size:15px}
-footer{padding:60px 5vw;border-top:1px solid #ffffff1c;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;opacity:.85;font-size:14px;line-height:1.8}
-.wa{position:fixed;right:20px;bottom:20px;z-index:60;background:#25d366;color:#fff;padding:15px 24px;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 12px 30px #0009}
-.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
-@media(max-width:760px){.split,.book{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal img{height:180px}nav a:not(.btn){display:none}.split img{height:340px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style></head><body class="sans">
-<nav><div class="logo">BROWN BOYS <b>✦</b></div><div><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a class="btn" style="padding:11px 22px" href="https://wa.me/918950030283?text=Hello%20Cafe%20Brown%20Boys,%20I%20want%20to%20enquire.">Order on WhatsApp</a></div></nav>
-<header class="hero"><img class="bg" src="https://narayansingh-robotics.github.io/smash-burger-website/assets/hero-burger.webp" srcset="https://narayansingh-robotics.github.io/smash-burger-website/assets/hero-burger.webp 800w, https://narayansingh-robotics.github.io/smash-burger-website/assets/hero-burger.webp 1600w" alt="Cafe Brown Boys (sample photo)">
-<div class="in"><div class="eyebrow">Cafe Brown Boys · HUDA Market, Gurugram</div><h1 style="font-family:Georgia,serif">Burgers. Momos. <em>Repeat.</em></h1>
-<p class="sub">The HUDA Market café students swear by — burgers, momos, pasta and cold coffee.</p><a class="btn" href="#book">Order on WhatsApp</a> <a class="btn ghost" href="#services">Explore</a>
-<div class="meta"><span class="chip">★ HUDA Market · near PG College</span><span class="chip">🕐 10 AM – 11 PM</span><span class="chip">📍 HUDA Market, Gurugram</span></div></div></header>
-<div class="marquee"><div>CAFE BROWN BOYS &nbsp;✦&nbsp; HUDA MARKET, GURUGRAM &nbsp;✦&nbsp; BURGERS &nbsp;✦&nbsp; MOMOS &nbsp;✦&nbsp; PASTA &nbsp;✦&nbsp; COLD COFFEE &nbsp;✦&nbsp; CAFE BROWN BOYS &nbsp;✦&nbsp; HUDA MARKET, GURUGRAM &nbsp;✦&nbsp; BURGERS &nbsp;✦&nbsp; MOMOS &nbsp;✦&nbsp; PASTA &nbsp;✦&nbsp; COLD COFFEE &nbsp;✦&nbsp; </div></div>
-<section id="services"><div class="eyebrow">What we do</div><h2 style="font-family:Georgia,serif">Services, <em>done properly.</em></h2>
-<p class="lead">Everything below is a preview layout with sample photos — your real services, photos and prices will be added in the final website.</p>
-<div class="grid"><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/smash-burger-website/assets/cheese-melt.webp" alt="Burgers"><div class="p"><h3>Burgers</h3><p>Loaded, juicy and made fresh on order.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/smash-burger-website/assets/beef-ball.webp" alt="Momos"><div class="p"><h3>Momos</h3><p>Steamed and fried, with chutney that bites back.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/smash-burger-website/assets/smash-press.webp" alt="Pasta"><div class="p"><h3>Pasta</h3><p>Creamy, cheesy and generous — student portions, honest prices.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-08.webp" alt="Cold Coffee"><div class="p"><h3>Cold Coffee</h3><p>Thick, chilled and exactly what a lecture break needs.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-03.webp" alt="Sandwiches & Maggi"><div class="p"><h3>Sandwiches & Maggi</h3><p>The all-day comfort menu, done fresh.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-05.webp" alt="Shakes & Coolers"><div class="p"><h3>Shakes & Coolers</h3><p>Sweet endings and summer saviours.</p></div></article></div></section>
-<section><div class="split"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/smash-burger-website/assets/cheese-melt.webp" alt="Cafe Brown Boys (sample photo)">
-<div class="rv"><div class="eyebrow">The experience</div><h2 style="font-family:Georgia,serif">Small café. Big flavours.</h2>
-<p class="lead">Sample photos shown — your real café photos will replace these in the final website.</p><a class="btn" href="https://wa.me/918950030283?text=Hello%20Cafe%20Brown%20Boys,%20I%20want%20to%20enquire.">Chat on WhatsApp</a></div></div></section>
-<section id="gallery"><div class="eyebrow">Gallery</div><h2 style="font-family:Georgia,serif">A look <em>inside.</em></h2>
-<p class="lead">Sample photos — replaced with your real photos in the final website.</p><div class="gal"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/smash-burger-website/assets/cheese-melt.webp" alt="Cafe Brown Boys photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/smash-burger-website/assets/beef-ball.webp" alt="Cafe Brown Boys photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/smash-burger-website/assets/smash-press.webp" alt="Cafe Brown Boys photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-02.webp" alt="Cafe Brown Boys photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-04.webp" alt="Cafe Brown Boys photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-06.webp" alt="Cafe Brown Boys photo (sample)"></div></section>
-<section id="book"><div class="book"><div class="rv"><div class="eyebrow">Table / order enquiry</div>
-<h2 style="font-family:Georgia,serif">Book in <em>one tap.</em></h2>
-<p class="lead">Pick a service, tap the button — it opens WhatsApp with your booking already written. No calls, no waiting.</p>
-<p class="lead">🕐 10 AM – 11 PM<br>📍 Shop 15, HUDA Market, near PG College, Gurugram</p></div>
-<form class="rv" onsubmit="book(event)"><input id="bn" placeholder="Your name" autocomplete="name">
-<select id="bs"><option>Burgers</option><option>Momos</option><option>Pasta</option><option>Cold Coffee</option><option>Sandwiches & Maggi</option><option>Shakes & Coolers</option></select><input id="bd" type="date"><button class="btn" style="border:0;cursor:pointer;width:100%">Order on WhatsApp →</button></form></div></section>
-<section id="visit" style="padding-top:0"><div class="eyebrow">Visit us</div><h2 style="font-family:Georgia,serif">Find <em>Cafe Brown Boys.</em></h2>
-<p class="lead">Shop 15, HUDA Market, near PG College, Gurugram<br>🕐 10 AM – 11 PM</p>
-<a class="btn ghost" target="_blank" href="https://www.google.com/maps/search/Cafe+Brown+Boys+Shop+15,+HUDA+Market,+near+PG+College,+Gurugram">Get directions →</a></section>
-<footer><div><b style="color:#fff">Cafe Brown Boys</b><br>Shop 15, HUDA Market, near PG College, Gurugram<br>10 AM – 11 PM</div>
-<div>Preview concept by <a style="color:var(--ac)" href="https://horizonmarketinsights.com">Horizon Web Studio</a><br>horizonmarketinsights.com · WhatsApp 9211226933</div></footer>
-<a class="wa" href="https://wa.me/918950030283?text=Hello%20Cafe%20Brown%20Boys,%20I%20want%20to%20enquire.">💬 WhatsApp</a>
-<script>const SHOP="Cafe Brown Boys",PHONE="918950030283";
-const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-addEventListener('scroll',()=>{const h=document.querySelector('.hero img.bg');if(h&&scrollY<innerHeight)h.style.translate='0 '+(scrollY*.18)+'px'},{passive:true});
-function book(e){e.preventDefault();const n=document.getElementById('bn').value||'there',s=document.getElementById('bs').value,d=document.getElementById('bd').value;
-const msg=encodeURIComponent(`Hello ${SHOP}, I am ${n}. I want to book: ${s}${d?' on '+d:''}. Please confirm.`);
-window.open(PHONE?`https://wa.me/${PHONE}?text=${msg}`:`https://wa.me/?text=${msg}`,'_blank')}
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Brown Boys — Burgers, Momos, Pasta &amp; Cold Coffee | HUDA Market, Gurugram</title>
+<meta name="description" content="Preview concept for Cafe Brown Boys, Shop 15 HUDA Market near PG College, Gurugram. Burgers, momos, pasta and cold coffee, 10 AM – 11 PM. Order on WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Archivo:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ============ TOKENS — SMASH dark chapter × KAAFI cream editorial ============ */
+:root{
+  --bg:#0a0705; --panel:#140d08; --ink:#f6efe2; --muted:#b8a893;
+  --cream:#f6efe2; --ivory:#fbf7ee; --paper:#fffdf8;
+  --espresso:#2b1a10; --coffee:#5a3a20; --faint:#a68f74;
+  --amber:#ffb400; --caramel:#b4702a; --red:#ff4a2e;
+  --line:rgba(246,239,226,.16); --line-d:rgba(43,26,16,.16);
+  --cond:'Oswald',sans-serif; --serif:'Cormorant Garamond',serif;
+  --body:'Archivo',sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --wrap:min(1280px,92vw);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--amber);color:#140c00}
+.wrap{width:var(--wrap);margin:0 auto}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.mono b{color:var(--amber);font-weight:700}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--caramel)}
+.eyebrow b{color:var(--amber)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--caramel),var(--amber));z-index:200}
+
+/* ============ NAV (SMASH HUD bar) ============ */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+nav.scrolled{background:rgba(10,7,5,.88);border-color:var(--line);backdrop-filter:blur(14px)}
+.nav-in{width:var(--wrap);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.logo{font-family:var(--cond);font-weight:700;font-size:22px;letter-spacing:.06em;text-transform:uppercase;line-height:1}
+.logo span{color:var(--amber)}
+.logo small{display:block;font-family:var(--mono);font-weight:400;font-size:8.5px;letter-spacing:.34em;color:var(--muted);margin-top:4px}
+.navlinks{display:flex;gap:34px;font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+.navlinks a{padding:8px 2px;color:#e8dfcf;position:relative}
+.navlinks a::after{content:"";position:absolute;left:0;bottom:2px;height:2px;width:0;background:var(--amber);transition:width .3s}
+.navlinks a:hover::after,.navlinks a.active::after{width:100%}
+.nav-cta{display:inline-flex;align-items:center;gap:9px;background:var(--amber);color:#140c00;font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:15px;padding:11px 22px;border-radius:999px;min-height:46px;transition:transform .25s,box-shadow .25s}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,180,0,.35)}
+.burgerbtn{display:none;background:rgba(10,7,5,.55);border:1px solid var(--line);color:#fff;width:46px;height:46px;border-radius:10px;font-size:19px;cursor:pointer}
+.mobilemenu{position:fixed;inset:0;z-index:99;background:rgba(10,7,5,.97);display:none;flex-direction:column;justify-content:center;padding:90px 34px 40px}
+.mobilemenu.open{display:flex}
+.mobilemenu a{font-family:var(--cond);font-size:38px;font-weight:600;text-transform:uppercase;padding:10px 0;min-height:56px;display:flex;align-items:center;border-bottom:1px solid var(--line)}
+.mobilemenu a b{color:var(--amber);font-family:var(--mono);font-size:13px;margin-right:14px}
+
+/* ============ HERO — cinematic chapter, giant type over imagery ============ */
+.hero{position:relative;min-height:100svh;overflow:hidden;display:flex;flex-direction:column;background:#000}
+.hero-media{position:absolute;inset:-6% 0;will-change:transform}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 62%;animation:kenburns 22s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1) translateY(0)}to{transform:scale(1.12) translateY(-1.5%)}}
+.hero::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(95% 80% at 50% 42%,transparent 34%,rgba(5,3,1,.78) 100%),
+  linear-gradient(180deg,rgba(10,7,5,.62),transparent 24%,transparent 55%,rgba(10,7,5,.94) 96%)}
+.hero-glow{position:absolute;inset:auto -10% -30% -10%;height:60%;z-index:1;pointer-events:none;
+  background:radial-gradient(55% 70% at 50% 100%,rgba(255,150,0,.28),transparent 70%);animation:glowbreathe 5s ease-in-out infinite alternate}
+@keyframes glowbreathe{from{opacity:.55}to{opacity:1}}
+.hud{position:absolute;z-index:6;font-family:var(--mono);font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:#e8dfcf;text-shadow:0 2px 12px #000;line-height:1.9}
+.hud b{color:var(--amber)}
+.hud-tl{top:96px;left:4vw}.hud-tr{top:96px;right:4vw;text-align:right}
+.hud-bl{bottom:118px;left:4vw}.hud-br{bottom:118px;right:4vw;text-align:right}
+.hud .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#37d67a;margin-right:8px;animation:blink 1.8s infinite}
+.hud .dot.closed{background:var(--red)}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.hero-copy{position:relative;z-index:5;margin-top:auto;text-align:center;padding:0 4vw 7vh;width:100%}
+.hero-copy .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#e8dfcf;text-shadow:0 2px 14px #000}
+.hero-copy .kicker b{color:var(--amber)}
+h1{font-family:var(--cond);font-weight:700;text-transform:uppercase;line-height:.88;letter-spacing:.005em;margin-top:14px;text-shadow:0 18px 60px rgba(0,0,0,.85)}
+h1 .line{display:block;font-size:clamp(74px,15.5vw,228px)}
+h1 .outline{color:transparent;-webkit-text-stroke:2.5px var(--cream);text-shadow:none}
+h1 .amber{color:var(--amber)}
+.hero-serif{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(24px,3.4vw,40px);color:#fff3da;margin-top:10px;text-shadow:0 4px 24px #000}
+.hero-sub{max-width:560px;margin:16px auto 0;color:#e6dcc8;font-size:15.5px;line-height:1.65;text-shadow:0 2px 16px #000}
+.heroctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:15px 34px;border-radius:999px;
+  font-family:var(--cond);font-size:18px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:transform .25s,box-shadow .25s,background .25s,color .25s;cursor:pointer;border:0}
+.btn.primary{background:linear-gradient(90deg,var(--amber),#ffc61a);color:#140c00;box-shadow:0 14px 38px rgba(255,160,0,.38)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 20px 46px rgba(255,160,0,.5)}
+.btn.ghost{border:1.5px solid rgba(246,239,226,.65);color:#fff;background:rgba(10,7,5,.35)}
+.btn.ghost:hover{border-color:var(--amber);color:var(--amber)}
+.btn.wa{background:#1faa55;color:#fff;box-shadow:0 14px 36px rgba(31,170,85,.35)}
+.btn.wa:hover{transform:translateY(-2px)}
+.scrollhint{position:absolute;z-index:6;left:50%;bottom:22px;transform:translateX(-50%);font-family:var(--mono);font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--muted);animation:hint 2.2s ease-in-out infinite}
+@keyframes hint{0%,100%{transform:translate(-50%,0);opacity:.6}50%{transform:translate(-50%,7px);opacity:1}}
+.sample-tag{position:absolute;z-index:6;top:150px;right:4vw;font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;
+  color:#e8dfcf;border:1px solid rgba(246,239,226,.4);border-radius:999px;padding:6px 12px;background:rgba(10,7,5,.45)}
+
+/* ============ MARQUEE ============ */
+.marquee{background:var(--amber);color:#140c00;overflow:hidden;padding:13px 0;transform:rotate(-1.1deg) scale(1.02);position:relative;z-index:7;box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.marquee-track{display:flex;width:max-content;animation:slide 26s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee span{font-family:var(--cond);font-weight:700;font-size:21px;letter-spacing:.14em;text-transform:uppercase;padding:0 22px;white-space:nowrap}
+.marquee i{font-style:normal;opacity:.55}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ============ REVEALS ============ */
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}
+
+/* ============ CREAM EDITORIAL (KAAFI) ============ */
+.cream{background:radial-gradient(120% 90% at 28% 0%,#fbf5e9 0%,var(--cream) 55%,#efe3cd 100%);color:var(--espresso)}
+section{position:relative}
+.pad{padding:clamp(76px,10vw,140px) 0}
+.sec-head{max-width:820px}
+.sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(44px,6.4vw,84px);line-height:1.02;margin-top:16px}
+.sec-head h2 em{font-style:italic;color:var(--caramel)}
+.sec-head p{color:#6d5741;font-size:16.5px;line-height:1.75;margin-top:20px;max-width:640px}
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,6vw,90px);align-items:center}
+.intro-img{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px rgba(43,26,16,.28);aspect-ratio:4/5}
+.intro-img img{width:100%;height:100%;object-fit:cover;animation:kenburns 18s ease-in-out infinite alternate}
+.intro-img figcaption{position:absolute;left:18px;bottom:18px;font-family:var(--mono);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;
+  color:#fff;background:rgba(20,12,6,.55);border:1px solid rgba(255,255,255,.35);padding:7px 13px;border-radius:999px}
+.panels{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.panel{border:1px solid var(--line-d);border-radius:18px;padding:22px;background:rgba(255,253,248,.6)}
+.panel .n{font-family:var(--serif);font-style:italic;font-size:30px;color:var(--caramel);line-height:1}
+.panel h3{font-family:var(--cond);text-transform:uppercase;letter-spacing:.08em;font-size:17px;margin:10px 0 7px}
+.panel p{font-size:13.5px;line-height:1.65;color:#6d5741}
+
+/* ============ MENU — big image-led panels, not cards ============ */
+.menu-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.menu-note{font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:#8a7257;text-align:right;line-height:2}
+.menu-note b{color:var(--caramel)}
+.dish{display:grid;grid-template-columns:1.12fr .88fr;min-height:min(82vh,760px);border-radius:30px;overflow:hidden;margin-top:34px;
+  box-shadow:0 44px 90px rgba(43,26,16,.22);background:var(--paper)}
+.dish.flip{grid-template-columns:.88fr 1.12fr}
+.dish.flip .dish-media,.dish.flip .dish-type{order:2}
+.dish-media{position:relative;overflow:hidden;min-height:420px}
+.dish-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.dish:hover .dish-media img{transform:scale(1.06)}
+.dish-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,6,3,.55))}
+.dish-media .tag,.dish-type .tag{position:absolute;z-index:3;left:22px;bottom:22px;font-family:var(--mono);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;padding:7px 13px;border-radius:999px}
+.dish-media .tag{color:#fff;border:1px solid rgba(255,255,255,.4);background:rgba(20,12,6,.5)}
+.dish-media .big-num,.dish-type .big-num{position:absolute;z-index:3;top:8px;right:22px;font-family:var(--cond);font-weight:700;font-size:clamp(80px,9vw,140px);line-height:1;color:transparent}
+.dish-media .big-num{-webkit-text-stroke:2px rgba(246,239,226,.85)}
+.dish-body{padding:clamp(34px,5vw,68px);display:flex;flex-direction:column;justify-content:center}
+.dish-body .eyebrow{display:flex;align-items:center;gap:14px}
+.dish-body .eyebrow::after{content:"";height:1px;flex:1;background:var(--line-d)}
+.dish-body h3{font-family:var(--cond);font-weight:700;text-transform:uppercase;line-height:.92;font-size:clamp(52px,6.6vw,96px);margin-top:18px;color:var(--espresso)}
+.dish-body h3 em{font-family:var(--serif);font-style:italic;font-weight:600;text-transform:none;color:var(--caramel)}
+.dish-body>p{color:#6d5741;font-size:16px;line-height:1.78;margin-top:20px;max-width:480px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.chips span{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--line-d);
+  border-radius:999px;padding:8px 14px;color:#6d5741;background:var(--ivory)}
+.dish-foot{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:36px;padding-top:26px;border-top:1px dashed var(--line-d)}
+.ask{font-family:var(--serif);font-style:italic;font-size:23px;color:var(--coffee)}
+.ask small{display:block;font-family:var(--mono);font-style:normal;font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--faint);margin-top:4px}
+.order-link{display:inline-flex;align-items:center;gap:9px;font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:16px;
+  background:var(--espresso);color:var(--cream);padding:13px 26px;border-radius:999px;min-height:50px;transition:transform .25s,background .25s}
+.order-link:hover{background:var(--caramel);transform:translateY(-2px)}
+
+/* typographic dish panels (momos / pasta — no fake food photos) */
+.dish-type{position:relative;overflow:hidden;min-height:420px;display:flex;align-items:center;justify-content:center}
+.dish-type.dark{background:radial-gradient(90% 90% at 50% 110%,#4a2a12 0%,#1c1008 55%,#0d0704 100%)}
+.dish-type.light{background:radial-gradient(90% 90% at 50% -10%,#fff6e3 0%,#f3e4c6 58%,#e9d3ac 100%)}
+.dish-type .ghost-word{font-family:var(--cond);font-weight:700;text-transform:uppercase;line-height:.85;text-align:center;
+  font-size:clamp(84px,10.5vw,168px);position:relative;z-index:2}
+.dish-type.dark .ghost-word{color:transparent;-webkit-text-stroke:2px rgba(255,180,0,.8)}
+.dish-type.light .ghost-word{color:transparent;-webkit-text-stroke:2px rgba(180,112,42,.75)}
+.dish-type .ghost-word em{display:block;font-family:var(--serif);font-style:italic;font-weight:600;text-transform:none;font-size:.42em;-webkit-text-stroke:0}
+.dish-type.dark .ghost-word em{color:var(--cream)}
+.dish-type.light .ghost-word em{color:var(--espresso)}
+.rings{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.rings i{position:absolute;border-radius:50%;border:1px solid rgba(255,180,0,.22);animation:ringpulse 5s ease-in-out infinite}
+.rings i:nth-child(1){width:340px;height:340px}
+.rings i:nth-child(2){width:520px;height:520px;animation-delay:.7s}
+.rings i:nth-child(3){width:720px;height:720px;animation-delay:1.4s}
+.dish-type.light .rings i{border-color:rgba(180,112,42,.28)}
+@keyframes ringpulse{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(1.05);opacity:1}}
+.steam{position:absolute;bottom:16%;left:50%;transform:translateX(-50%);display:flex;gap:26px;z-index:2;pointer-events:none}
+.steam i{width:3px;height:74px;border-radius:99px;background:linear-gradient(180deg,transparent,rgba(246,239,226,.75),transparent);animation:steamrise 2.8s ease-in-out infinite}
+.steam i:nth-child(2){animation-delay:.5s;height:96px}
+.steam i:nth-child(3){animation-delay:1s}
+@keyframes steamrise{0%,100%{transform:translateY(8px) scaleY(.8);opacity:.35}50%{transform:translateY(-10px) scaleY(1.1);opacity:.95}}
+.dish-type.dark .tag{color:#e8dfcf;border:1px solid rgba(246,239,226,.4);background:rgba(10,7,5,.45)}
+.dish-type.light .tag{color:var(--coffee);border:1px solid var(--line-d);background:rgba(255,253,248,.6)}
+.dish-type.dark .big-num{-webkit-text-stroke:2px rgba(246,239,226,.7)}
+.dish-type.light .big-num{-webkit-text-stroke:2px rgba(43,26,16,.45)}
+
+.more{margin-top:34px;border-top:1px solid var(--line-d)}
+.more-row{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 6px;border-bottom:1px solid var(--line-d);flex-wrap:wrap;transition:background .3s,padding .3s}
+.more-row:hover{background:rgba(255,253,248,.65);padding-left:18px}
+.more-row h4{font-family:var(--cond);font-weight:600;text-transform:uppercase;font-size:clamp(26px,3.6vw,44px);line-height:1;color:var(--espresso)}
+.more-row h4 em{font-family:var(--serif);font-style:italic;text-transform:none;color:var(--caramel)}
+.more-row p{color:#6d5741;font-size:14.5px;line-height:1.65;max-width:420px}
+.more-row .ask{font-size:20px;white-space:nowrap}
+
+/* ============ DARK CHAPTER (SMASH press) ============ */
+.chapter{position:relative;min-height:92svh;overflow:hidden;display:flex;align-items:flex-end;background:#000}
+.chapter-media{position:absolute;inset:-8% 0;will-change:transform}
+.chapter-media img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.chapter::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,7,5,.72),transparent 30%,transparent 48%,rgba(10,7,5,.95))}
+.chapter-copy{position:relative;z-index:3;width:var(--wrap);margin:0 auto;padding:0 0 9vh}
+.chapter-copy h2{font-family:var(--cond);font-weight:700;text-transform:uppercase;line-height:.92;font-size:clamp(52px,9vw,138px);margin-top:16px;text-shadow:0 16px 54px rgba(0,0,0,.85)}
+.chapter-copy h2 .amber{color:var(--amber)}
+.chapter-copy h2 em{font-family:var(--serif);font-style:italic;font-weight:600;text-transform:none;color:#fff3da}
+.chapter-copy p{color:#e6dcc8;max-width:520px;line-height:1.75;font-size:16px;margin-top:22px;text-shadow:0 2px 16px #000}
+.chapter .hud-tl{top:44px}.chapter .hud-tr{top:44px}
+
+/* ============ GALLERY ============ */
+.dark-sec{background:var(--bg)}
+.dark-sec .sec-head h2{color:var(--cream)}
+.dark-sec .sec-head h2 em{color:var(--amber)}
+.dark-sec .sec-head p{color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:56px}
+.g-item{position:relative;border-radius:22px;overflow:hidden;min-height:280px}
+.g-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.g-item:hover img{transform:scale(1.07)}
+.g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(8,5,2,.78))}
+.g-item figcaption{position:absolute;z-index:2;left:20px;right:20px;bottom:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:14px}
+.g-item figcaption strong{font-family:var(--cond);text-transform:uppercase;letter-spacing:.06em;font-size:20px;font-weight:600}
+.g-item figcaption span{font-family:var(--mono);font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#d8c9ae;white-space:nowrap}
+.g1{grid-column:span 7;min-height:520px}.g2{grid-column:span 5;min-height:520px}
+.g3{grid-column:span 4}.g4{grid-column:span 4}.g5{grid-column:span 4}
+.g6{grid-column:span 5;min-height:420px}.g7{grid-column:span 7;min-height:420px}
+
+/* ============ ORDER FORM ============ */
+.order-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(36px,6vw,90px);align-items:start}
+.order-copy h2{font-family:var(--serif);font-weight:600;font-size:clamp(44px,6vw,80px);line-height:1.02;margin-top:16px}
+.order-copy h2 em{font-style:italic;color:var(--caramel)}
+.order-copy>p{color:#6d5741;line-height:1.78;font-size:16px;margin-top:20px;max-width:480px}
+.steps{margin-top:38px;border-top:1px solid var(--line-d)}
+.step{display:flex;gap:20px;padding:20px 2px;border-bottom:1px solid var(--line-d);align-items:baseline}
+.step b{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--caramel)}
+.step div strong{font-family:var(--cond);text-transform:uppercase;letter-spacing:.07em;font-size:18px;display:block}
+.step div span{color:#6d5741;font-size:14px;line-height:1.6}
+form.order{background:var(--paper);border:1px solid var(--line-d);border-radius:28px;padding:clamp(28px,4vw,48px);box-shadow:0 40px 84px rgba(43,26,16,.18)}
+form.order .form-kicker{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:26px}
+form.order .form-kicker .mono{color:var(--faint)}
+form.order .form-kicker .mono b{color:var(--caramel)}
+.field{margin-bottom:20px}
+.field label{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#8a7257;margin-bottom:9px}
+.field input,.field select,.field textarea{width:100%;font-family:var(--body);font-size:16px;color:var(--espresso);background:var(--ivory);
+  border:1.5px solid var(--line-d);border-radius:14px;padding:15px 17px;min-height:54px;outline:none;transition:border-color .25s,box-shadow .25s;appearance:none}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--caramel);box-shadow:0 0 0 4px rgba(180,112,42,.15)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line-d);border-radius:14px;background:var(--ivory);overflow:hidden;min-height:54px}
+.qty button{width:52px;height:54px;border:0;background:transparent;font-size:22px;cursor:pointer;color:var(--coffee)}
+.qty button:hover{background:#f1e5cd}
+.qty output{flex:1;text-align:center;font-family:var(--cond);font-weight:700;font-size:20px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg button{font-family:var(--cond);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:15px;min-height:52px;border-radius:14px;
+  border:1.5px solid var(--line-d);background:var(--ivory);color:#6d5741;cursor:pointer;transition:all .25s}
+.seg button.on{background:var(--espresso);color:var(--cream);border-color:var(--espresso)}
+form.order .btn{width:100%;margin-top:8px}
+.form-note{font-size:12.5px;color:#8a7257;line-height:1.65;margin-top:16px;text-align:center}
+.form-err{display:none;background:#fdecea;border:1px solid #f3b8ae;color:#8c2b1a;border-radius:12px;padding:13px 16px;font-size:13.5px;margin-bottom:18px}
+.form-err.show{display:block}
+
+/* ============ VISIT ============ */
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,6vw,90px);align-items:center}
+.visit-big{font-family:var(--cond);font-weight:700;text-transform:uppercase;line-height:.94;font-size:clamp(46px,7vw,104px);margin-top:18px}
+.visit-big .amber{color:var(--amber)}
+.visit-big em{font-family:var(--serif);font-style:italic;font-weight:600;text-transform:none;color:#fff3da}
+.visit-rows{border-top:1px solid var(--line)}
+.vrow{display:flex;justify-content:space-between;gap:26px;padding:24px 2px;border-bottom:1px solid var(--line);align-items:baseline;flex-wrap:wrap}
+.vrow .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.vrow .v{font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);font-weight:600;text-align:right;line-height:1.3}
+.vrow .v small{display:block;font-family:var(--body);font-size:13px;color:var(--muted);font-weight:400;margin-top:4px}
+.visit-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+
+.faq{max-width:860px;margin:0 auto}
+details{border-bottom:1px solid var(--line-d)}
+details:first-of-type{border-top:1px solid var(--line-d)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 4px;
+  font-family:var(--cond);font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:clamp(19px,2.6vw,26px);color:var(--espresso)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--serif);font-size:34px;color:var(--caramel);transition:transform .3s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:#6d5741;line-height:1.78;font-size:15.5px;padding:0 4px 28px;max-width:680px}
+
+/* ============ FOOTER ============ */
+footer{background:#070403;border-top:1px solid var(--line);padding:70px 0 120px;overflow:hidden}
+.foot-word{font-family:var(--cond);font-weight:700;text-transform:uppercase;line-height:.86;text-align:center;
+  font-size:clamp(58px,11.5vw,176px);color:transparent;-webkit-text-stroke:1.5px rgba(246,239,226,.34);white-space:nowrap}
+.foot-word span{color:var(--amber);-webkit-text-stroke:0}
+.foot-grid{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap;margin-top:54px;padding-top:34px;border-top:1px solid var(--line)}
+.foot-grid .col p{color:var(--muted);font-size:14px;line-height:1.8;margin-top:10px;max-width:320px}
+.foot-grid a:hover{color:var(--amber)}
+.foot-credit{text-align:center;margin-top:52px;padding-top:26px;border-top:1px solid var(--line);
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);line-height:2.1}
+.foot-credit a{color:var(--amber)}
+.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;display:none;gap:10px}
+.stickybar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:16px;
+  font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:16px;box-shadow:0 16px 38px rgba(0,0,0,.45)}
+.stickybar .wa{background:#1faa55;color:#fff}
+.stickybar .menu-l{background:rgba(20,13,8,.92);color:var(--cream);border:1px solid var(--line);flex:.62}
+
+/* ============ RESPONSIVE — mobile-light ============ */
+@media(max-width:980px){
+  .intro-grid,.order-grid,.visit-grid{grid-template-columns:1fr}
+  .dish,.dish.flip{grid-template-columns:1fr;min-height:0}
+  .dish.flip .dish-media,.dish.flip .dish-type{order:0}
+  .dish-media,.dish-type{min-height:360px}
+  .g1,.g2,.g6,.g7{grid-column:span 12;min-height:380px}
+  .g3,.g4,.g5{grid-column:span 6;min-height:260px}
+  .hud-bl,.hud-br{display:none}
+  .sample-tag{top:auto;bottom:118px}
+}
+@media(max-width:760px){
+  .navlinks,.nav-cta{display:none}
+  .burgerbtn{display:block}
+  .stickybar{display:flex}
+  .hud-tl{top:88px;left:5vw}.hud-tr{display:none}
+  h1 .line{font-size:clamp(66px,19vw,110px)}
+  h1 .outline{-webkit-text-stroke-width:1.6px}
+  .hero-copy{padding-bottom:13vh}
+  .panels{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  .g3,.g4,.g5{grid-column:span 12}
+  .dish-body h3{font-size:clamp(46px,13vw,64px)}
+  .marquee{transform:rotate(-1.4deg) scale(1.04)}
+  nav.scrolled{backdrop-filter:none}
+  footer{padding-bottom:130px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<nav id="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top">Brown <span>Boys</span><small>Cafe · HUDA Market</small></a>
+    <div class="navlinks">
+      <a href="#menu" data-sec="menu">Menu</a>
+      <a href="#gallery" data-sec="gallery">Gallery</a>
+      <a href="#order" data-sec="order">Order</a>
+      <a href="#visit" data-sec="visit">Visit</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/918950030283?text=Hi%20Cafe%20Brown%20Boys!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+    <button class="burgerbtn" id="burgerBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+<div class="mobilemenu" id="mobileMenu">
+  <a href="#menu"><b>01</b>Menu</a>
+  <a href="#gallery"><b>02</b>Gallery</a>
+  <a href="#order"><b>03</b>Order</a>
+  <a href="#visit"><b>04</b>Visit</a>
+  <a href="https://wa.me/918950030283?text=Hi%20Cafe%20Brown%20Boys!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener"><b>05</b>WhatsApp Us</a>
+</div>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="hero-media" id="heroMedia">
+    <img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/hero-burger.webp" alt="Sample photo of a loaded burger with melting cheese" fetchpriority="high">
+  </div>
+  <div class="hero-glow"></div>
+  <div class="hud hud-tl">Shop 15 · HUDA Market<br><b>Near PG College</b></div>
+  <div class="hud hud-tr">Gurugram<br><b>For students</b></div>
+  <div class="hud hud-bl"><span class="dot" id="openDot"></span><span id="openText">10 AM – 11 PM</span></div>
+  <div class="hud hud-br">Burgers / Momos<br><b>Pasta / Cold Coffee</b></div>
+  <div class="sample-tag">Preview · Sample photo</div>
+  <div class="hero-copy">
+    <p class="kicker">Cafe <b>//</b> HUDA Market <b>//</b> Gurugram</p>
+    <h1>
+      <span class="line outline">Brown</span>
+      <span class="line">Boys<span class="amber">.</span></span>
+    </h1>
+    <p class="hero-serif">burgers, momos &amp; cold coffee — between lectures.</p>
+    <p class="hero-sub">The student café at HUDA Market, near PG College. Come hungry after class, leave with a plan for tomorrow's order.</p>
+    <div class="heroctas">
+      <a class="btn primary" href="#order">Order on WhatsApp</a>
+      <a class="btn ghost" href="#menu">See the menu ↓</a>
+    </div>
+  </div>
+  <div class="scrollhint">Scroll</div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>Burgers <i>✦</i></span><span>Momos <i>✦</i></span><span>Pasta <i>✦</i></span><span>Cold Coffee <i>✦</i></span><span>HUDA Market <i>✦</i></span><span>10 AM – 11 PM <i>✦</i></span>
+  </div>
+</div>
+
+<!-- ================= INTRO — cream editorial ================= -->
+<section class="cream pad">
+  <div class="wrap intro-grid">
+    <div class="reveal">
+      <p class="eyebrow">The café <b>—</b> Shop 15, HUDA Market</p>
+      <div class="sec-head">
+        <h2>Burgers. Momos. <em>Repeat.</em></h2>
+        <p>Cafe Brown Boys sits in HUDA Market, a short walk from PG College — built for the break between lectures, the group plan that starts with “kuch khaate hain”, and the cold coffee that makes the next class bearable.</p>
+        <p>This is a preview concept: the layout, words and ordering flow show how the café's own website can look. Sample photos are shown for now — the café's real photos, full menu and prices go in the final website.</p>
+      </div>
+      <div class="panels">
+        <div class="panel"><div class="n">01</div><h3>Near PG College</h3><p>Shop 15, HUDA Market — easy to reach between classes, easy to find with friends.</p></div>
+        <div class="panel"><div class="n">02</div><h3>Open all day</h3><p>10 AM to 11 PM, from the first lecture break to the late-evening plan.</p></div>
+        <div class="panel"><div class="n">03</div><h3>Order on WhatsApp</h3><p>Pick your item below, tap once — your order opens ready-written in WhatsApp.</p></div>
+      </div>
+    </div>
+    <figure class="intro-img reveal d1">
+      <img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/cheese-melt.webp" alt="Sample photo of cheese melting over a burger" loading="lazy">
+      <figcaption>Sample photo · Final site uses café photos</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= MENU — big panels ================= -->
+<section class="cream pad" id="menu" style="padding-top:0">
+  <div class="wrap">
+    <div class="menu-head reveal">
+      <div class="sec-head">
+        <p class="eyebrow">The menu <b>—</b> made fresh on order</p>
+        <h2>Eat. Sip. <em>Stay a while.</em></h2>
+      </div>
+      <p class="menu-note">Prices not shown in preview<br><b>Ask on WhatsApp</b> for today's menu &amp; prices</p>
+    </div>
+
+    <article class="dish reveal">
+      <div class="dish-media">
+        <img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/hero-burger.webp" alt="Sample photo of a loaded burger" loading="lazy">
+        <span class="big-num">01</span><span class="tag">Sample photo</span>
+      </div>
+      <div class="dish-body">
+        <p class="eyebrow">01 — The headline act</p>
+        <h3>Burgers <em>loaded</em></h3>
+        <p>The reason the queue forms after class. Stacked, saucy and made fresh when you order — the kind of burger you plan your break around, not the other way round.</p>
+        <div class="chips"><span>Made fresh on order</span><span>Student portions</span><span>Group orders welcome</span></div>
+        <div class="dish-foot">
+          <p class="ask">Ask on WhatsApp<small>For today's burger menu &amp; prices</small></p>
+          <a class="order-link" href="#order" data-item="Burgers">Order burgers →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="dish flip reveal">
+      <div class="dish-type dark">
+        <div class="rings"><i></i><i></i><i></i></div>
+        <p class="ghost-word">Momos<em>steamed &amp; fried</em></p>
+        <div class="steam"><i></i><i></i><i></i></div>
+        <span class="big-num">02</span><span class="tag">Photo in final website</span>
+      </div>
+      <div class="dish-body">
+        <p class="eyebrow">02 — With chutney that bites back</p>
+        <h3>Momos <em>hot &amp; steamy</em></h3>
+        <p>Steamed soft or fried crisp, always with chutney. The plate that disappears fastest when the whole group is “just tasting” — order your own, trust us.</p>
+        <div class="chips"><span>Steamed</span><span>Fried</span><span>Spicy chutney</span><span>Shareable plates</span></div>
+        <div class="dish-foot">
+          <p class="ask">Ask on WhatsApp<small>For today's momo menu &amp; prices</small></p>
+          <a class="order-link" href="#order" data-item="Momos">Order momos →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="dish reveal">
+      <div class="dish-type light">
+        <div class="rings"><i></i><i></i><i></i></div>
+        <p class="ghost-word">Pasta<em>creamy &amp; cheesy</em></p>
+        <span class="big-num">03</span><span class="tag">Photo in final website</span>
+      </div>
+      <div class="dish-body">
+        <p class="eyebrow">03 — Comfort in a bowl</p>
+        <h3>Pasta <em>generous</em></h3>
+        <p>Creamy, cheesy and properly filling — a full meal, not a side note. For the days when a snack won't cut it and the assignment deadline is tonight.</p>
+        <div class="chips"><span>Creamy sauces</span><span>Cheesy</span><span>Full-meal portions</span></div>
+        <div class="dish-foot">
+          <p class="ask">Ask on WhatsApp<small>For today's pasta menu &amp; prices</small></p>
+          <a class="order-link" href="#order" data-item="Pasta">Order pasta →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="dish flip reveal">
+      <div class="dish-media">
+        <img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-08.webp" alt="Sample photo of coffee served with a slice of cake" loading="lazy">
+        <span class="big-num">04</span><span class="tag">Sample photo</span>
+      </div>
+      <div class="dish-body">
+        <p class="eyebrow">04 — The lecture-break ritual</p>
+        <h3>Cold <em>coffee</em></h3>
+        <p>Thick, chilled and exactly what a long day of classes needs. Pair it with a burger, end a plate of momos with it, or just sit with one and watch HUDA Market go by.</p>
+        <div class="chips"><span>Served chilled</span><span>Pairs with everything</span><span>Takeaway friendly</span></div>
+        <div class="dish-foot">
+          <p class="ask">Ask on WhatsApp<small>For today's coffee menu &amp; prices</small></p>
+          <a class="order-link" href="#order" data-item="Cold Coffee">Order cold coffee →</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="more reveal">
+      <div class="more-row">
+        <h4>Sandwiches <em>&amp; Maggi</em></h4>
+        <p>The all-day comfort menu — grilled, loaded and made fresh whenever hunger shows up.</p>
+        <p class="ask">Ask on WhatsApp</p>
+      </div>
+      <div class="more-row">
+        <h4>Shakes <em>&amp; coolers</em></h4>
+        <p>Sweet endings and summer saviours, for after the spicy plate or instead of dessert.</p>
+        <p class="ask">Ask on WhatsApp</p>
+      </div>
+      <div class="more-row">
+        <h4>Group <em>orders</em></h4>
+        <p>Whole class coming? Send the full list on WhatsApp and the café will confirm it back.</p>
+        <p class="ask">Ask on WhatsApp</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DARK CHAPTER ================= -->
+<section class="chapter">
+  <div class="chapter-media" id="chapterMedia">
+    <img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/smash-press.webp" alt="Sample photo of a burger being pressed on a hot griddle" loading="lazy">
+  </div>
+  <div class="hud hud-tl">Chapter <b>02</b> — The griddle</div>
+  <div class="hud hud-tr">Fresh on order <b>//</b> No shortcuts</div>
+  <div class="chapter-copy reveal">
+    <p class="mono">Made fresh <b>//</b> Between lectures</p>
+    <h2>Hot off<br>the <span class="amber">griddle,</span><br><em>straight to your table.</em></h2>
+    <p>Order ahead on WhatsApp and walk in when it's ready — or settle in at Shop 15 and watch it happen. Either way, nothing sits around waiting. It's made when you ask.</p>
+    <div class="heroctas" style="justify-content:flex-start">
+      <a class="btn primary" href="#order">Start an order</a>
+      <a class="btn ghost" href="#visit">Find the café</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="dark-sec pad" id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Gallery <b>—</b> sample photos</p>
+      <h2>A look <em>inside.</em></h2>
+      <p>Sample food photography shows the mood of the final website. Cafe Brown Boys' own photos — the counter, the plates, the crowd after class — replace these in the finished site.</p>
+    </div>
+    <div class="gallery">
+      <figure class="g-item g1 reveal"><img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/cheese-melt.webp" alt="Sample photo of melting cheese" loading="lazy"><figcaption><strong>The cheese pull</strong><span>Sample</span></figcaption></figure>
+      <figure class="g-item g2 reveal d1"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-06.webp" alt="Sample photo of a cake being finished by hand" loading="lazy"><figcaption><strong>Made by hand</strong><span>Sample</span></figcaption></figure>
+      <figure class="g-item g3 reveal"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-03.webp" alt="Sample photo of golden baked items on a tray" loading="lazy"><figcaption><strong>Fresh bakes</strong><span>Sample</span></figcaption></figure>
+      <figure class="g-item g4 reveal d1"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-02.webp" alt="Sample photo of a chocolate cake" loading="lazy"><figcaption><strong>Sweet endings</strong><span>Sample</span></figcaption></figure>
+      <figure class="g-item g5 reveal d2"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-08.webp" alt="Sample photo of coffee with cake" loading="lazy"><figcaption><strong>Coffee o'clock</strong><span>Sample</span></figcaption></figure>
+      <figure class="g-item g6 reveal"><img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/smash-press.webp" alt="Sample photo of griddle cooking" loading="lazy"><figcaption><strong>On the griddle</strong><span>Sample</span></figcaption></figure>
+      <figure class="g-item g7 reveal d1"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-01.webp" alt="Sample photo of a café counter with cakes under glass domes" loading="lazy"><figcaption><strong>The counter</strong><span>Sample</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ORDER ================= -->
+<section class="cream pad" id="order">
+  <div class="wrap order-grid">
+    <div class="order-copy reveal">
+      <p class="eyebrow">Order <b>—</b> one tap to WhatsApp</p>
+      <h2>Order in <em>one tap.</em></h2>
+      <p>Pick what you're craving, tap the button — WhatsApp opens with your order already written to Cafe Brown Boys. The café confirms availability and price on chat. No app, no sign-up, no waiting on hold.</p>
+      <div class="steps">
+        <div class="step"><b>01</b><div><strong>Pick your item</strong><span>Burgers, momos, pasta, cold coffee — and how many.</span></div></div>
+        <div class="step"><b>02</b><div><strong>Tap the green button</strong><span>Your order opens ready-written in WhatsApp.</span></div></div>
+        <div class="step"><b>03</b><div><strong>Café confirms</strong><span>Price and timing confirmed on chat before you pay anything.</span></div></div>
+      </div>
+    </div>
+    <form class="order reveal d1" id="orderForm" novalidate>
+      <div class="form-kicker"><span class="mono">Order <b>//</b> WhatsApp</span><span class="mono">10 AM – 11 PM</span></div>
+      <div class="form-err" id="formErr">Please add your name and pick an item, then tap again.</div>
+      <div class="field">
+        <label for="fName">Your name</label>
+        <input id="fName" type="text" placeholder="e.g. Rohan" autocomplete="name">
+      </div>
+      <div class="frow">
+        <div class="field">
+          <label for="fItem">What are you craving?</label>
+          <select id="fItem">
+            <option value="">Choose an item…</option>
+            <option>Burgers</option>
+            <option>Momos</option>
+            <option>Pasta</option>
+            <option>Cold Coffee</option>
+            <option>Sandwiches &amp; Maggi</option>
+            <option>Shakes &amp; Coolers</option>
+            <option>Group order (full list in note)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Quantity</label>
+          <div class="qty">
+            <button type="button" id="qMinus" aria-label="Decrease quantity">−</button>
+            <output id="qOut">1</output>
+            <button type="button" id="qPlus" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="field">
+        <label>Pickup or dine-in?</label>
+        <div class="seg" id="segMode">
+          <button type="button" class="on" data-mode="Pickup">Pickup</button>
+          <button type="button" data-mode="Dine-in">Dine-in</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="fNote">Note for the café (optional)</label>
+        <textarea id="fNote" placeholder="Extra spicy chutney, less sweet coffee, arriving at 2 PM…"></textarea>
+      </div>
+      <button class="btn wa" type="submit">Send order on WhatsApp →</button>
+      <p class="form-note">Opens WhatsApp to Cafe Brown Boys. Prices are confirmed by the café on chat — nothing is charged here.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= VISIT ================= -->
+<section class="dark-sec pad" id="visit">
+  <div class="wrap visit-grid">
+    <div class="reveal">
+      <p class="eyebrow">Visit <b>—</b> HUDA Market, Gurugram</p>
+      <h2 class="visit-big">Find your<br><span class="amber">corner</span> <em>at Shop 15.</em></h2>
+      <div class="visit-ctas">
+        <a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=Cafe+Brown+Boys+Shop+15+HUDA+Market+near+PG+College+Gurugram" target="_blank" rel="noopener">Get directions →</a>
+        <a class="btn ghost" href="https://wa.me/918950030283?text=Hi%20Cafe%20Brown%20Boys!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">WhatsApp the café</a>
+      </div>
+    </div>
+    <div class="visit-rows reveal d1">
+      <div class="vrow"><span class="k">Address</span><span class="v">Shop 15, HUDA Market<small>Near PG College, Gurugram</small></span></div>
+      <div class="vrow"><span class="k">Hours</span><span class="v">10 AM – 11 PM<small id="visitOpen">Open every day</small></span></div>
+      <div class="vrow"><span class="k">Order ahead</span><span class="v">On WhatsApp<small>Message before you leave class, walk in to food that's ready</small></span></div>
+      <div class="vrow"><span class="k">Good for</span><span class="v">Lecture breaks &amp; group plans<small>Burgers, momos, pasta, cold coffee</small></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="cream pad">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin:0 auto 54px;text-align:center">
+      <p class="eyebrow">Good to know</p>
+      <h2>Before you <em>come over</em></h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Where exactly is Cafe Brown Boys?</summary>
+        <p>Shop 15, HUDA Market, near PG College, Gurugram. Tap “Get directions” above and Google Maps will take you straight there.</p>
+      </details>
+      <details>
+        <summary>What are the timings?</summary>
+        <p>10 AM to 11 PM — covering the first lecture break of the day through to late-evening plans.</p>
+      </details>
+      <details>
+        <summary>How do I see prices?</summary>
+        <p>Prices aren't shown in this preview. Message the café on WhatsApp using the order form above and they'll confirm today's menu and prices on chat before you commit to anything.</p>
+      </details>
+      <details>
+        <summary>Can I order before reaching?</summary>
+        <p>Yes — that's the point of the WhatsApp order form. Send your order, the café confirms it, and your food can be ready when you walk in.</p>
+      </details>
+      <details>
+        <summary>Is this the café's official website?</summary>
+        <p>Not yet — this is a preview concept showing how the café's website can look and work, with sample photos. The final website will carry Cafe Brown Boys' real photos, full menu and prices.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <p class="foot-word">Brown <span>Boys</span></p>
+    <div class="foot-grid">
+      <div class="col">
+        <a class="logo" href="#top">Brown <span>Boys</span><small>Cafe · HUDA Market</small></a>
+        <p>Shop 15, HUDA Market, near PG College, Gurugram.<br>Open 10 AM – 11 PM.</p>
+      </div>
+      <div class="col">
+        <p class="mono" style="color:var(--muted)">Explore</p>
+        <p><a href="#menu">Menu</a><br><a href="#gallery">Gallery</a><br><a href="#order">Order on WhatsApp</a><br><a href="#visit">Visit us</a></p>
+      </div>
+      <div class="col">
+        <p class="mono" style="color:var(--muted)">Craving something?</p>
+        <p>Burgers, momos, pasta and cold coffee —<br>ask for today's menu and prices on WhatsApp.</p>
+        <p style="margin-top:16px"><a class="order-link" href="https://wa.me/918950030283?text=Hi%20Cafe%20Brown%20Boys!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">WhatsApp the café →</a></p>
+      </div>
+    </div>
+    <p class="foot-credit">Preview concept by Horizon Web Studio — <a href="https://horizonmarketinsights.com" target="_blank" rel="noopener">horizonmarketinsights.com</a><br>
+    Sample photos shown · Final website will use the café's real photos, menu &amp; prices</p>
+  </div>
+</footer>
+
+<div class="stickybar">
+  <a class="menu-l" href="#menu">Menu</a>
+  <a class="wa" href="#order">Order on WhatsApp</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var track = document.getElementById("marqueeTrack");
+  track.innerHTML += track.innerHTML;
+  var nav = document.getElementById("nav"), bar = document.getElementById("progress");
+  function onScroll(){
+    var y = window.scrollY || 0;
+    nav.classList.toggle("scrolled", y > 40);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (h > 0 ? (y / h) * 100 : 0) + "%";
+  }
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+  var btn = document.getElementById("burgerBtn"), menu = document.getElementById("mobileMenu");
+  function toggleMenu(force){
+    var open = typeof force === "boolean" ? force : !menu.classList.contains("open");
+    menu.classList.toggle("open", open);
+    btn.textContent = open ? "✕" : "☰";
+    btn.setAttribute("aria-expanded", open);
+    document.body.style.overflow = open ? "hidden" : "";
+  }
+  btn.addEventListener("click", function(){ toggleMenu(); });
+  menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ toggleMenu(false); }); });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+  document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  var links = document.querySelectorAll(".navlinks a[data-sec]");
+  var secIO = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ links.forEach(function(l){ l.classList.toggle("active", l.dataset.sec === e.target.id); }); }
+    });
+  }, {rootMargin:"-40% 0px -55% 0px"});
+  ["menu","gallery","order","visit"].forEach(function(id){
+    var s = document.getElementById(id); if(s) secIO.observe(s);
+  });
+  if(!reduced && window.matchMedia("(min-width: 761px)").matches){
+    var hero = document.getElementById("heroMedia"), chap = document.getElementById("chapterMedia");
+    var ticking = false;
+    function parallax(){
+      var y = window.scrollY || 0;
+      if(hero && y < window.innerHeight * 1.2) hero.style.transform = "translateY(" + (y * .22) + "px)";
+      if(chap){
+        var r = chap.parentElement.getBoundingClientRect();
+        if(r.top < window.innerHeight && r.bottom > 0){
+          chap.style.transform = "translateY(" + ((r.top - window.innerHeight / 2) * -.08) + "px)";
+        }
+      }
+      ticking = false;
+    }
+    window.addEventListener("scroll", function(){
+      if(!ticking){ ticking = true; requestAnimationFrame(parallax); }
+    }, {passive:true});
+    parallax();
+  }
+  try{
+    var hour = parseInt(new Intl.DateTimeFormat("en-IN",{hour:"numeric",hour12:false,timeZone:"Asia/Kolkata"}).format(new Date()), 10);
+    var open = hour >= 10 && hour < 23;
+    var dot = document.getElementById("openDot"), txt = document.getElementById("openText"), v = document.getElementById("visitOpen");
+    if(open){ txt.textContent = "Open now · till 11 PM"; if(v) v.textContent = "Open now — come over"; }
+    else{ dot.classList.add("closed"); txt.textContent = "Closed · opens 10 AM"; if(v) v.textContent = "Opens at 10 AM"; }
+  }catch(e){}
+  var itemSel = document.getElementById("fItem");
+  document.querySelectorAll("[data-item]").forEach(function(a){
+    a.addEventListener("click", function(){ itemSel.value = a.dataset.item; });
+  });
+  var qty = 1, qOut = document.getElementById("qOut");
+  document.getElementById("qMinus").addEventListener("click", function(){ qty = Math.max(1, qty - 1); qOut.textContent = qty; });
+  document.getElementById("qPlus").addEventListener("click", function(){ qty = Math.min(50, qty + 1); qOut.textContent = qty; });
+  var mode = "Pickup";
+  document.querySelectorAll("#segMode button").forEach(function(b){
+    b.addEventListener("click", function(){
+      document.querySelectorAll("#segMode button").forEach(function(x){ x.classList.remove("on"); });
+      b.classList.add("on"); mode = b.dataset.mode;
+    });
+  });
+  document.getElementById("orderForm").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var name = document.getElementById("fName").value.trim();
+    var item = itemSel.value;
+    var note = document.getElementById("fNote").value.trim();
+    var err = document.getElementById("formErr");
+    if(!name || !item){ err.classList.add("show"); err.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"center"}); return; }
+    err.classList.remove("show");
+    var lines = ["Hi Cafe Brown Boys! I want to place an order.","","Name: " + name,"Item: " + item,"Quantity: " + qty,"Type: " + mode];
+    if(note) lines.push("Note: " + note);
+    lines.push("", "Please confirm availability and price. Thank you!");
+    window.open("https://wa.me/918950030283?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+  });
+})();
+</script>
+</body>
+</html>
