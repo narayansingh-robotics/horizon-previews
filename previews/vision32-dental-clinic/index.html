@@ -1,81 +1,256 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vision32 Dental Clinic — Kadipur, Gurugram</title><meta name="description" content="Vision32 Dental Clinic, Kadipur, Gurugram. Gentle, modern dental care on Mandi Road, Kadipur.">
-<style>:root{--ac:#c9a86a}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{background:#0a0a0b;color:#f5f1e8;font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
-.sans{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:linear-gradient(#000c,#0000)}
-.logo{font-size:15px;letter-spacing:.35em;font-weight:700}.logo b{color:var(--ac)}
-nav a{color:#f5f1e8;text-decoration:none;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-left:26px}
-.btn{display:inline-block;background:var(--ac);color:#111;padding:16px 34px;border-radius:999px;text-decoration:none;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;transition:.3s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 14px 34px #000a}
-.btn.ghost{background:transparent;color:#fff;border:1px solid #ffffff88}
-.hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;padding:0 5vw 9vh;overflow:hidden}
-.hero img.bg{position:absolute;inset:0;width:100%;height:112%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
-.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0007,#0002 40%,#0a0a0b 96%)}
-.hero .in{position:relative;z-index:2;max-width:900px}
-.eyebrow{letter-spacing:.4em;text-transform:uppercase;font-size:12px;color:var(--ac);margin-bottom:18px}
-h1{font-size:clamp(44px,9vw,104px);line-height:.98;font-weight:800;letter-spacing:-.01em}
-h1 em{color:var(--ac);font-style:italic}
-.sub{font-size:clamp(16px,2.4vw,21px);opacity:.88;margin:22px 0 32px;max-width:620px;line-height:1.55}
-.meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.chip{border:1px solid #ffffff44;border-radius:999px;padding:9px 18px;font-size:13px;background:#0006}
-.marquee{overflow:hidden;border-block:1px solid #ffffff22;padding:16px 0;white-space:nowrap}
-.marquee div{display:inline-block;animation:mq 26s linear infinite;font-size:15px;letter-spacing:.35em;text-transform:uppercase;color:#ffffffbb}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Vision32 Dental Clinic, Kadipur Mandi Road, Gurugram — preview concept by Horizon Web Studio. Implants, aligners, root canal, whitening.">
+<title>Vision32 Dental Clinic — Kadipur, Gurugram</title><link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3ede3;--bg2:#ece1cf;--ink:#2b2016;--muted:#7d6c58;--acc:#8a6a45;--acc2:#c9a15f;--dark:#241a12;--dark2:#17100b;--line:rgba(138,106,69,.30);--white:#fffaf2;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--sans);background:var(--bg);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.6}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select,textarea{font-family:inherit}
+::selection{background:var(--acc);color:#fff}.wrap{width:min(1280px,92vw);margin:0 auto}
+.eyebrow{font-size:.68rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--acc)}
+.eyebrow::before{content:"";display:inline-block;width:2.2rem;height:1px;background:var(--acc);vertical-align:middle;margin-right:.8rem}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:.98}h2{font-size:clamp(2.6rem,5.6vw,4.6rem);letter-spacing:-.01em}h2 em,h1 em{font-style:italic;color:var(--acc)}
+.lead{color:var(--muted);font-size:1.06rem;max-width:56ch}.btn{display:inline-flex;align-items:center;gap:.6rem;border-radius:999px;padding:1rem 1.8rem;font-size:.8rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;border:1px solid transparent;transition:.3s;min-height:3.2rem;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}.btn-a{background:linear-gradient(135deg,#c9a15f,#8a6a45);color:#fff8ec;box-shadow:0 16px 34px rgba(90,60,30,.30)}
+.btn-g{border-color:var(--line);background:rgba(255,255,255,.35)}.btn-g:hover{border-color:var(--acc)}
+.ribbon{position:relative;z-index:70;background:var(--dark);color:#e8d5b5;text-align:center;font-size:.78rem;font-weight:700;letter-spacing:.04em;padding:.55rem 1rem}
+.ribbon b{color:#fff}
+nav{position:fixed;top:2.1rem;left:0;right:0;z-index:60;transition:.35s}nav.solid{top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navin{width:min(1280px,92vw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:1rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.75rem;font-weight:800;letter-spacing:.14em;font-size:.85rem;text-transform:uppercase}
+.mark{width:44px;height:44px;border-radius:50%;background:var(--dark);color:var(--bg2);display:grid;place-items:center;font-family:var(--serif);font-size:1.25rem;letter-spacing:0}
+.links{display:flex;gap:2rem;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.links a{opacity:.75}.links a:hover{opacity:1;color:var(--acc)}
+.navcta{background:var(--dark);color:var(--bg);padding:.7rem 1.3rem;border-radius:999px;font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.hero{min-height:100svh;position:relative;display:flex;align-items:center;padding:9rem 0 5rem;overflow:hidden;background:radial-gradient(900px 600px at 85% 20%,var(--bg2),transparent 60%),radial-gradient(700px 500px at 0% 90%,var(--bg2),transparent 55%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;z-index:3}
+.hud{position:absolute;font-size:.64rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);z-index:4}
+.hud.tl{top:7.5rem;left:4vw}.hud.tr{top:7.5rem;right:4vw;text-align:right}.hud.bl{bottom:2rem;left:4vw}.hud.br{bottom:2rem;right:4vw;text-align:right}
+.hud b{color:var(--acc)}
+.giant{font-size:clamp(4.2rem,11.5vw,10.5rem);line-height:.86;letter-spacing:-.02em;text-transform:uppercase;position:relative;z-index:5}
+.giant .thin{display:block;font-style:italic;text-transform:none;color:var(--acc);font-size:.52em;letter-spacing:0}
+.hero p.sub{margin:1.6rem 0 2.2rem;font-size:1.12rem;color:var(--muted);max-width:48ch}
+.ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+.meta{display:flex;gap:2.4rem;margin-top:2.6rem;flex-wrap:wrap}.meta div b{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:600}.meta div span{font-size:.68rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.hero-img{position:relative;z-index:2;margin-left:-4rem}
+.arch{border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 90px rgba(60,40,20,.30);border:1px solid var(--line)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.ring{position:absolute;border:1px solid var(--line);border-radius:50%;pointer-events:none}
+.ring.r1{width:118%;aspect-ratio:1;left:-9%;top:-6%}.ring.r2{width:138%;aspect-ratio:1;left:-19%;top:-14%;border-style:dashed;opacity:.6}
+.chip{position:absolute;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:.9rem 1.1rem;box-shadow:0 20px 45px rgba(60,40,20,.18);font-size:.8rem;z-index:6}
+.chip b{display:block;font-family:var(--serif);font-size:1.15rem}.chip.c1{left:-3rem;bottom:12%}.chip.c2{right:-1rem;top:10%}
+.marquee{background:var(--dark);color:var(--bg2);overflow:hidden;padding:1.05rem 0;transform:rotate(-.6deg) scale(1.02)}
+.mq{display:flex;gap:0;width:max-content;animation:mq 30s linear infinite;font-family:var(--serif);font-size:1.5rem;font-style:italic;white-space:nowrap}
+.mq span{padding:0 1.4rem}.mq i{color:var(--acc2);font-style:normal}
 @keyframes mq{to{transform:translateX(-50%)}}
-section{padding:11vh 5vw}
-h2{font-size:clamp(32px,5.5vw,58px);line-height:1.05;margin-bottom:14px}h2 em{color:var(--ac);font-style:italic}
-.lead{opacity:.8;max-width:640px;line-height:1.65;margin-bottom:48px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
-.card{border-radius:20px;overflow:hidden;background:#141416;border:1px solid #ffffff18;transition:.35s}
-.card:hover{transform:translateY(-8px);border-color:var(--ac)}
-.card img{width:100%;height:210px;object-fit:cover;display:block}
-.card .p{padding:24px}.card h3{font-size:22px;margin-bottom:8px}.card p{opacity:.78;line-height:1.6;font-size:15px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
-.split img{width:100%;height:520px;object-fit:cover;border-radius:24px}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.gal img{width:100%;height:280px;object-fit:cover;border-radius:18px;transition:.4s}
-.gal img:hover{transform:scale(1.03)}
-.book{background:linear-gradient(135deg,#17171a,#101012);border:1px solid #ffffff1e;border-radius:28px;padding:6vh 5vw;display:grid;grid-template-columns:1.1fr .9fr;gap:5vw}
-input,select{width:100%;padding:16px;border-radius:12px;border:1px solid #ffffff2a;background:#0d0d0f;color:#fff;margin-bottom:14px;font-size:15px}
-footer{padding:60px 5vw;border-top:1px solid #ffffff1c;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;opacity:.85;font-size:14px;line-height:1.8}
-.wa{position:fixed;right:20px;bottom:20px;z-index:60;background:#25d366;color:#fff;padding:15px 24px;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 12px 30px #0009}
-.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
-@media(max-width:760px){.split,.book{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal img{height:180px}nav a:not(.btn){display:none}.split img{height:340px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style></head><body class="sans">
-<nav><div class="logo">VISION32 <b>✦</b></div><div><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a class="btn" style="padding:11px 22px" href="https://wa.me/919999506709?text=Hello%20Vision32%20Dental%20Clinic,%20I%20want%20to%20enquire.">Book a consultation</a></div></nav>
-<header class="hero"><img class="bg" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/interior.webp" srcset="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/interior.webp 800w, https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/interior.webp 1600w" alt="Vision32 Dental Clinic (sample photo)">
-<div class="in"><div class="eyebrow">Vision32 Dental Clinic · Kadipur, Gurugram</div><h1 style="font-family:Georgia,serif">A healthier smile starts <em>here.</em></h1>
-<p class="sub">Gentle, modern dental care on Mandi Road, Kadipur.</p><a class="btn" href="#book">Book a consultation</a> <a class="btn ghost" href="#services">Explore</a>
-<div class="meta"><span class="chip">★ Dental care, Kadipur</span><span class="chip">🕐 9 AM–2 PM · 5–8 PM</span><span class="chip">📍 Kadipur, Gurugram</span></div></div></header>
-<div class="marquee"><div>VISION32 DENTAL CLINIC &nbsp;✦&nbsp; KADIPUR, GURUGRAM &nbsp;✦&nbsp; GENERAL DENTISTRY &nbsp;✦&nbsp; ROOT CANAL TREATMENT &nbsp;✦&nbsp; DENTAL IMPLANTS &nbsp;✦&nbsp; TEETH WHITENING &nbsp;✦&nbsp; VISION32 DENTAL CLINIC &nbsp;✦&nbsp; KADIPUR, GURUGRAM &nbsp;✦&nbsp; GENERAL DENTISTRY &nbsp;✦&nbsp; ROOT CANAL TREATMENT &nbsp;✦&nbsp; DENTAL IMPLANTS &nbsp;✦&nbsp; TEETH WHITENING &nbsp;✦&nbsp; </div></div>
-<section id="services"><div class="eyebrow">What we do</div><h2 style="font-family:Georgia,serif">Services, <em>done properly.</em></h2>
-<p class="lead">Everything below is a preview layout with sample photos — your real services, photos and prices will be added in the final website.</p>
-<div class="grid"><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/preventive.webp" alt="General Dentistry"><div class="p"><h3>General Dentistry</h3><p>Check-ups, cleaning and fillings that keep small problems small.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/rootcanal.jpg" alt="Root Canal Treatment"><div class="p"><h3>Root Canal Treatment</h3><p>Painless, single-visit options to save your natural tooth.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/implant.jpg" alt="Dental Implants"><div class="p"><h3>Dental Implants</h3><p>Permanent, natural-feeling replacements for missing teeth.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/whitening.jpg" alt="Teeth Whitening"><div class="p"><h3>Teeth Whitening</h3><p>A brighter smile, safely and visibly.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/aligner.webp" alt="Aligners & Braces"><div class="p"><h3>Aligners & Braces</h3><p>Straighten teeth discreetly, at any age.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/cosmetic.jpg" alt="Cosmetic Dentistry"><div class="p"><h3>Cosmetic Dentistry</h3><p>Veneers and smile design tailored to your face.</p></div></article></div></section>
-<section><div class="split"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/smile.jpg" alt="Vision32 Dental Clinic (sample photo)">
-<div class="rv"><div class="eyebrow">The experience</div><h2 style="font-family:Georgia,serif">Calm clinic. Clear treatment. Honest advice.</h2>
-<p class="lead">Sample photos shown — your real clinic photos will replace these in the final website.</p><a class="btn" href="https://wa.me/919999506709?text=Hello%20Vision32%20Dental%20Clinic,%20I%20want%20to%20enquire.">Chat on WhatsApp</a></div></div></section>
-<section id="gallery"><div class="eyebrow">Gallery</div><h2 style="font-family:Georgia,serif">A look <em>inside.</em></h2>
-<p class="lead">Sample photos — replaced with your real photos in the final website.</p><div class="gal"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/smile.jpg" alt="Vision32 Dental Clinic photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/doctor-m.webp" alt="Vision32 Dental Clinic photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/doctor-f.jpg" alt="Vision32 Dental Clinic photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/tooth-hero.webp" alt="Vision32 Dental Clinic photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/whitening.jpg" alt="Vision32 Dental Clinic photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/implant.jpg" alt="Vision32 Dental Clinic photo (sample)"></div></section>
-<section id="book"><div class="book"><div class="rv"><div class="eyebrow">Consultation</div>
-<h2 style="font-family:Georgia,serif">Book in <em>one tap.</em></h2>
-<p class="lead">Pick a service, tap the button — it opens WhatsApp with your booking already written. No calls, no waiting.</p>
-<p class="lead">🕐 9 AM–2 PM · 5–8 PM<br>📍 Mandi Road, near Rockford School, Shakti Park, Kadipur, Gurugram</p></div>
-<form class="rv" onsubmit="book(event)"><input id="bn" placeholder="Your name" autocomplete="name">
-<select id="bs"><option>General Dentistry</option><option>Root Canal Treatment</option><option>Dental Implants</option><option>Teeth Whitening</option><option>Aligners & Braces</option><option>Cosmetic Dentistry</option></select><input id="bd" type="date"><button class="btn" style="border:0;cursor:pointer;width:100%">Book a consultation →</button></form></div></section>
-<section id="visit" style="padding-top:0"><div class="eyebrow">Visit us</div><h2 style="font-family:Georgia,serif">Find <em>Vision32 Dental Clinic.</em></h2>
-<p class="lead">Mandi Road, near Rockford School, Shakti Park, Kadipur, Gurugram<br>🕐 9 AM–2 PM · 5–8 PM</p>
-<a class="btn ghost" target="_blank" href="https://www.google.com/maps/search/Vision32+Dental+Clinic+Mandi+Road,+near+Rockford+School,+Shakti+Park,+Kadipur,+Gurugram">Get directions →</a></section>
-<footer><div><b style="color:#fff">Vision32 Dental Clinic</b><br>Mandi Road, near Rockford School, Shakti Park, Kadipur, Gurugram<br>9 AM–2 PM · 5–8 PM</div>
-<div>Preview concept by <a style="color:var(--ac)" href="https://horizonmarketinsights.com">Horizon Web Studio</a><br>horizonmarketinsights.com · WhatsApp 9211226933</div></footer>
-<a class="wa" href="https://wa.me/919999506709?text=Hello%20Vision32%20Dental%20Clinic,%20I%20want%20to%20enquire.">💬 WhatsApp</a>
-<script>const SHOP="Vision32 Dental Clinic",PHONE="919999506709";
-const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});
+section{padding:7rem 0;position:relative}.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
+.ctrl{display:flex;align-items:center;gap:1rem}.ctrl button{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:transparent;font-size:1.1rem;cursor:pointer;transition:.25s}.ctrl button:hover{background:var(--dark);color:var(--bg)}
+.count{font-size:.75rem;font-weight:800;letter-spacing:.25em}.bar{height:2px;background:var(--line);margin-top:1.6rem;border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);width:16%;transition:.4s}
+.track{display:flex;gap:1.4rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.5rem max(4vw,24px) 1rem;scrollbar-width:none}.track::-webkit-scrollbar{display:none}
+.panel{scroll-snap-align:start;flex:0 0 min(78vw,760px);border-radius:30px;overflow:hidden;position:relative;min-height:520px;display:flex;align-items:flex-end;color:#fff;box-shadow:0 30px 70px rgba(60,40,20,.25)}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}.panel:hover img{transform:scale(1.05)}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(20,12,6,.82))}
+.pbody{position:relative;z-index:2;padding:2.4rem;max-width:34rem}.pbody .no{font-size:.68rem;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:#f0d9ae}
+.pbody h3{font-size:clamp(2rem,3.4vw,3rem);margin:.5rem 0}.pbody p{color:rgba(255,248,238,.85)}
+.pbody a{display:inline-block;margin-top:1.1rem;font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid #f0d9ae;padding-bottom:.3rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.bigimg{border-radius:30px;overflow:hidden;aspect-ratio:4/4.6;position:relative;box-shadow:0 34px 80px rgba(60,40,20,.26)}
+.bigimg img{width:100%;height:100%;object-fit:cover}.bigimg .tag{position:absolute;left:1.2rem;bottom:1.2rem;background:rgba(20,12,6,.72);color:#f5e6cb;padding:.55rem 1rem;border-radius:999px;font-size:.68rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.feats{margin-top:2rem;border-top:1px solid var(--line)}.feats div{display:flex;gap:1.4rem;padding:1.25rem 0;border-bottom:1px solid var(--line);align-items:baseline}
+.feats b{font-family:var(--serif);font-size:1.35rem;font-weight:600;min-width:11rem}.feats span{color:var(--muted)}.feats i{color:var(--acc);font-style:normal;font-weight:800;font-size:.75rem;letter-spacing:.2em}
+.dark{background:linear-gradient(160deg,var(--dark),var(--dark2));color:#f3e7d3}.dark .lead{color:rgba(243,231,211,.72)}.dark h2 em{color:var(--acc2)}
+.dark .feats{border-color:rgba(255,255,255,.16)}.dark .feats div{border-color:rgba(255,255,255,.16)}.dark .feats span{color:rgba(243,231,211,.7)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:1rem}
+.gal button{border:0;border-radius:22px;overflow:hidden;cursor:pointer;padding:0;position:relative}.gal img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.gal button:hover img{transform:scale(1.07)}
+.gal .wide{grid-column:span 2}.gal .tall{grid-row:span 2}
+.lb{position:fixed;inset:0;background:rgba(15,9,5,.92);z-index:90;display:none;place-items:center;padding:2rem}.lb.open{display:grid}
+.lb img{max-height:80vh;border-radius:20px}.lb p{color:#f0d9ae;text-align:center;margin-top:1rem;font-family:var(--serif);font-size:1.3rem;font-style:italic}
+.book{display:grid;grid-template-columns:1fr 1.05fr;gap:4rem;align-items:start}
+form{background:var(--white);border:1px solid var(--line);border-radius:30px;padding:2.4rem;box-shadow:0 30px 70px rgba(60,40,20,.16)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:1rem}label{display:block;font-size:.7rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:1.1rem 0 .45rem}
+input,select,textarea{width:100%;padding:.95rem 1.1rem;border:1px solid var(--line);border-radius:14px;background:var(--bg);font-size:1rem;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:1px}form .btn{width:100%;justify-content:center;margin-top:1.6rem}
+.note{font-size:.84rem;color:var(--muted);margin-top:1rem;text-align:center}
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3rem}
+.vcard{border:1px solid var(--line);border-radius:24px;padding:1.8rem;background:rgba(255,255,255,.4)}.vcard h3{font-size:1.6rem;margin-bottom:.5rem}.vcard p{color:var(--muted)}
+.faq details{border-bottom:1px solid var(--line);padding:1.3rem 0}.faq summary{font-family:var(--serif);font-size:1.45rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.faq summary::after{content:"+";color:var(--acc)}.faq p{color:var(--muted);margin-top:.6rem;max-width:65ch}
+footer{background:var(--dark2);color:#e9dbc2;padding:4.5rem 0 2.5rem}footer .giant2{font-family:var(--serif);font-size:clamp(2.6rem,7vw,5.5rem);line-height:.95;text-transform:uppercase}
+.fgrid{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.15);font-size:.88rem;color:rgba(233,219,194,.75)}
+.sticky{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:65;display:none;gap:.7rem}.sticky a{flex:1;text-align:center;padding:1rem;border-radius:999px;font-weight:800;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 16px 36px rgba(0,0,0,.28)}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.ba{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:16/10;box-shadow:0 34px 80px rgba(60,40,20,.28);touch-action:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ba .after{clip-path:inset(0 0 0 var(--x,50%));filter:saturate(1.15) brightness(1.06)}
+.ba .before{filter:saturate(.55) brightness(.88)}.ba .line{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;z-index:3}
+.ba .knob{position:absolute;top:50%;left:var(--x,50%);transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:800;z-index:4;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.ba .lab{position:absolute;top:1.1rem;z-index:3;background:rgba(20,12,6,.7);color:#f5e6cb;padding:.45rem .95rem;border-radius:999px;font-size:.66rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase}
+@media(max-width:900px){.links{display:none}.hero-grid,.split,.book{grid-template-columns:1fr}.hero-img{margin:1rem auto 0;max-width:480px;width:100%}.chip.c1{left:.4rem}.chip.c2{right:.4rem}
+.giant{font-size:clamp(3.4rem,15vw,6rem)}section{padding:4.5rem 0}.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}.visit{grid-template-columns:1fr}
+.panel{flex-basis:86vw;min-height:460px}.sticky{display:flex}body{padding-bottom:5.2rem}.hud.tr,.hud.br{display:none}.frow{grid-template-columns:1fr}.feats b{min-width:8.5rem}}
+@media(prefers-reduced-motion:reduce){.mq{animation:none}.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:3rem}
+.tstep{border-top:2px solid var(--acc);padding-top:1.4rem;position:relative}
+.tstep::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.tstep b{font-family:var(--serif);font-size:1.7rem;font-weight:600;display:block}
+.tstep span{font-size:.68rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--acc)}
+.tstep p{color:var(--muted);margin-top:.5rem}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3rem}
+.scard{border-radius:26px;overflow:hidden;position:relative;min-height:380px;display:flex;align-items:flex-end;color:#fff;box-shadow:0 26px 60px rgba(60,40,20,.22)}
+.scard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}.scard:hover img{transform:scale(1.06)}
+.scard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(20,12,6,.85))}
+.scard div{position:relative;z-index:2;padding:1.8rem}.scard h3{font-size:2rem}.scard p{color:rgba(255,248,238,.85);font-size:.95rem}
+.quote{font-family:var(--serif);font-size:clamp(1.9rem,4vw,3.2rem);font-style:italic;line-height:1.15;max-width:22ch}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3rem}
+.val{padding:2rem;border:1px solid var(--line);border-radius:26px;background:rgba(255,255,255,.45)}
+.val i{font-style:normal;font-size:1.6rem;color:var(--acc)}.val h3{font-size:1.7rem;margin:.7rem 0 .4rem}.val p{color:var(--muted)}
+@media(max-width:900px){.timeline,.strip,.values{grid-template-columns:1fr}.scard{min-height:300px}}
+
+.band{position:relative;border-radius:34px;overflow:hidden;min-height:520px;display:flex;align-items:flex-end;color:#fff;box-shadow:0 36px 90px rgba(60,40,20,.30)}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,12,6,.78),rgba(20,12,6,.15) 65%)}
+.band div{position:relative;z-index:2;padding:3rem;max-width:36rem}.band h2{color:#fff}.band p{color:rgba(255,248,238,.88);margin:1rem 0 1.6rem}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+@media print{nav,.sticky,.ribbon,.marquee,.ctrl{display:none}section{padding:2rem 0}.rv{opacity:1;transform:none}}
+@media(max-width:900px){.band{min-height:440px}.band div{padding:1.8rem}}
+</style></head><body>
+<div class="ribbon">Preview concept for <b>Vision32 Dental Clinic</b> · sample imagery · final photos, prices &amp; details to be confirmed by the clinic</div>
+<nav><div class="navin"><a class="logo" href="#home"><span class="mark">V32</span>Vision32<span style="color:var(--acc)">Dental</span></a>
+<div class="links"><a href="#treatments">Treatments</a><a href="#studio">The Clinic</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div>
+<a class="navcta" href="#book">Book a visit</a></div></nav>
+
+<header class="hero" id="home">
+<span class="hud tl">Kadipur Mandi Road<br><b>Shakti Park · Gurugram</b></span>
+<span class="hud tr">Morning 9 AM – 2 PM<br><b>Evening 5 – 8 PM</b></span>
+<span class="hud bl">Implants · Aligners<br>Root Canal · Whitening</span>
+<span class="hud br">Scroll to explore ↓</span>
+<div class="wrap hero-grid"><div>
+<p class="eyebrow">Vision32 Dental Clinic</p>
+<h1 class="giant">Vision<span style="color:var(--acc)">32</span><span class="thin">a better smile, beautifully composed.</span></h1>
+<p class="sub">Modern dentistry on Kadipur Mandi Road, near Rockford School — implants, clear aligners, painless-first root canal care and whitening, explained clearly before any treatment begins.</p>
+<div class="ctas"><a class="btn btn-a" href="#book">Book on WhatsApp →</a><a class="btn btn-g" href="#treatments">Explore treatments</a></div>
+<div class="meta"><div><b>9–2 · 5–8</b><span>Morning &amp; evening hours</span></div><div><b>6</b><span>Treatment areas</span></div><div><b>Shakti Park</b><span>Kadipur, Gurugram</span></div></div>
+</div>
+<div class="hero-img"><span class="ring r1"></span><span class="ring r2"></span>
+<div class="arch"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/tooth-hero.webp" alt="Glossy white molar floating above a round beige pedestal — sample imagery" fetchpriority="high"></div>
+<div class="chip c1"><b>Near Rockford School</b>Kadipur Mandi Road</div>
+<div class="chip c2"><b>Open today</b>9 AM – 2 PM · 5 – 8 PM</div>
+</div></div></header>
+
+<div class="marquee"><div class="mq"><span>Dental Implants</span><i>✦</i><span>Clear Aligners</span><i>✦</i><span>Root Canal</span><i>✦</i><span>Teeth Whitening</span><i>✦</i><span>Cleaning & Check-ups</span><i>✦</i><span>Smile Designing</span><i>✦</i><span>Dental Implants</span><i>✦</i><span>Clear Aligners</span><i>✦</i><span>Root Canal</span><i>✦</i><span>Teeth Whitening</span><i>✦</i><span>Cleaning & Check-ups</span><i>✦</i><span>Smile Designing</span><i>✦</i></div></div>
+
+<section id="treatments"><div class="wrap shead rv"><div><p class="eyebrow">Treatments</p><h2>Care, tailored<br>to <em>your</em> smile.</h2>
+<p class="lead" style="margin-top:1rem">Swipe through the treatment areas. Every plan starts with an examination and a clear explanation — costs are confirmed by the clinic for your case, never guessed online.</p></div>
+<div class="ctrl"><span class="count">01 / 06</span><button class="prev" aria-label="Previous treatment">←</button><button class="next" aria-label="Next treatment">→</button></div></div>
+<div class="track"><article class="panel"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/implant.jpg" alt="Dental Implants — sample imagery" loading="lazy"><div class="pbody"><span class="no">01 · Treatment</span><h3>Dental Implants</h3><p>A fixed, natural-feeling replacement for a missing tooth — planned around your bite, bone and comfort, step by step.</p><a href="#book">Ask on WhatsApp →</a></div></article><article class="panel"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/aligner.webp" alt="Clear Aligners — sample imagery" loading="lazy"><div class="pbody"><span class="no">02 · Treatment</span><h3>Clear Aligners</h3><p>Straighten discreetly with removable clear trays. Ask the clinic whether aligners suit your teeth and lifestyle.</p><a href="#book">Ask on WhatsApp →</a></div></article><article class="panel"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/rootcanal.jpg" alt="Root Canal Treatment — sample imagery" loading="lazy"><div class="pbody"><span class="no">03 · Treatment</span><h3>Root Canal Treatment</h3><p>Save a painful or infected tooth instead of losing it — gentle, single-visit-first approach wherever the case allows.</p><a href="#book">Ask on WhatsApp →</a></div></article><article class="panel"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/whitening.jpg" alt="Teeth Whitening — sample imagery" loading="lazy"><div class="pbody"><span class="no">04 · Treatment</span><h3>Teeth Whitening</h3><p>Lift years of tea, coffee and everyday staining for a brighter, still-natural smile.</p><a href="#book">Ask on WhatsApp →</a></div></article><article class="panel"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/preventive.webp" alt="Cleaning & Check-ups — sample imagery" loading="lazy"><div class="pbody"><span class="no">05 · Treatment</span><h3>Cleaning & Check-ups</h3><p>Scaling, polishing and a careful check-up that catches small problems while they are still small.</p><a href="#book">Ask on WhatsApp →</a></div></article><article class="panel"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/cosmetic.jpg" alt="Smile Designing — sample imagery" loading="lazy"><div class="pbody"><span class="no">06 · Treatment</span><h3>Smile Designing</h3><p>Veneers, bonding and cosmetic corrections composed around your face — not a template smile.</p><a href="#book">Ask on WhatsApp →</a></div></article></div>
+<div class="wrap"><div class="bar"><i></i></div></div></section>
+
+<section class="dark" id="studio"><div class="wrap split">
+<div class="bigimg rv"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/interior.webp" alt="Warm beige dental studio interior — sample imagery" loading="lazy" data-par="-0.04"><span class="tag">The clinic · sample imagery</span></div>
+<div class="rv"><p class="eyebrow">Inside Vision32</p><h2>A dental clinic,<br>not a <em>waiting room.</em></h2>
+<p class="lead" style="margin-top:1.2rem">Calm interiors, unhurried explanations and treatment planned around you. This preview shows how the clinic's own photographs and story will sit here once supplied.</p>
+<div class="feats">
+<div><i>01</i><b>Listen first</b><span>Your concern, history and comfort come before any instrument.</span></div>
+<div><i>02</i><b>Explain clearly</b><span>Options, sittings and costs discussed in plain language.</span></div>
+<div><i>03</i><b>Treat gently</b><span>Comfort-first technique, especially for anxious patients.</span></div>
+<div><i>04</i><b>Review &amp; maintain</b><span>Follow-ups and cleaning reminders so results last.</span></div>
+</div></div></div></section>
+
+<section><div class="wrap"><div class="shead rv"><div><p class="eyebrow">Smile difference</p><h2>Drag to see the<br><em>difference</em> care makes.</h2></div>
+<p class="lead">Illustrative slider with sample imagery — your result depends on your teeth, and the clinic will show you what is realistic for you.</p></div>
+<div class="ba rv" id="ba"><img class="before" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/smile.jpg" alt="Smile before treatment, illustrative" loading="lazy">
+<img class="after" src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/smile.jpg" alt="Smile after treatment, illustrative" loading="lazy">
+<span class="lab" style="left:1.1rem">Before</span><span class="lab" style="right:1.1rem">After</span>
+<span class="line"></span><span class="knob">↔</span></div></div></section>
+
+
+<section style="padding-top:1rem"><div class="wrap">
+<p class="eyebrow rv">Your visit, step by step</p><h2 class="rv">No surprises.<br><em>Just a clear plan.</em></h2>
+<div class="timeline rv">
+<div class="tstep"><span>Step 01</span><b>Book</b><p>Message on WhatsApp or call, and pick the morning (9–2) or evening (5–8) session that suits your day.</p></div>
+<div class="tstep"><span>Step 02</span><b>Examine</b><p>A careful check of teeth, gums and bite, with your concerns heard first — pain, gaps, alignment or stains.</p></div>
+<div class="tstep"><span>Step 03</span><b>Plan</b><p>Options explained in plain language: sittings, sequence and costs confirmed by the clinic before treatment.</p></div>
+<div class="tstep"><span>Step 04</span><b>Maintain</b><p>Review visits and cleaning reminders keep implants, aligners and natural teeth healthy for the long run.</p></div>
+</div>
+<div class="strip rv">
+<article class="scard"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/aligner.webp" alt="Clear aligners — sample imagery" loading="lazy"><div><h3>Straighten, discreetly</h3><p>Clear aligners that fit school, office and wedding season alike.</p></div></article>
+<article class="scard"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/implant.jpg" alt="Dental implant planning — sample imagery" loading="lazy"><div><h3>Eat with confidence</h3><p>Implants planned around your bite, not just the gap.</p></div></article>
+<article class="scard"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/whitening.jpg" alt="Teeth whitening — sample imagery" loading="lazy"><div><h3>Bright, still natural</h3><p>Whitening that lifts stains without an artificial look.</p></div></article>
+</div>
+<div class="values rv">
+<div class="val"><i>✦</i><h3>Comfort first</h3><p>Anxious about the chair? Say so — pacing, breaks and clear warnings before every step.</p></div>
+<div class="val"><i>✦</i><h3>Honest options</h3><p>If a simpler treatment serves you better, that is the one put on the table first.</p></div>
+<div class="val"><i>✦</i><h3>Family hours</h3><p>Morning and evening sessions around school and office — near Rockford School, Shakti Park.</p></div>
+</div></div></section>
+<section id="gallery" style="padding-top:1rem"><div class="wrap"><div class="shead rv"><div><p class="eyebrow">Gallery</p><h2>Smiles that <em>speak</em> first.</h2></div>
+<p class="lead">Sample imagery for this preview — replaced with the clinic's real photographs in the final website.</p></div>
+<div class="gal rv"><button class="wide tall" data-cap="A bright, natural smile"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/smile.jpg" alt="A bright, natural smile" loading="lazy"></button><button class="wide" data-cap="Calm clinic interiors"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/interior.webp" alt="Calm clinic interiors" loading="lazy"></button><button class="" data-cap="Clear aligners"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/aligner.webp" alt="Clear aligners" loading="lazy"></button><button class="" data-cap="Whitening, gently done"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/whitening.jpg" alt="Whitening, gently done" loading="lazy"></button><button class="wide" data-cap="Implant planning"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/implant.jpg" alt="Implant planning" loading="lazy"></button><button class="" data-cap="Cosmetic dentistry"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/cosmetic.jpg" alt="Cosmetic dentistry" loading="lazy"></button><button class="" data-cap="Cleaning & check-ups"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/preventive.webp" alt="Cleaning & check-ups" loading="lazy"></button></div>
+</div></section>
+
+<section id="book" style="background:var(--bg2)"><div class="wrap book">
+<div class="rv"><p class="eyebrow">Book a visit</p><h2>Reserve your<br><em>chair time.</em></h2>
+<p class="lead" style="margin-top:1.2rem">Fill this in and it opens WhatsApp with your request ready to send to the clinic. Morning 9 AM – 2 PM, evening 5 – 8 PM.</p>
+<div class="feats"><div><i>◷</i><b>Hours</b><span>9 AM – 2 PM &amp; 5 – 8 PM</span></div>
+<div><i>⌖</i><b>Find us</b><span>Kadipur Mandi Road, near Rockford School, Shakti Park, Gurugram</span></div>
+<div><i>✆</i><b>WhatsApp</b><span>+91 99995 06709</span></div></div></div>
+<form class="rv" id="bookForm">
+<div class="frow"><div><label for="n">Your name</label><input id="n" required placeholder="Full name"></div>
+<div><label for="p">Phone</label><input id="p" type="tel" required placeholder="Mobile number"></div></div>
+<label for="t">Treatment</label><select id="t"><option>General check-up / cleaning</option><option>Dental implant</option><option>Clear aligners</option><option>Root canal</option><option>Teeth whitening</option><option>Tooth pain / urgent</option><option>Other</option></select>
+<div class="frow"><div><label for="d">Preferred date</label><input id="d" type="date"></div>
+<div><label for="s">Preferred time</label><select id="s"><option>Morning (9 AM – 2 PM)</option><option>Evening (5 – 8 PM)</option></select></div></div>
+<label for="m">Anything we should know?</label><textarea id="m" rows="3" placeholder="Pain, sensitivity, previous treatment…"></textarea>
+<button class="btn btn-a" type="submit">Send booking on WhatsApp →</button>
+<p class="note">Opens WhatsApp to the clinic number. Nothing is stored on this page.</p></form>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="band rv"><img src="https://narayansingh-robotics.github.io/ivory-and-arc-dental/assets/smile.jpg" alt="A bright, natural smile — sample imagery" loading="lazy"><div><p class="eyebrow" style="color:#f0d9ae">Visit us</p><h2>Ready when your smile is</h2><p>Tooth pain, a gap you hide in photos, or aligners you have been putting off — book the morning or evening session and leave with a clear, honest plan.</p><a class="btn btn-a" href="#book">Book on WhatsApp →</a></div></div></div></section>
+<section id="visit"><div class="wrap"><p class="eyebrow rv">Visit us</p><h2 class="rv">On Kadipur Mandi Road,<br><em>easy to reach.</em></h2>
+<div class="visit rv">
+<div class="vcard"><h3>Address</h3><p>Vision32 Dental Clinic<br>Kadipur Mandi Road, near Rockford School,<br>Shakti Park, Gurugram</p></div>
+<div class="vcard"><h3>Hours</h3><p>Morning · 9 AM – 2 PM<br>Evening · 5 PM – 8 PM<br>Call ahead on holidays.</p></div>
+<div class="vcard"><h3>Directions</h3><p>Open the clinic location in Google Maps and navigate straight here.</p><p style="margin-top:1rem"><a class="btn btn-g" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Vision32+Dental+Clinic+Kadipur+Mandi+Road+Shakti+Park+Gurugram">Open in Maps →</a></p></div>
+</div>
+<div class="faq rv" style="margin-top:4rem"><p class="eyebrow">Before you book</p>
+<details><summary>Do I need an appointment?</summary><p>Walk-ins are seen as slots allow, but a WhatsApp booking keeps your waiting time short — especially in the evening session.</p></details>
+<details><summary>How much will my treatment cost?</summary><p>It depends on your teeth and the plan you choose. The clinic examines first, then explains options and costs before starting — this preview intentionally shows no guessed prices.</p></details>
+<details><summary>I have severe tooth pain. What should I do?</summary><p>Message the clinic on WhatsApp describing the pain and ask for the earliest slot in the morning (9–2) or evening (5–8) session.</p></details>
+<details><summary>Are aligners right for me?</summary><p>Only an examination can say. Bring your questions to a consultation and the clinic will explain aligners versus braces for your case.</p></details>
+</div></div></section>
+
+<footer><div class="wrap"><p class="eyebrow" style="color:var(--acc2)">Vision32 Dental Clinic · Gurugram</p>
+<div class="giant2">Your smile.<br><em style="color:var(--acc2)">Our precision.</em></div>
+<div class="fgrid"><span>Kadipur Mandi Road, near Rockford School, Shakti Park, Gurugram</span>
+<span>9 AM – 2 PM · 5 – 8 PM</span><span>WhatsApp +91 99995 06709</span></div>
+<div class="fgrid"><span>Preview concept by Horizon Web Studio — horizonmarketinsights.com</span><span>Sample imagery · details to be confirmed by the clinic</span></div>
+</div></footer>
+<div class="sticky"><a href="tel:+919999506709" style="background:var(--white);color:var(--ink)">Call clinic</a>
+<a href="#book" style="background:var(--dark);color:var(--bg)">Book on WhatsApp</a></div>
+<div class="lb"><div><img alt=""><p></p></div></div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-addEventListener('scroll',()=>{const h=document.querySelector('.hero img.bg');if(h&&scrollY<innerHeight)h.style.translate='0 '+(scrollY*.18)+'px'},{passive:true});
-function book(e){e.preventDefault();const n=document.getElementById('bn').value||'there',s=document.getElementById('bs').value,d=document.getElementById('bd').value;
-const msg=encodeURIComponent(`Hello ${SHOP}, I am ${n}. I want to book: ${s}${d?' on '+d:''}. Please confirm.`);
-window.open(PHONE?`https://wa.me/${PHONE}?text=${msg}`:`https://wa.me/?text=${msg}`,'_blank')}
+const mq=matchMedia('(min-width:769px) and (prefers-reduced-motion: no-preference)');
+let tick=false;
+addEventListener('scroll',()=>{if(!mq.matches||tick)return;tick=true;requestAnimationFrame(()=>{document.querySelectorAll('[data-par]').forEach(el=>{const r=el.parentElement.getBoundingClientRect();el.style.transform=`translateY(${(r.top+r.height/2-innerHeight/2)*parseFloat(el.dataset.par)}px) scale(1.12)`});tick=false})},{passive:true});
+const track=document.querySelector('.track');let idx=0;
+function go(i){const cards=[...track.children];idx=Math.max(0,Math.min(i,cards.length-1));track.scrollTo({left:cards[idx].offsetLeft-track.offsetLeft-24,behavior:'smooth'});document.querySelector('.count').textContent=String(idx+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');document.querySelector('.bar i').style.width=((idx+1)/cards.length*100)+'%'}
+document.querySelector('.prev').onclick=()=>go(idx-1);document.querySelector('.next').onclick=()=>go(idx+1);
+track.addEventListener('scroll',()=>{const cards=[...track.children];let best=0,bd=1e9;cards.forEach((c,i)=>{const d=Math.abs(c.offsetLeft-track.offsetLeft-24-track.scrollLeft);if(d<bd){bd=d;best=i}});if(best!==idx){idx=best;document.querySelector('.count').textContent=String(idx+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');document.querySelector('.bar i').style.width=((idx+1)/cards.length*100)+'%'}},{passive:true});
+const lb=document.querySelector('.lb'),lbi=lb.querySelector('img'),lbc=lb.querySelector('p');
+document.querySelectorAll('.gal button').forEach(b=>b.onclick=()=>{lbi.src=b.querySelector('img').src;lbc.textContent=b.dataset.cap;lb.classList.add('open')});
+lb.onclick=()=>lb.classList.remove('open');
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+const nav=document.querySelector('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+</script>
+
+<script>
+const ba=document.getElementById('ba');
+function setBA(x){const r=ba.getBoundingClientRect();ba.style.setProperty('--x',Math.max(4,Math.min(96,(x-r.left)/r.width*100))+'%')}
+ba.addEventListener('pointerdown',e=>{ba.setPointerCapture(e.pointerId);setBA(e.clientX);const mv=ev=>setBA(ev.clientX);ba.addEventListener('pointermove',mv);ba.addEventListener('pointerup',()=>ba.removeEventListener('pointermove',mv),{once:true})});
+document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefault();
+const v=id=>document.getElementById(id).value.trim();
+const msg=`Hello Vision32 Dental Clinic, I would like to book a visit.%0A%0AName: ${encodeURIComponent(v('n'))}%0APhone: ${encodeURIComponent(v('p'))}%0ATreatment: ${encodeURIComponent(v('t'))}%0APreferred date: ${encodeURIComponent(v('d')||'Flexible')}%0APreferred time: ${encodeURIComponent(v('s'))}%0ANote: ${encodeURIComponent(v('m')||'-')}`;
+open('https://wa.me/919999506709?text='+msg,'_blank')});
 </script></body></html>
