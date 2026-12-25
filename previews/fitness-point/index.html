@@ -1,81 +1,218 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fitness Point — Sector 7, Gurugram</title><meta name="description" content="Fitness Point, Sector 7, Gurugram. Weight training, aerobics and personal training on Main Road, Sector 7.">
-<style>:root{--ac:#ff5a2a}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{background:#0a0a0b;color:#f5f1e8;font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
-.sans{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:linear-gradient(#000c,#0000)}
-.logo{font-size:15px;letter-spacing:.35em;font-weight:700}.logo b{color:var(--ac)}
-nav a{color:#f5f1e8;text-decoration:none;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-left:26px}
-.btn{display:inline-block;background:var(--ac);color:#111;padding:16px 34px;border-radius:999px;text-decoration:none;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;transition:.3s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 14px 34px #000a}
-.btn.ghost{background:transparent;color:#fff;border:1px solid #ffffff88}
-.hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;padding:0 5vw 9vh;overflow:hidden}
-.hero img.bg{position:absolute;inset:0;width:100%;height:112%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
-.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0007,#0002 40%,#0a0a0b 96%)}
-.hero .in{position:relative;z-index:2;max-width:900px}
-.eyebrow{letter-spacing:.4em;text-transform:uppercase;font-size:12px;color:var(--ac);margin-bottom:18px}
-h1{font-size:clamp(44px,9vw,104px);line-height:.98;font-weight:800;letter-spacing:-.01em}
-h1 em{color:var(--ac);font-style:italic}
-.sub{font-size:clamp(16px,2.4vw,21px);opacity:.88;margin:22px 0 32px;max-width:620px;line-height:1.55}
-.meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.chip{border:1px solid #ffffff44;border-radius:999px;padding:9px 18px;font-size:13px;background:#0006}
-.marquee{overflow:hidden;border-block:1px solid #ffffff22;padding:16px 0;white-space:nowrap}
-.marquee div{display:inline-block;animation:mq 26s linear infinite;font-size:15px;letter-spacing:.35em;text-transform:uppercase;color:#ffffffbb}
-@keyframes mq{to{transform:translateX(-50%)}}
-section{padding:11vh 5vw}
-h2{font-size:clamp(32px,5.5vw,58px);line-height:1.05;margin-bottom:14px}h2 em{color:var(--ac);font-style:italic}
-.lead{opacity:.8;max-width:640px;line-height:1.65;margin-bottom:48px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
-.card{border-radius:20px;overflow:hidden;background:#141416;border:1px solid #ffffff18;transition:.35s}
-.card:hover{transform:translateY(-8px);border-color:var(--ac)}
-.card img{width:100%;height:210px;object-fit:cover;display:block}
-.card .p{padding:24px}.card h3{font-size:22px;margin-bottom:8px}.card p{opacity:.78;line-height:1.6;font-size:15px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
-.split img{width:100%;height:520px;object-fit:cover;border-radius:24px}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.gal img{width:100%;height:280px;object-fit:cover;border-radius:18px;transition:.4s}
-.gal img:hover{transform:scale(1.03)}
-.book{background:linear-gradient(135deg,#17171a,#101012);border:1px solid #ffffff1e;border-radius:28px;padding:6vh 5vw;display:grid;grid-template-columns:1.1fr .9fr;gap:5vw}
-input,select{width:100%;padding:16px;border-radius:12px;border:1px solid #ffffff2a;background:#0d0d0f;color:#fff;margin-bottom:14px;font-size:15px}
-footer{padding:60px 5vw;border-top:1px solid #ffffff1c;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;opacity:.85;font-size:14px;line-height:1.8}
-.wa{position:fixed;right:20px;bottom:20px;z-index:60;background:#25d366;color:#fff;padding:15px 24px;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 12px 30px #0009}
-.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
-@media(max-width:760px){.split,.book{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal img{height:180px}nav a:not(.btn){display:none}.split img{height:340px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style></head><body class="sans">
-<nav><div class="logo">FITNESS POINT <b>✦</b></div><div><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a class="btn" style="padding:11px 22px" href="https://wa.me/919711199816?text=Hello%20Fitness%20Point,%20I%20want%20to%20enquire.">Book a free trial</a></div></nav>
-<header class="hero"><img class="bg" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-performance.webp" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-performance-m.webp 800w, https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-performance.webp 1600w" alt="Fitness Point (sample photo)">
-<div class="in"><div class="eyebrow">Fitness Point · Sector 7, Gurugram</div><h1 style="font-family:Georgia,serif">Your point. Your <em>power.</em></h1>
-<p class="sub">Weight training, aerobics and personal training on Main Road, Sector 7.</p><a class="btn" href="#book">Book a free trial</a> <a class="btn ghost" href="#services">Explore</a>
-<div class="meta"><span class="chip">★ 4.7 ★ · 78 Google reviews</span><span class="chip">🕐 5:30–10 AM · 4–10:30 PM</span><span class="chip">📍 Sector 7, Gurugram</span></div></div></header>
-<div class="marquee"><div>FITNESS POINT &nbsp;✦&nbsp; SECTOR 7, GURUGRAM &nbsp;✦&nbsp; WEIGHT TRAINING &nbsp;✦&nbsp; AEROBICS &nbsp;✦&nbsp; PERSONAL TRAINING &nbsp;✦&nbsp; STRENGTH ZONE &nbsp;✦&nbsp; FITNESS POINT &nbsp;✦&nbsp; SECTOR 7, GURUGRAM &nbsp;✦&nbsp; WEIGHT TRAINING &nbsp;✦&nbsp; AEROBICS &nbsp;✦&nbsp; PERSONAL TRAINING &nbsp;✦&nbsp; STRENGTH ZONE &nbsp;✦&nbsp; </div></div>
-<section id="services"><div class="eyebrow">What we do</div><h2 style="font-family:Georgia,serif">Services, <em>done properly.</em></h2>
-<p class="lead">Everything below is a preview layout with sample photos — your real services, photos and prices will be added in the final website.</p>
-<div class="grid"><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-deadlift.webp" alt="Weight Training"><div class="p"><h3>Weight Training</h3><p>Free weights and machines for every level, from first day to advanced.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/gallery-turf.webp" alt="Aerobics"><div class="p"><h3>Aerobics</h3><p>Fat-burn batches that keep the energy high and results coming.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-portrait.webp" alt="Personal Training"><div class="p"><h3>Personal Training</h3><p>A coach who tracks your diet, form and progress every week.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-engine.webp" alt="Strength Zone"><div class="p"><h3>Strength Zone</h3><p>Serious equipment for serious lifters.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/gallery-aisle.webp" alt="Cardio Floor"><div class="p"><h3>Cardio Floor</h3><p>Warm up, cool down, build endurance.</p></div></article><article class="card rv"><img loading="lazy" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/plan-core.webp" alt="Diet Guidance"><div class="p"><h3>Diet Guidance</h3><p>Simple, practical nutrition that fits Indian food and your routine.</p></div></article></div></section>
-<section><div class="split"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-grit.webp" alt="Fitness Point (sample photo)">
-<div class="rv"><div class="eyebrow">The experience</div><h2 style="font-family:Georgia,serif">Sector 7 trains here.</h2>
-<p class="lead">Sample photos shown — your real gym photos will replace these in the final website.</p><a class="btn" href="https://wa.me/919711199816?text=Hello%20Fitness%20Point,%20I%20want%20to%20enquire.">Chat on WhatsApp</a></div></div></section>
-<section id="gallery"><div class="eyebrow">Gallery</div><h2 style="font-family:Georgia,serif">A look <em>inside.</em></h2>
-<p class="lead">Sample photos — replaced with your real photos in the final website.</p><div class="gal"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-grit.webp" alt="Fitness Point photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-overview.webp" alt="Fitness Point photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-ropes.webp" alt="Fitness Point photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-coach.webp" alt="Fitness Point photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/plan-pro.webp" alt="Fitness Point photo (sample)"><img loading="lazy" class="rv" src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-entry.webp" alt="Fitness Point photo (sample)"></div></section>
-<section id="book"><div class="book"><div class="rv"><div class="eyebrow">Free trial session</div>
-<h2 style="font-family:Georgia,serif">Book in <em>one tap.</em></h2>
-<p class="lead">Pick a service, tap the button — it opens WhatsApp with your booking already written. No calls, no waiting.</p>
-<p class="lead">🕐 5:30–10 AM · 4–10:30 PM<br>📍 Main Road, Sector 7, Gurugram</p></div>
-<form class="rv" onsubmit="book(event)"><input id="bn" placeholder="Your name" autocomplete="name">
-<select id="bs"><option>Weight Training</option><option>Aerobics</option><option>Personal Training</option><option>Strength Zone</option><option>Cardio Floor</option><option>Diet Guidance</option></select><input id="bd" type="date"><button class="btn" style="border:0;cursor:pointer;width:100%">Book a free trial →</button></form></div></section>
-<section id="visit" style="padding-top:0"><div class="eyebrow">Visit us</div><h2 style="font-family:Georgia,serif">Find <em>Fitness Point.</em></h2>
-<p class="lead">Main Road, Sector 7, Gurugram<br>🕐 5:30–10 AM · 4–10:30 PM</p>
-<a class="btn ghost" target="_blank" href="https://www.google.com/maps/search/Fitness+Point+Main+Road,+Sector+7,+Gurugram">Get directions →</a></section>
-<footer><div><b style="color:#fff">Fitness Point</b><br>Main Road, Sector 7, Gurugram<br>5:30–10 AM · 4–10:30 PM</div>
-<div>Preview concept by <a style="color:var(--ac)" href="https://horizonmarketinsights.com">Horizon Web Studio</a><br>horizonmarketinsights.com · WhatsApp 9211226933</div></footer>
-<a class="wa" href="https://wa.me/919711199816?text=Hello%20Fitness%20Point,%20I%20want%20to%20enquire.">💬 WhatsApp</a>
-<script>const SHOP="Fitness Point",PHONE="919711199816";
-const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-addEventListener('scroll',()=>{const h=document.querySelector('.hero img.bg');if(h&&scrollY<innerHeight)h.style.translate='0 '+(scrollY*.18)+'px'},{passive:true});
-function book(e){e.preventDefault();const n=document.getElementById('bn').value||'there',s=document.getElementById('bs').value,d=document.getElementById('bd').value;
-const msg=encodeURIComponent(`Hello ${SHOP}, I am ${n}. I want to book: ${s}${d?' on '+d:''}. Please confirm.`);
-window.open(PHONE?`https://wa.me/${PHONE}?text=${msg}`:`https://wa.me/?text=${msg}`,'_blank')}
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><link rel="icon" href="data:,">
+<title>Fitness Point — Sector 7, Gurugram | Preview Concept</title><meta name="description" content="Fitness Point, Sector 7 Main Road, Gurugram. 4.7 rated. Book a free trial on WhatsApp. Preview concept by Horizon Web Studio.">
+<link rel="preload" as="image" href="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-overview-m.webp" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" href="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-overview.webp" media="(min-width:761px)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0a09;--bg2:#121110;--panel:rgba(20,18,16,.84);--line:rgba(232,220,196,.16);--cream:#f2ead8;--muted:#b8ad97;--dim:#8a8071;--gold:#ff6a1a;--gold2:#ffb347;--gold-ink:#1d0e02;--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}body{background:var(--bg);color:var(--cream);font-family:Archivo,system-ui,sans-serif;font-weight:300;line-height:1.6;overflow-x:clip}
+img{max-width:100%;display:block}button{font-family:inherit;cursor:pointer;min-height:44px}a{color:inherit}::selection{background:var(--gold);color:var(--gold-ink)}
+h1,h2,h3,.anton{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.98}
+.kicker,.num{font-size:.68rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}@media(max-width:640px){.wrap{width:calc(100% - 32px)}}
+header{position:fixed;inset:0 0 auto;z-index:60;border-bottom:1px solid transparent;transition:.35s}header.scrolled{background:rgba(11,10,9,.86);backdrop-filter:blur(14px);border-color:var(--line)}
+.hbar{display:flex;align-items:center;gap:20px;padding:14px 0}.logo{text-decoration:none;line-height:.9;flex:none}.logo b{font-family:Anton;font-weight:400;font-size:1.55rem;letter-spacing:.06em;display:block}.logo b i{color:var(--gold);font-style:normal}.logo span{font-size:.55rem;letter-spacing:.5em;text-transform:uppercase;color:var(--muted)}
+nav.main{display:flex;gap:26px;margin-inline:auto}nav.main a{text-decoration:none;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;opacity:.85;padding:10px 2px}nav.main a:hover{color:var(--gold2);opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border-radius:999px;padding:13px 26px;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;border:1px solid transparent;transition:.2s;min-height:46px}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--gold-ink)}.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(11,10,9,.35);color:var(--cream);border-color:rgba(242,234,216,.4)}.btn-ghost:hover{border-color:var(--gold);color:var(--gold2)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:46px;height:46px;flex-direction:column;align-items:center;justify-content:center;gap:5px}.burger i{display:block;width:20px;height:2px;background:var(--cream)}
+@media(max-width:900px){nav.main{display:none;position:absolute;top:100%;left:16px;right:16px;flex-direction:column;gap:0;background:rgba(14,13,11,.97);border:1px solid var(--line);border-radius:16px;padding:10px 18px}nav.main.open{display:flex}nav.main a{padding:14px 2px;border-bottom:1px solid rgba(232,220,196,.08)}.burger{display:flex}.logo b{font-size:1.2rem}.logo span{display:none}.hbar .btn{padding:10px 14px;font-size:.62rem;letter-spacing:.12em;white-space:nowrap}}
+.progress{position:fixed;z-index:70;top:0;left:0;right:0;height:3px;background:rgba(242,234,216,.12)}.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+/* hero — FORGE cinematic scene */
+.hero{position:relative;min-height:100svh;overflow:hidden;background:#14110d;display:flex;align-items:center}
+.hero-bg,.zone-bg,.plan-bg{position:absolute;inset:0}.hero-bg img,.zone-bg img,.plan-bg img{width:100%;height:100%;object-fit:cover}
+.hero-bg img{transform:scale(1.08);animation:kenburns 18s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1.08) translate3d(-1.2%,0,0)}to{transform:scale(1.2) translate3d(1.2%,-1.4%,0)}}
+@keyframes kenburns-b{from{transform:scale(1.2) translate3d(1.2%,-1%,0)}to{transform:scale(1.08) translate3d(-1.2%,0,0)}}
+.hero::after,.zone-shade{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(120% 95% at 50% 42%,transparent 62%,rgba(5,4,3,.28) 100%),linear-gradient(180deg,rgba(11,10,9,.42),transparent 20%,transparent 58%,rgba(11,10,9,.78)),linear-gradient(90deg,rgba(11,10,9,.55),transparent 58%)}
+.grain{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.5;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
+.sweep{position:absolute;inset:-20% -60%;z-index:3;pointer-events:none;background:linear-gradient(100deg,transparent 42%,rgba(255,226,170,.14) 50%,transparent 58%);animation:sweepmove 2.2s cubic-bezier(.4,0,.2,1) .6s both}
+@keyframes sweepmove{0%{transform:translateX(-38%);opacity:0}18%{opacity:1}100%{transform:translateX(38%);opacity:0}}
+.scene-tag{position:absolute;z-index:6;top:94px;right:24px;font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;font-weight:600;background:rgba(14,12,10,.55);border:1px solid rgba(232,220,196,.18);border-radius:999px;padding:8px 14px;backdrop-filter:blur(8px)}.scene-tag b{color:var(--gold2)}
+.sample-tag{position:absolute;z-index:6;right:24px;bottom:24px;font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(242,234,216,.75);background:rgba(14,12,10,.5);border:1px solid var(--line);border-radius:999px;padding:6px 11px}
+.entry-copy{position:relative;z-index:6;width:min(1240px,100% - 40px);margin-inline:auto;padding:130px 0 110px}
+.entry-copy::before{content:"";position:absolute;inset:70px auto 40px -46px;width:min(760px,100%);z-index:-1;background:radial-gradient(90% 90% at 32% 42%,rgba(10,9,8,.62),rgba(10,9,8,.28) 58%,transparent 78%)}
+.entry-copy .kicker{display:flex;align-items:center;gap:14px}.entry-copy .kicker::before{content:"";width:44px;height:1px;background:var(--gold)}
+.entry-copy h1{font-size:clamp(3.4rem,10.5vw,9.5rem);margin:16px 0 12px;text-shadow:0 18px 50px rgba(0,0,0,.7)}
+.entry-copy h1 .outline{color:transparent;-webkit-text-stroke:2px var(--cream)}.entry-copy h1 em{font-style:normal;color:var(--gold)}
+.lede{max-width:520px;color:#efe4cb;font-size:1.02rem;margin:8px 0 22px;text-shadow:0 4px 24px rgba(0,0,0,.85)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 26px}.chip{border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;background:rgba(14,12,10,.55);color:var(--cream)}.chip b{color:var(--gold2)}button.chip.on{background:var(--gold);color:var(--gold-ink);border-color:var(--gold);font-weight:700}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}.hint{position:absolute;z-index:6;left:max(20px,calc((100% - 1240px)/2));bottom:24px;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(242,234,216,.8);line-height:1.9}
+.dots{position:absolute;z-index:6;right:24px;bottom:64px;display:flex;flex-direction:column;gap:4px}.dots a{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;text-decoration:none}.dots i{width:8px;height:8px;border-radius:50%;background:rgba(242,234,216,.45);display:block}.dots a:hover i{background:var(--gold);transform:scale(1.5)}
+.marquee{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:14px 0}.marquee-track{display:flex;width:max-content;animation:slide 26s linear infinite}.marquee span{font-family:Anton;text-transform:uppercase;font-size:1.05rem;letter-spacing:.14em;padding:0 22px;white-space:nowrap;color:var(--muted)}.marquee span b{color:var(--gold);font-weight:400}@keyframes slide{to{transform:translateX(-50%)}}
+.reveal{opacity:.12;transform:translateY(36px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}.reveal.in{opacity:1;transform:none}
+.section{padding:110px 0}@media(max-width:640px){.section{padding:76px 0}}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:42px}.sec-head h2{font-size:clamp(2.4rem,6vw,4.4rem);margin-top:12px}.sec-head h2 em{font-style:normal;color:var(--gold)}.sec-head p{color:var(--muted);max-width:460px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}.stat{padding:34px 26px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat b{font-family:Anton;font-weight:400;font-size:clamp(1.8rem,4vw,3rem);display:block;color:var(--cream)}.stat b i{color:var(--gold);font-style:normal}.stat span{font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--dim)}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat{border-bottom:1px solid var(--line)}}
+/* full-bleed zones — FORGE tour scenes, stacked */
+.zone{position:relative;min-height:94svh;overflow:hidden;display:flex;align-items:flex-end;background:#14110d}
+.zone-bg img{transform:scale(1.1)}.zone.live .zone-bg img{animation:kenburns 16s ease-in-out infinite alternate}.zone.live:nth-of-type(even) .zone-bg img{animation-name:kenburns-b}
+.overview-word{position:absolute;z-index:3;top:8%;left:50%;transform:translateX(-50%);font-family:Anton;font-size:clamp(4rem,15vw,13rem);line-height:1;letter-spacing:.04em;color:transparent;-webkit-text-stroke:2px rgba(242,234,216,.42);pointer-events:none;white-space:nowrap;text-transform:uppercase}
+.glass{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);backdrop-filter:blur(16px);padding:30px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.zone-panel{position:relative;z-index:6;margin:120px max(20px,calc((100% - 1240px)/2)) 92px;width:min(460px,calc(100% - 40px))}
+.zone-panel.right{margin-left:auto}.zone-panel h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 8px}.zone-panel p{color:#d8cdb2;font-size:.94rem}
+.zone-panel ul{list-style:none;margin:16px 0 22px;display:grid;gap:8px}.zone-panel li{display:flex;gap:12px;align-items:baseline;font-size:.92rem}.zone-panel li::before{content:"";width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex:none}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.hotspot{position:absolute;z-index:7;top:38%;right:9%;display:flex;align-items:center;gap:8px;background:rgba(14,12,10,.9);border:1px solid var(--gold);color:var(--cream);border-radius:999px;padding:8px 14px 8px 10px;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;backdrop-filter:blur(8px);min-height:38px}
+.hotspot i{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(255,255,255,.4);animation:pulse 2.2s infinite}@keyframes pulse{70%{box-shadow:0 0 0 12px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.zone.dim{opacity:.35;filter:saturate(.4)}.zone{transition:opacity .4s}
+/* plans: large image-led panels */
+.plans{display:grid;gap:18px}.plan{position:relative;min-height:440px;overflow:hidden;border-radius:22px;border:1px solid var(--line);display:flex;align-items:flex-end}
+.plan-bg img{transition:transform 1.2s cubic-bezier(.16,1,.3,1)}.plan:hover .plan-bg img{transform:scale(1.06)}
+.plan-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,9,.82),rgba(11,10,9,.25) 62%,transparent),linear-gradient(0deg,rgba(11,10,9,.7),transparent 55%)}
+.plan-in{position:relative;z-index:2;padding:42px;max-width:560px}.plan-in h3{font-size:clamp(2rem,5vw,3.6rem);margin:10px 0}.plan-in p{color:#d8cdb2}.ask{margin:18px 0;font-family:Anton;text-transform:uppercase;letter-spacing:.08em;color:var(--gold2);font-size:1.15rem}
+/* gallery drag strip */
+.g-strip{display:flex;gap:16px;overflow-x:auto;padding:6px max(20px,calc((100% - 1240px)/2)) 22px;scroll-snap-type:x mandatory;cursor:grab;scrollbar-width:none}.g-strip::-webkit-scrollbar{display:none}.g-strip:active{cursor:grabbing}
+.g-item{position:relative;flex:0 0 min(72vw,760px);height:min(68vh,560px);border-radius:20px;overflow:hidden;scroll-snap-align:center;border:1px solid var(--line)}.g-item img{width:100%;height:100%;object-fit:cover}
+.g-item figcaption{position:absolute;left:18px;bottom:18px;z-index:2;background:rgba(14,12,10,.72);border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase}.g-item figcaption b{color:var(--gold2)}.g-item figcaption span{color:var(--dim);margin-left:10px}
+/* booking + location */
+.book-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:stretch}@media(max-width:900px){.book-grid{grid-template-columns:1fr}}
+form.trial{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:36px;backdrop-filter:blur(16px);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+form.trial h3{font-size:clamp(1.9rem,4vw,2.8rem);margin:10px 0 8px}form.trial>p{color:var(--muted);margin-bottom:24px}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.f-grid{grid-template-columns:1fr}}
+label{display:grid;gap:7px;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:600}
+input,select{width:100%;background:rgba(11,10,9,.65);border:1px solid var(--line);border-radius:12px;color:var(--cream);padding:14px 15px;font:400 1rem Archivo;min-height:50px;color-scheme:dark}
+input:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}form .btn{width:100%;margin-top:18px}.fine{font-size:.8rem;color:var(--dim);margin-top:12px;text-align:center}
+.loc{position:relative;overflow:hidden;border-radius:22px;border:1px solid var(--line);min-height:520px;display:flex;align-items:flex-end}.loc>picture{position:absolute;inset:0}.loc>picture img{width:100%;height:100%;object-fit:cover}
+.loc-in{position:relative;z-index:2;margin:22px;width:calc(100% - 44px)}.loc-in h3{font-size:2rem;margin:8px 0}.loc-in p{color:#d8cdb2}
+.times{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.times div{border:1px solid var(--line);border-radius:14px;padding:14px;background:rgba(11,10,9,.45)}.times b{font-family:Anton;font-weight:400;font-size:1.25rem;display:block}.times span{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.faq{border-top:1px solid var(--line)}.faq:last-child{border-bottom:1px solid var(--line)}
+.faq button{width:100%;background:none;border:0;color:var(--cream);display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;padding:22px 4px;font-size:1.05rem;font-weight:500}.faq button span{color:var(--gold);font-size:1.5rem;transition:.3s}.faq.open button span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s cubic-bezier(.16,1,.3,1)}.faq-a p{color:var(--muted);padding:0 4px 24px;max-width:760px}
+footer{border-top:1px solid var(--line);background:#080707;padding:70px 0 40px;overflow:hidden}
+.foot-big{font-family:Anton;font-size:clamp(3.4rem,12.5vw,10.5rem);line-height:.95;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(242,234,216,.3);text-align:center}.foot-big em{font-style:normal;color:var(--gold);-webkit-text-stroke:0}
+.studio-cta{max-width:760px;margin:44px auto 0;text-align:center;background:var(--bg2);border:1px solid var(--gold);border-radius:20px;padding:38px 30px}.studio-cta h3{font-size:clamp(1.7rem,4.5vw,2.5rem);margin-bottom:12px}.studio-cta p{color:var(--muted);margin-bottom:24px}
+.foot-meta{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:24px;border-top:1px solid rgba(232,220,196,.08);color:var(--dim);font-size:.82rem}
+.wa-float{position:fixed;z-index:65;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:#25d366;color:#062b16;text-decoration:none;font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:15px 20px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.toast{position:fixed;z-index:95;left:50%;bottom:24px;transform:translate(-50%,80px);opacity:0;visibility:hidden;background:var(--gold);color:var(--gold-ink);font-weight:700;font-size:.86rem;border-radius:999px;padding:14px 26px;transition:.45s;max-width:calc(100% - 32px);text-align:center}.toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
+@media(max-width:760px){.grain,.sweep,.hint,.dots,.hotspot{display:none}.scene-tag{top:82px;right:14px;font-size:.56rem;padding:7px 11px}.entry-copy{padding:120px 0 96px;width:calc(100% - 32px)}.entry-copy h1{font-size:clamp(3rem,15vw,4.6rem)}.hero-cta .btn{padding:12px 17px;font-size:.64rem;letter-spacing:.14em}
+header.scrolled,.glass,form.trial,.scene-tag{backdrop-filter:none;-webkit-backdrop-filter:none}.glass{background:rgba(18,16,13,.96);box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.zone{min-height:92svh}.zone-panel{margin:110px 16px 76px;width:auto;padding:22px}.zone-panel ul{gap:6px}.overview-word{top:11%}
+.plan{min-height:480px}.plan-in{padding:28px 22px}.g-item{flex-basis:86vw;height:58vh}form.trial{padding:28px 22px}.sample-tag{right:14px;bottom:14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="progress"><i id="prog"></i></div>
+<header id="hdr"><div class="wrap hbar"><a class="logo" href="#top"><b>FITNESS<i>.</i></b><span>Point · Sector 7</span></a>
+<nav class="main" id="nav"><a href="#tour">Tour</a><a href="#plans">Plans</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></nav>
+<a class="btn btn-gold" href="#trial">Free trial</a><button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></div></header>
+
+<section class="hero" id="top" data-tag="01 · Entry"><picture class="hero-bg"><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-overview-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-overview.webp" alt="Fitness Point — sample imagery" fetchpriority="high" decoding="async"></picture>
+<div class="grain"></div><div class="sweep"></div><div class="scene-tag"><b>01</b> · Entry</div>
+<div class="entry-copy"><p class="kicker">Sector 7 Main Road · Gurugram · ★ 4.7</p><h1>Fitness<br><span class="outline">Point</span><em>.</em></h1><p class="lede">Weight training, aerobics and personal training on Sector 7 Main Road. Tour the floor below — then book your first session free on WhatsApp.</p>
+<div class="chips"><span class="chip"><b>★ 4.7</b> · 78 reviews</span><span class="chip">Sector 7, Gurugram</span><span class="chip">5:30–10 AM · 4–10:30 PM</span></div>
+<div class="hero-cta"><a class="btn btn-gold" href="#trial">Book free trial</a><a class="btn btn-ghost" href="#tour">Take the tour ↓</a></div></div>
+<p class="hint">Scroll · Tour the floor<br>Zone by zone</p>
+<div class="dots" aria-label="Tour stops"><a href="#weights" aria-label="Weight Training"><i></i></a><a href="#aerobics" aria-label="Aerobics"><i></i></a><a href="#pt" aria-label="Personal Training"><i></i></a><a href="#floor" aria-label="The Floor"><i></i></a></div>
+<span class="sample-tag">Sample imagery · Preview concept</span></section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"><span>Weight Training <b>◆</b></span><span>Aerobics <b>◆</b></span><span>Personal Training <b>◆</b></span><span>Sector 7 <b>◆</b></span><span>Morning Batches <b>◆</b></span><span>Evening Batches <b>◆</b></span><span>Free Trial <b>◆</b></span></div></div>
+
+<section class="wrap"><div class="stats reveal">
+<div class="stat"><b>4.7<i>★</i></b><span>Google rating</span></div>
+<div class="stat"><b>78</b><span>Reviews</span></div>
+<div class="stat"><b>3</b><span>Ways to train</span></div>
+<div class="stat"><b>Sector 7</b><span>Gurugram</span></div></div></section>
+
+<section class="section wrap" style="padding-bottom:56px"><div class="sec-head reveal"><div><p class="kicker">01 · The tour</p><h2>Inside <em>Fitness Point.</em></h2></div>
+<div><p>Pick a goal and the floor lights up for it. Every zone below is a full scene — scroll through like you are walking in.</p>
+<div class="chips" style="margin-top:18px"><button class="chip on" type="button" data-filter="all">All zones</button><button class="chip" type="button" data-filter="weights">Weight Training</button><button class="chip" type="button" data-filter="aerobics">Aerobics</button><button class="chip" type="button" data-filter="pt">Personal Training</button><button class="chip" type="button" data-filter="floor">The Floor</button></div></div></div></section>
+
+<div id="tour"><section class="zone reveal-zone" id="weights" data-tag="02 · Weight Training">
+        <picture class="zone-bg"><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-performance-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-performance.webp" alt="The Iron Floor — sample imagery" loading="lazy" decoding="async"></picture>
+        <div class="zone-shade"></div><div class="overview-word" aria-hidden="true">Weights</div>
+        <div class="scene-tag"><b>02</b> · Weight Training</div>
+        <span class="sample-tag">Sample imagery · Preview concept</span>
+        <aside class="glass zone-panel reveal"><p class="num">02 · Weight Training</p><h2>The Iron Floor</h2><p>The main event at Fitness Point — a proper weight-training floor for building strength and muscle, session after session.</p><ul><li>Weight training</li><li>Strength & muscle building</li><li>Train morning or evening</li></ul>
+        <div class="row"><a class="btn btn-gold" href="#trial">Try it free</a><a class="btn btn-ghost" href="https://wa.me/919711199816?text=Hi%20Fitness%20Point%2C%20I%20want%20to%20know%20more%20about%20weight%20training." target="_blank" rel="noopener">Ask on WhatsApp</a></div></aside>
+        <button class="hotspot" type="button" data-goal="weights"><i></i>Iron floor</button></section><section class="zone reveal-zone" id="aerobics" data-tag="03 · Aerobics">
+        <picture class="zone-bg"><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-engine-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-engine.webp" alt="Aerobics Studio — sample imagery" loading="lazy" decoding="async"></picture>
+        <div class="zone-shade"></div><div class="overview-word" aria-hidden="true">Move</div>
+        <div class="scene-tag"><b>03</b> · Aerobics</div>
+        <span class="sample-tag">Sample imagery · Preview concept</span>
+        <aside class="glass zone-panel right reveal"><p class="num">03 · Aerobics</p><h2>Aerobics Studio</h2><p>Rhythm, sweat and stamina. Aerobics sessions to burn, move and stay consistent — the fun way to do cardio.</p><ul><li>Aerobics sessions</li><li>Cardio & stamina</li><li>Group energy</li></ul>
+        <div class="row"><a class="btn btn-gold" href="#trial">Try it free</a><a class="btn btn-ghost" href="https://wa.me/919711199816?text=Hi%20Fitness%20Point%2C%20I%20want%20to%20know%20more%20about%20aerobics." target="_blank" rel="noopener">Ask on WhatsApp</a></div></aside>
+        <button class="hotspot" type="button" data-goal="aerobics"><i></i>Aerobics</button></section><section class="zone reveal-zone" id="pt" data-tag="04 · Personal Training">
+        <picture class="zone-bg"><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-kettle-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-kettle.webp" alt="Train With a Coach — sample imagery" loading="lazy" decoding="async"></picture>
+        <div class="zone-shade"></div><div class="overview-word" aria-hidden="true">Coach</div>
+        <div class="scene-tag"><b>04</b> · Personal Training</div>
+        <span class="sample-tag">Sample imagery · Preview concept</span>
+        <aside class="glass zone-panel reveal"><p class="num">04 · Personal Training</p><h2>Train With a Coach</h2><p>Personal training for people who want a plan and someone watching their form — no guessing, just progress.</p><ul><li>Personal training</li><li>Form correction</li><li>A plan built around you</li></ul>
+        <div class="row"><a class="btn btn-gold" href="#trial">Try it free</a><a class="btn btn-ghost" href="https://wa.me/919711199816?text=Hi%20Fitness%20Point%2C%20I%20want%20to%20know%20more%20about%20personal%20training." target="_blank" rel="noopener">Ask on WhatsApp</a></div></aside>
+        <button class="hotspot" type="button" data-goal="pt"><i></i>1-on-1 coaching</button></section><section class="zone reveal-zone" id="floor" data-tag="05 · The Floor">
+        <picture class="zone-bg"><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-entry-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-entry.webp" alt="Your Neighbourhood Gym — sample imagery" loading="lazy" decoding="async"></picture>
+        <div class="zone-shade"></div><div class="overview-word" aria-hidden="true">Point</div>
+        <div class="scene-tag"><b>05</b> · The Floor</div>
+        <span class="sample-tag">Sample imagery · Preview concept</span>
+        <aside class="glass zone-panel right reveal"><p class="num">05 · The Floor</p><h2>Your Neighbourhood Gym</h2><p>Right on Sector 7 Main Road — close to home, open early and late, so training fits around work and college.</p><ul><li>Sector 7 Main Road</li><li>Morning 5:30–10 AM</li><li>Evening 4–10:30 PM</li></ul>
+        <div class="row"><a class="btn btn-gold" href="#trial">Try it free</a><a class="btn btn-ghost" href="https://wa.me/919711199816?text=Hi%20Fitness%20Point%2C%20I%20want%20to%20know%20more%20about%20membership." target="_blank" rel="noopener">Ask on WhatsApp</a></div></aside>
+        <button class="hotspot" type="button" data-goal="floor"><i></i>Sector 7</button></section></div>
+
+<section class="section wrap" id="plans"><div class="sec-head reveal"><div><p class="kicker">02 · Membership</p><h2>Pick your <em>weapon.</em></h2></div>
+<p>No prices pasted here — plans change, offers change. Message the gym and get the current plan that fits your goal.</p></div>
+<div class="plans"><article class="plan reveal"><picture class="plan-bg"><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/plan-core-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/plan-core.webp" alt="Weight Training — sample imagery" loading="lazy" decoding="async"></picture><div class="plan-shade"></div><div class="plan-in"><p class="num">01 · Plan</p><h3>Weight Training</h3><p>Full access to the iron floor for strength and muscle — morning and evening sessions to fit your day.</p><p class="ask">Ask on WhatsApp for plans</p><a class="btn btn-gold" href="https://wa.me/919711199816?text=Hi%20Fitness%20Point%2C%20please%20share%20your%20Weight%20Training%20plan%20details." target="_blank" rel="noopener">Get plan details</a></div></article><article class="plan reveal"><picture class="plan-bg"><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/plan-pro-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/plan-pro.webp" alt="Aerobics — sample imagery" loading="lazy" decoding="async"></picture><div class="plan-shade"></div><div class="plan-in"><p class="num">02 · Plan</p><h3>Aerobics</h3><p>Group aerobics for cardio, stamina and consistency, with the energy of training together.</p><p class="ask">Ask on WhatsApp for plans</p><a class="btn btn-gold" href="https://wa.me/919711199816?text=Hi%20Fitness%20Point%2C%20please%20share%20your%20Aerobics%20plan%20details." target="_blank" rel="noopener">Get plan details</a></div></article><article class="plan reveal"><picture class="plan-bg"><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-portrait-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-portrait.webp" alt="Personal Training — sample imagery" loading="lazy" decoding="async"></picture><div class="plan-shade"></div><div class="plan-in"><p class="num">03 · Plan</p><h3>Personal Training</h3><p>One-on-one coaching with a plan and form checks, for faster and safer progress.</p><p class="ask">Ask on WhatsApp for plans</p><a class="btn btn-gold" href="https://wa.me/919711199816?text=Hi%20Fitness%20Point%2C%20please%20share%20your%20Personal%20Training%20plan%20details." target="_blank" rel="noopener">Get plan details</a></div></article></div></section>
+
+<section id="gallery" style="padding:20px 0 90px"><div class="wrap sec-head reveal"><div><p class="kicker">03 · Gallery</p><h2>Chalk, steel &amp; <em>warm light.</em></h2></div><p>Drag sideways. Photos are sample imagery for this preview concept — your real floor photos go here on the live site.</p></div>
+<div class="g-strip" id="gstrip"><figure class="g-item"><picture class=""><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/gallery-aisle-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/gallery-aisle.webp" alt="The aisle — sample imagery" loading="lazy" decoding="async"></picture><figcaption><b>01</b> · The aisle<span>Sample imagery</span></figcaption></figure><figure class="g-item"><picture class=""><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-grit-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-grit.webp" alt="Functional work — sample imagery" loading="lazy" decoding="async"></picture><figcaption><b>02</b> · Functional work<span>Sample imagery</span></figcaption></figure><figure class="g-item"><picture class=""><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-portrait-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-portrait.webp" alt="Coaching — sample imagery" loading="lazy" decoding="async"></picture><figcaption><b>03</b> · Coaching<span>Sample imagery</span></figcaption></figure><figure class="g-item"><picture class=""><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-coach-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-coach.webp" alt="Coach&#x27;s corner — sample imagery" loading="lazy" decoding="async"></picture><figcaption><b>04</b> · Coach's corner<span>Sample imagery</span></figcaption></figure><figure class="g-item"><picture class=""><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/gallery-turf-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/gallery-turf.webp" alt="Turf — sample imagery" loading="lazy" decoding="async"></picture><figcaption><b>05</b> · Turf<span>Sample imagery</span></figcaption></figure><figure class="g-item"><picture class=""><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-deadlift-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/coach-deadlift.webp" alt="Deadlift — sample imagery" loading="lazy" decoding="async"></picture><figcaption><b>06</b> · Deadlift<span>Sample imagery</span></figcaption></figure></div></section>
+
+<section class="section wrap" id="trial" style="padding-top:30px"><div class="sec-head reveal"><div><p class="kicker">04 · Free trial</p><h2>First session <em>on us.</em></h2></div>
+<p>Fill this in and it opens WhatsApp with your details ready to send. Nothing is stored on this page.</p></div>
+<div class="book-grid"><form class="trial reveal" id="trialForm" novalidate><p class="num">Book my free trial</p><h3>Start where you are.</h3>
+<p>Tell Fitness Point who is coming and what you want to train. They reply on WhatsApp to confirm your slot.</p>
+<div class="f-grid"><label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label>
+<label>Phone<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="10-digit mobile"></label>
+<label>Goal<select name="goal"><option>Weight training</option><option>Aerobics</option><option>Personal training</option><option>General fitness</option></select></label>
+<label>Preferred slot<select name="slot"><option>Morning · 5:30–10 AM</option><option>Evening · 4–10:30 PM</option></select></label>
+<label>Preferred date<input name="date" type="date"></label>
+<label>Experience<select name="exp"><option>First time in a gym</option><option>Trained before</option><option>Training regularly</option></select></label></div>
+<button class="btn btn-gold" type="submit">Send on WhatsApp →</button><p class="fine">Opens WhatsApp to Fitness Point. No payment, no sign-up on this page.</p></form>
+
+<article class="loc reveal" id="visit"><picture class=""><source media="(max-width:760px)" srcset="https://narayansingh-robotics.github.io/forge-strength-club/assets/gallery-turf-m.webp"><img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/gallery-turf.webp" alt="Fitness Point location — sample imagery" loading="lazy" decoding="async"></picture><div class="zone-shade"></div>
+<div class="glass loc-in"><p class="num">05 · Visit</p><h3>Sector 7, Gurugram</h3><p>Sector 7 Main Road, Gurugram</p>
+<div class="times"><div><span>Morning</span><b>5:30–10 AM</b></div><div><span>Evening</span><b>4–10:30 PM</b></div></div>
+<div class="row"><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=Fitness%20Point%20Sector%207%20Main%20Road%2C%20Gurugram" target="_blank" rel="noopener">Get directions</a>
+<a class="btn btn-ghost" href="https://wa.me/919711199816" target="_blank" rel="noopener">WhatsApp the gym</a></div></div></article></div></section>
+
+<section class="wrap" style="padding-bottom:110px"><div class="sec-head reveal"><div><p class="kicker">Before you ask</p><h2>Straight <em>answers.</em></h2></div></div><div class="faq reveal"><button type="button" aria-expanded="false">What are the gym timings?<span>+</span></button><div class="faq-a"><p>Morning 5:30–10 AM and evening 4–10:30 PM, on Sector 7 Main Road, Gurugram.</p></div></div><div class="faq reveal"><button type="button" aria-expanded="false">Where is Fitness Point?<span>+</span></button><div class="faq-a"><p>Sector 7 Main Road, Gurugram. Tap Get directions above for the route.</p></div></div><div class="faq reveal"><button type="button" aria-expanded="false">How much are the plans?<span>+</span></button><div class="faq-a"><p>Ask on WhatsApp for plans — the gym will share current options for weight training, aerobics and personal training.</p></div></div><div class="faq reveal"><button type="button" aria-expanded="false">Do you offer personal training?<span>+</span></button><div class="faq-a"><p>Yes — personal training is available alongside weight training and aerobics. Ask on WhatsApp for details.</p></div></div><div class="faq reveal"><button type="button" aria-expanded="false">How do I book a free trial?<span>+</span></button><div class="faq-a"><p>Use the form above — it opens WhatsApp with your goal and preferred slot ready to send.</p></div></div></section>
+
+<footer><div class="wrap"><div class="foot-big">FITNESS<em>.</em></div>
+<div class="studio-cta reveal"><h3>Want a website like this for your gym?</h3><p>This is a preview concept showing how Fitness Point could look online — tour, plans, gallery and free-trial booking on WhatsApp, all in one page.</p>
+<a class="btn btn-gold" href="https://horizonmarketinsights.com" target="_blank" rel="noopener">Horizon Web Studio</a></div>
+<div class="foot-meta"><span>Fitness Point · Sector 7 Main Road, Gurugram</span><span>5:30–10 AM · 4–10:30 PM</span><span>Preview concept by Horizon Web Studio — horizonmarketinsights.com</span></div></div></footer>
+
+<a class="wa-float" href="https://wa.me/919711199816?text=Hi%20Fitness%20Point%2C%20I%20want%20to%20book%20a%20free%20trial." target="_blank" rel="noopener">WhatsApp · Free trial</a>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+addEventListener('scroll',()=>{const h=document.documentElement;$('#hdr').classList.toggle('scrolled',scrollY>40);$('#prog').style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+$('#burger').onclick=e=>{const n=$('#nav'),o=n.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)};
+$$('#nav a').forEach(a=>a.onclick=()=>$('#nav').classList.remove('open'));
+const mq=$('#marquee');mq.innerHTML+=mq.innerHTML;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in','live')}else e.target.classList.remove('live')}),{threshold:.18});
+$$('.reveal,.zone').forEach(el=>io.observe(el));
+/* desktop parallax on zone imagery, transform-only, off on phones */
+if(matchMedia('(min-width:761px)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ let tick=false;addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;
+  $$('.zone.live .zone-bg img').forEach(img=>{const r=img.closest('.zone').getBoundingClientRect();img.style.transform=`scale(1.12) translateY(${(r.top+r.height/2-innerHeight/2)*-.04}px)`})})},{passive:true})}
+/* goal filter lights up one zone */
+$$('[data-filter]').forEach(b=>b.onclick=()=>{$$('[data-filter]').forEach(x=>x.classList.toggle('on',x===b));
+ const f=b.dataset.filter;$$('.zone').forEach(z=>z.classList.toggle('dim',f!=='all'&&z.id!==f));
+ if(f!=='all')document.getElementById(f).scrollIntoView({behavior:'smooth'})});
+$$('.hotspot').forEach(h=>h.onclick=()=>{const z=document.getElementById(h.dataset.goal);z.scrollIntoView({behavior:'smooth'});toast(h.textContent.trim()+' — book a free trial to try it')});
+/* gallery drag */
+const gs=$('#gstrip');let down=false,sx=0,sl=0;
+gs.addEventListener('pointerdown',e=>{down=true;sx=e.clientX;sl=gs.scrollLeft});addEventListener('pointerup',()=>down=false);
+gs.addEventListener('pointermove',e=>{if(down)gs.scrollLeft=sl-(e.clientX-sx)});
+$$('.faq button').forEach(b=>b.onclick=()=>{const f=b.parentElement,o=f.classList.toggle('open');b.setAttribute('aria-expanded',o);
+ f.querySelector('.faq-a').style.maxHeight=o?f.querySelector('.faq-a').scrollHeight+'px':'0'});
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3400)}
+$('#trialForm').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target),name=(d.get('name')||'').trim(),phone=(d.get('phone')||'').replace(/\D/g,'');
+ if(name.length<2)return toast('Please add your name');
+ if(phone.length<10)return toast('Please add a valid 10-digit phone number');
+ const msg=`Hi Fitness Point, I want to book a free trial.%0AName: ${encodeURIComponent(name)}%0APhone: ${phone}%0AGoal: ${encodeURIComponent(d.get('goal'))}%0ASlot: ${encodeURIComponent(d.get('slot'))}${d.get('date')?'%0ADate: '+d.get('date'):''}%0AExperience: ${encodeURIComponent(d.get('exp'))}`;
+ toast('Opening WhatsApp — just press send');setTimeout(()=>open('https://wa.me/919711199816?text='+msg,'_blank'),500)};
+const dt=document.querySelector('input[type=date]');if(dt)dt.min=new Date().toISOString().slice(0,10);
 </script></body></html>
