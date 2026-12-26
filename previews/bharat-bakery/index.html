@@ -12,9 +12,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,600;1,9..144,800&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --maroon:#5c1020; --maroon2:#7a1a2c; --deep:#3d0a16;
-  --saffron:#e8940f; --saffron2:#f6b73c; --cream:#fff6e0; --paper:#fffaf0;
-  --ink:#38141c; --muted:#8a5f52; --line:#ecd9b8;
+  --maroon:#74303f; --maroon2:#8a4250; --deep:#4d2230;
+  --saffron:#dd9a45; --saffron2:#eebd76; --cream:#fdf4e3; --paper:#fffaf1;
+  --ink:#4a2e30; --muted:#94706a; --line:#eeddc0;
   --serif:"Fraunces",Georgia,serif; --sans:"Hind",system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -241,6 +241,76 @@ footer .credit a{color:var(--saffron2);font-weight:700}
 }
 @media(max-width:520px){.steps{grid-template-columns:1fr}.hero-meta{gap:1.2rem}}
 @media(prefers-reduced-motion:reduce){.mq{animation:none}.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ===== richness pass: soft heritage motion + photos ===== */
+.hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.hero-bg img{width:100%;height:115%;object-fit:cover;opacity:.28;filter:saturate(.85) sepia(.25);animation:kenburns 26s ease-in-out infinite alternate}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(77,34,48,.55),rgba(77,34,48,.82))}
+@keyframes kenburns{from{transform:scale(1) translateY(0)}to{transform:scale(1.12) translateY(-2.5%)}}
+.hero .wrap,.hero-photos,.hero-note{position:relative;z-index:2}
+.signboard{animation:riseIn 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes riseIn{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.stamp{animation:stampFloat 5s ease-in-out infinite}
+@keyframes stampFloat{0%,100%{transform:rotate(12deg) translateY(0)}50%{transform:rotate(9deg) translateY(-9px)}}
+.stamp svg{animation:spinSlow 22s linear infinite}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.hero-photos figure{animation:floaty 6s ease-in-out infinite;box-shadow:0 24px 44px rgba(0,0,0,.35)}
+.hero-photos figure:nth-child(2){animation-delay:-2s}.hero-photos figure:nth-child(3){animation-delay:-4s}
+.hero-photos figure:nth-child(4){animation-delay:-1s}.hero-photos figure:nth-child(5){animation-delay:-3s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hero-photos img{transition:transform .8s}.hero-photos figure:hover img{transform:scale(1.07)}
+.steam{position:absolute;left:50%;bottom:100%;width:14px;height:52px;pointer-events:none;z-index:4}
+.steam i{position:absolute;bottom:0;left:0;width:12px;height:34px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,250,241,.85),transparent 70%);filter:blur(3px);opacity:0;animation:steamUp 3.2s ease-in-out infinite}
+.steam i:nth-child(2){left:14px;animation-delay:1s}.steam i:nth-child(3){left:-14px;animation-delay:2s}
+@keyframes steamUp{0%{transform:translateY(8px) scaleX(1);opacity:0}35%{opacity:.85}100%{transform:translateY(-46px) translateX(8px) scaleX(1.9);opacity:0}}
+/* photo ribbon */
+.ribbon-photos{overflow:hidden;background:var(--paper);padding:1.1rem 0;border-block:2px solid var(--line)}
+.rp-track{display:flex;gap:1rem;width:max-content;animation:mq 46s linear infinite}
+.ribbon-photos:hover .rp-track{animation-play-state:paused}
+.rp-track figure{width:230px;flex:none;border-radius:16px;overflow:hidden;position:relative;border:2px solid var(--line)}
+.rp-track img{width:100%;height:150px;object-fit:cover;transition:transform .7s}
+.rp-track figure:hover img{transform:scale(1.08)}
+.rp-track figcaption{position:absolute;left:.6rem;bottom:.6rem;background:rgba(77,34,48,.82);color:#f7e3bc;font-size:.58rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:.32rem .7rem;border-radius:999px}
+/* menu image panels */
+.panels{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-bottom:3rem}
+.panel{position:relative;border-radius:20px;overflow:hidden;border:2px solid var(--maroon);min-height:300px;box-shadow:6px 6px 0 rgba(116,48,63,.16)}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.panel:hover img{transform:scale(1.09) rotate(.6deg)}
+.panel .p-in{position:absolute;inset:auto 0 0 0;padding:2.6rem 1.2rem 1.15rem;background:linear-gradient(transparent,rgba(59,26,36,.9));color:#fdf4e3}
+.panel h3{font-family:var(--serif);font-weight:800;font-size:1.5rem;line-height:1.1}
+.panel p{font-size:.88rem;color:rgba(253,244,227,.85)}
+.panel .p-tag{position:absolute;top:.8rem;left:.8rem;background:rgba(253,244,227,.92);color:var(--maroon);font-size:.58rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:.34rem .72rem;border-radius:999px;z-index:2}
+.panel:nth-child(odd){transform:rotate(-.7deg)}.panel:nth-child(even){transform:rotate(.7deg) translateY(10px)}
+/* cake carousel */
+.car-sec{background:linear-gradient(180deg,var(--paper),#f9ecd4);overflow:hidden}
+.carousel{position:relative}
+.car-track{display:flex;gap:1.2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.6rem .2rem 1.4rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.car-track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 min(560px,86vw);scroll-snap-align:center;border-radius:24px;overflow:hidden;position:relative;border:3px solid var(--maroon);box-shadow:10px 12px 0 rgba(221,154,69,.35);background:var(--maroon)}
+.slide img{width:100%;aspect-ratio:16/10.5;object-fit:cover;transition:transform 1s}
+.slide:hover img{transform:scale(1.05)}
+.slide figcaption{position:absolute;inset:auto 0 0 0;padding:2.8rem 1.5rem 1.3rem;background:linear-gradient(transparent,rgba(59,26,36,.92));color:#fdf4e3}
+.slide figcaption b{font-family:var(--serif);font-size:1.7rem;font-weight:800;display:block;line-height:1.1}
+.slide figcaption span{font-size:.9rem;color:rgba(253,244,227,.85)}
+.slide .s-tag{position:absolute;top:1rem;left:1rem;background:rgba(253,244,227,.94);color:var(--maroon);font-size:.58rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:.36rem .78rem;border-radius:999px}
+.car-btns{display:flex;gap:.8rem;justify-content:center;align-items:center;margin-top:.4rem}
+.car-btn{width:52px;height:52px;border-radius:50%;border:2px solid var(--maroon);background:var(--paper);color:var(--maroon);font-size:1.25rem;cursor:pointer;transition:transform .25s,background .25s}
+.car-btn:hover{background:var(--maroon);color:var(--cream);transform:translateY(-2px)}
+.car-dots{display:flex;gap:.5rem}
+.car-dots i{width:10px;height:10px;border-radius:50%;background:var(--line);border:1.5px solid var(--maroon);transition:all .3s}
+.car-dots i.on{background:var(--saffron);transform:scale(1.35)}
+/* staggered reveals + gentle parallax targets */
+.rv{transition-delay:calc(var(--d,0)*90ms)}
+[data-plx]{will-change:transform}
+.card,.step,.vcard{transition:transform .35s,box-shadow .35s}
+.step:hover,.vcard:hover{transform:translateY(-5px) rotate(-.4deg)}
+.gal button img{transition:transform .8s}
+.btn-a{position:relative;overflow:hidden}
+.btn-a::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shine 3.6s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-80%}85%,100%{left:135%}}
+@media(max-width:900px){.panels{grid-template-columns:1fr 1fr}.panel{min-height:230px}.panel:nth-child(even){transform:rotate(.7deg)}}
+@media(max-width:520px){.panels{grid-template-columns:1fr}.panel{min-height:210px}}
+@media(prefers-reduced-motion:reduce){.hero-bg img,.stamp,.stamp svg,.hero-photos figure,.steam i,.rp-track,.btn-a::after{animation:none}.steam{display:none}}
 </style>
 </head>
 <body>
@@ -252,6 +322,7 @@ footer .credit a{color:var(--saffron2);font-weight:700}
 </div></nav>
 
 <header class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1600&auto=format&fit=crop" alt="" fetchpriority="low"></div>
   <div class="wrap">
     <div class="signboard">
       <div class="stamp" aria-hidden="true"><div class="ring">
@@ -275,9 +346,9 @@ footer .credit a{color:var(--saffron2);font-weight:700}
     </div>
   </div>
   <div class="hero-photos">
-    <figure><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-01.webp" alt="Bakery counter with cakes under glass domes — sample photo" fetchpriority="high"><figcaption>Sample photo</figcaption></figure>
-    <figure><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-07.webp" alt="Celebration cake with lit candles — sample photo" loading="lazy"><figcaption>Sample photo</figcaption></figure>
-    <figure><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-03.webp" alt="Golden baked items on a tray — sample photo" loading="lazy"><figcaption>Sample photo</figcaption></figure>
+    <figure><span class="steam" aria-hidden="true"><i></i><i></i><i></i></span><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-01.webp" alt="Bakery counter with cakes under glass domes — sample photo" fetchpriority="high"><figcaption>Sample photo</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=900&auto=format&fit=crop" alt="Birthday cake with candles — sample photo" loading="lazy"><figcaption>Sample photo</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=900&auto=format&fit=crop" alt="Golden savoury patties with chutney — sample photo" loading="lazy"><figcaption>Sample photo</figcaption></figure>
   </div>
   <p class="hero-note">Custom cakes <b>◆</b> Patties <b>◆</b> Paneer Kulcha <b>◆</b> Moongfali Chaat</p>
   <div class="scallop cream flip" aria-hidden="true"></div>
@@ -288,12 +359,19 @@ footer .credit a{color:var(--saffron2);font-weight:700}
   <span>Custom Cakes</span><i>◆</i><span>Fresh Patties</span><i>◆</i><span>Paneer Kulcha</span><i>◆</i><span>Moongfali Chaat</span><i>◆</i><span>Birthday Cakes</span><i>◆</i><span>Baked Daily</span><i>◆</i>
 </div></div>
 
+<div class="ribbon-photos" aria-label="Sample bakery photos"><div class="rp-track"><figure><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-02.webp" alt="Celebration cakes — sample photo" loading="lazy"><figcaption>Celebration cakes · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800&auto=format&fit=crop" alt="Fresh bakes — sample photo" loading="lazy"><figcaption>Fresh bakes · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=800&auto=format&fit=crop" alt="Fruit cakes — sample photo" loading="lazy"><figcaption>Fruit cakes · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=800&auto=format&fit=crop" alt="Pastries — sample photo" loading="lazy"><figcaption>Pastries · sample</figcaption></figure><figure><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-05.webp" alt="Kulcha & breads — sample photo" loading="lazy"><figcaption>Kulcha & breads · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=800&auto=format&fit=crop" alt="Chocolate cakes — sample photo" loading="lazy"><figcaption>Chocolate cakes · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?q=80&w=800&auto=format&fit=crop" alt="Sweet mornings — sample photo" loading="lazy"><figcaption>Sweet mornings · sample</figcaption></figure><figure><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-07.webp" alt="Made to order — sample photo" loading="lazy"><figcaption>Made to order · sample</figcaption></figure><figure><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-02.webp" alt="Celebration cakes — sample photo" loading="lazy"><figcaption>Celebration cakes · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800&auto=format&fit=crop" alt="Fresh bakes — sample photo" loading="lazy"><figcaption>Fresh bakes · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=800&auto=format&fit=crop" alt="Fruit cakes — sample photo" loading="lazy"><figcaption>Fruit cakes · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=800&auto=format&fit=crop" alt="Pastries — sample photo" loading="lazy"><figcaption>Pastries · sample</figcaption></figure><figure><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-05.webp" alt="Kulcha & breads — sample photo" loading="lazy"><figcaption>Kulcha & breads · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=800&auto=format&fit=crop" alt="Chocolate cakes — sample photo" loading="lazy"><figcaption>Chocolate cakes · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?q=80&w=800&auto=format&fit=crop" alt="Sweet mornings — sample photo" loading="lazy"><figcaption>Sweet mornings · sample</figcaption></figure><figure><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-07.webp" alt="Made to order — sample photo" loading="lazy"><figcaption>Made to order · sample</figcaption></figure></div></div>
 <section id="menu">
   <div class="wrap">
     <div class="shead rv">
       <p class="eyebrow">The heritage board</p>
       <h2>Written on the board,<br><em>fresh on the counter.</em></h2>
       <p class="lead">Like the board outside an old bazaar shop — what Bharat Bakery is known for, in one place. Prices are confirmed at the counter or on call; this preview shows no guessed rates.</p>
+    </div>
+    <div class="panels rv">
+      <article class="panel"><span class="p-tag">Sample photo</span><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=900&auto=format&fit=crop" alt="Chocolate celebration cake — sample photo" loading="lazy"><div class="p-in"><h3>Custom Cakes</h3><p>Birthdays &amp; anniversaries, made to order.</p></div></article>
+      <article class="panel"><span class="steam" aria-hidden="true"><i></i><i></i><i></i></span><span class="p-tag">Sample photo</span><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=900&auto=format&fit=crop" alt="Warm Indian breads served fresh — sample photo" loading="lazy"><div class="p-in"><h3>Paneer Kulcha</h3><p>Soft, spiced, baked through the day.</p></div></article>
+      <article class="panel"><span class="p-tag">Sample photo</span><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=900&auto=format&fit=crop" alt="Flaky golden patties — sample photo" loading="lazy"><div class="p-in"><h3>Fresh Patties</h3><p>Flaky, golden, best eaten warm.</p></div></article>
+      <article class="panel"><span class="p-tag">Sample photo</span><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?q=80&w=900&auto=format&fit=crop" alt="Chatpata Indian snack plate — sample photo" loading="lazy"><div class="p-in"><h3>Moongfali Chaat</h3><p>Crunchy, tangy, properly chatpata.</p></div></article>
     </div>
     <div class="board rv">
       <div class="board-head">
@@ -362,6 +440,7 @@ footer .credit a{color:var(--saffron2);font-weight:700}
   </div>
 </section>
 
+<section class="car-sec" id="cake-gallery"><div class="wrap"><div class="shead rv"><p class="eyebrow">Cake gallery</p><h2>Swipe through<br><em>the celebration shelf.</em></h2><p class="lead">Sample photos for this preview — Bharat Bakery's real cakes take this shelf in the final website. Drag, swipe, or use the arrows.</p></div><div class="carousel rv"><div class="car-track" id="carTrack"><figure class="slide"><span class="s-tag">Sample photo</span><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=1100&auto=format&fit=crop" alt="Birthday cakes — sample photo" loading="lazy"><figcaption><b>Birthday cakes</b><span>Candles, a name, and the whole family around it.</span></figcaption></figure><figure class="slide"><span class="s-tag">Sample photo</span><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-02.webp" alt="Chocolate classics — sample photo" loading="lazy"><figcaption><b>Chocolate classics</b><span>The flavour that never misses at a celebration.</span></figcaption></figure><figure class="slide"><span class="s-tag">Sample photo</span><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=1100&auto=format&fit=crop" alt="Fruit & fresh cream — sample photo" loading="lazy"><figcaption><b>Fruit & fresh cream</b><span>Light, bright and made for the season.</span></figcaption></figure><figure class="slide"><span class="s-tag">Sample photo</span><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=1100&auto=format&fit=crop" alt="Dessert-table cakes — sample photo" loading="lazy"><figcaption><b>Dessert-table cakes</b><span>Small cakes and sweets for the full table.</span></figcaption></figure><figure class="slide"><span class="s-tag">Sample photo</span><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-07.webp" alt="Anniversary cakes — sample photo" loading="lazy"><figcaption><b>Anniversary cakes</b><span>Ordered ahead, finished by hand, picked up fresh.</span></figcaption></figure><figure class="slide"><span class="s-tag">Sample photo</span><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=1100&auto=format&fit=crop" alt="Pastries & slices — sample photo" loading="lazy"><figcaption><b>Pastries & slices</b><span>For the days that need just a little celebration.</span></figcaption></figure></div><div class="car-btns"><button class="car-btn" id="carPrev" aria-label="Previous cake photo">←</button><div class="car-dots" id="carDots"><i></i><i></i><i></i><i></i><i></i><i></i></div><button class="car-btn" id="carNext" aria-label="Next cake photo">→</button></div></div></div></section>
 <section id="gallery" style="padding-top:1rem">
   <div class="wrap">
     <div class="shead rv">
@@ -377,6 +456,9 @@ footer .credit a{color:var(--saffron2);font-weight:700}
       <button data-cap="Cake and coffee — sample photo"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-08.webp" alt="Cake and coffee — sample photo" loading="lazy"></button>
       <button class="wide" data-cap="Afternoon pastry trays — sample photo"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-04.webp" alt="Pastry trays — sample photo" loading="lazy"></button>
       <button data-cap="Breads and kulcha, baked fresh — sample photo"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-05.webp" alt="Breads and kulcha — sample photo" loading="lazy"></button>
+      <button data-cap="Croissants and morning bakes — sample photo"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=900&auto=format&fit=crop" alt="Morning bakes — sample photo" loading="lazy"></button>
+      <button class="wide" data-cap="Fresh loaves from the oven — sample photo"><img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?q=80&w=1100&auto=format&fit=crop" alt="Fresh loaves — sample photo" loading="lazy"></button>
+      <button data-cap="Chai-time at the counter — sample photo"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=900&auto=format&fit=crop" alt="Chai-time cup — sample photo" loading="lazy"></button>
     </div>
   </div>
 </section>
@@ -388,7 +470,7 @@ footer .credit a{color:var(--saffron2);font-weight:700}
     <div class="rv">
       <p class="eyebrow">Order enquiry</p>
       <h2 style="margin-top:.6rem">Plan it here,<br><em>confirm on call.</em></h2>
-      <p class="lead" style="margin-top:1rem">Fill in your cake or bulk-order enquiry, then call the bakery to confirm flavour, size and pickup time. WhatsApp ordering will be added here with the bakery's real WhatsApp number.</p>
+      <p class="lead" style="margin-top:1rem">Fill in your cake or bulk-order enquiry, then call the bakery to confirm flavour, size and pickup time.</p>
       <div class="callcard">
         <p class="lab">Call the bakery · Landline</p>
         <p class="num">0124 233 6761</p>
@@ -412,7 +494,7 @@ footer .credit a{color:var(--saffron2);font-weight:700}
       <label for="m">Flavour, message on cake, anything else?</label>
       <textarea id="m" rows="3" placeholder="Chocolate truffle, name on cake…"></textarea>
       <button class="btn btn-m" type="submit">Prepare enquiry &amp; call bakery →</button>
-      <p class="note" id="summary">WhatsApp ordering will be added with the bakery's real number — for now, <b>call 0124 233 6761</b> to confirm.</p>
+      <p class="note" id="summary">Enquiries are by phone only — <b>call 0124 233 6761</b> to confirm.</p>
     </form>
   </div>
 </section>
@@ -432,7 +514,7 @@ footer .credit a{color:var(--saffron2);font-weight:700}
     <div class="faq rv">
       <p class="eyebrow" style="text-align:center;display:block">Before you order</p>
       <details><summary>How early should I order a custom cake?</summary><p>Call the bakery as early as you can — a day ahead is comfortable for most designs. Same-day options depend on the counter that day.</p></details>
-      <details><summary>Can I order on WhatsApp?</summary><p>Not yet on this preview. Call 0124 233 6761 to order; WhatsApp ordering will be added with the bakery's real WhatsApp number.</p></details>
+      <details><summary>How do I place an order?</summary><p>By phone — call 0124 233 6761 with your occasion, flavour and pickup time, and the bakery confirms it with you directly.</p></details>
       <details><summary>What size cake do I need?</summary><p>Tell the bakery how many guests you expect and they will guide the size — better than guessing and running short.</p></details>
       <details><summary>Do you take bulk snack orders?</summary><p>For patties, paneer kulcha or chaat in quantity for an office or gathering, call ahead so the counter can plan fresh batches.</p></details>
     </div>
@@ -464,7 +546,17 @@ footer .credit a{color:var(--saffron2);font-weight:700}
 (function(){
   "use strict";
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12});
-  document.querySelectorAll(".rv").forEach(function(el){io.observe(el);});
+  document.querySelectorAll(".rv").forEach(function(el,i){el.style.setProperty("--d",i%3);io.observe(el);});
+  var track=document.getElementById("carTrack"),dots=document.querySelectorAll("#carDots i"),reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function carGo(dir){var w=track.querySelector(".slide").offsetWidth+19;track.scrollBy({left:dir*w,behavior:reduced?"auto":"smooth"});}
+  document.getElementById("carPrev").addEventListener("click",function(){carGo(-1);});
+  document.getElementById("carNext").addEventListener("click",function(){carGo(1);});
+  function carDots(){var w=track.querySelector(".slide").offsetWidth+19,idx=Math.round(track.scrollLeft/w);dots.forEach(function(d,i){d.classList.toggle("on",i===Math.min(idx,dots.length-1));});}
+  track.addEventListener("scroll",function(){requestAnimationFrame(carDots);},{passive:true});carDots();
+  if(!reduced){var auto=setInterval(function(){if(document.hidden)return;var max=track.scrollWidth-track.clientWidth;if(track.scrollLeft>=max-10)track.scrollTo({left:0,behavior:"smooth"});else carGo(1);},4200);
+  ["pointerdown","wheel","touchstart"].forEach(function(ev){track.addEventListener(ev,function(){clearInterval(auto);},{passive:true,once:true});});}
+  if(!reduced){var plx=document.querySelectorAll(".hero-photos figure,.panel"),ticking=false;
+  addEventListener("scroll",function(){if(ticking)return;ticking=true;requestAnimationFrame(function(){var y=scrollY;plx.forEach(function(el,i){var r=el.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)el.style.translate="0 "+((r.top-innerHeight/2)*-.018*(1+i%3*.4))+"px";});ticking=false;});},{passive:true});}
   var lb=document.querySelector(".lb"),lbi=lb.querySelector("img"),lbc=lb.querySelector("p");
   document.querySelectorAll(".gal button").forEach(function(b){
     b.addEventListener("click",function(){lbi.src=b.querySelector("img").src;lbi.alt=b.dataset.cap;lbc.textContent=b.dataset.cap;lb.classList.add("open");});
@@ -474,7 +566,7 @@ footer .credit a{color:var(--saffron2);font-weight:700}
   document.getElementById("orderForm").addEventListener("submit",function(e){
     e.preventDefault();
     var v=function(id){return document.getElementById(id).value.trim();};
-    document.getElementById("summary").textContent="Your enquiry: "+v("t")+" · "+(v("s")||"size to confirm")+" · needed "+(v("d")||"date to confirm")+" · "+(v("m")||"no extra note")+" — now call 0124 233 6761 to confirm. WhatsApp ordering will be added with the bakery's real number.";
+    document.getElementById("summary").textContent="Your enquiry: "+v("t")+" · "+(v("s")||"size to confirm")+" · needed "+(v("d")||"date to confirm")+" · "+(v("m")||"no extra note")+" — now call 0124 233 6761 to confirm.";
     location.href="tel:+911242336761";
   });
 })();
