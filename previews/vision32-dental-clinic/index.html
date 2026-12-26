@@ -133,7 +133,7 @@ body{background:linear-gradient(180deg,#f2faf8,#eef7f5 45%,#f6fbfa)}
 .smile-strip img{width:100%;height:320px;object-fit:cover;transition:transform .8s}
 .smile-strip figure:hover img{transform:scale(1.07)}
 .smile-strip figcaption{position:absolute;left:.8rem;bottom:.8rem;background:rgba(255,255,255,.94);border-radius:99px;padding:.35rem .9rem;font-size:.78rem;font-weight:800;color:var(--deep)}
-.ba{position:relative;border-radius:36px;overflow:hidden;max-width:880px;margin:auto;box-shadow:0 40px 70px -38px rgba(11,79,82,.55);touch-action:none}
+.ba{position:relative;border-radius:36px;overflow:hidden;max-width:880px;margin:auto;box-shadow:0 40px 70px -38px rgba(11,79,82,.55);touch-action:pan-y}
 .ba img{width:100%;height:min(62vh,520px);object-fit:cover;user-select:none}
 .ba .after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--pos,50%))}
 .ba .after img{filter:brightness(1.1) saturate(1.08) contrast(1.03)}
@@ -151,6 +151,19 @@ body{background:linear-gradient(180deg,#f2faf8,#eef7f5 45%,#f6fbfa)}
 .tcard img{transition:transform .8s}.tcard:hover img{transform:scale(1.07)}
 .wcard,.jstep{transition:transform .4s}.wcard:hover,.jstep:hover{transform:translateY(-6px)}
 @media(max-width:640px){.counters{grid-template-columns:1fr 1fr 1fr;gap:.7rem}.counter{padding:1.3rem .5rem}.counter b{font-size:2.2rem}}
+
+/* §3.5 before/after slider, direction-locked */
+.ba-layout{display:grid;grid-template-columns:1.45fr .55fr;gap:1.6rem;align-items:stretch;max-width:1040px;margin:auto}
+.ba{max-width:none;margin:0;touch-action:pan-y;cursor:ew-resize;outline-offset:4px}
+.ba:focus-visible{outline:3px solid var(--teal)}
+.ba .knob{width:44px;height:44px;font-size:.95rem}
+.ba-badge{position:absolute;left:1rem;bottom:1rem;z-index:4;background:var(--deep);color:#e6f6f3;border-radius:99px;padding:.45rem .95rem;font-size:.7rem;font-weight:800;letter-spacing:.06em}
+.ba-side{background:#fff;border:1px solid #d7ece9;border-radius:36px;padding:2rem 1.8rem;display:flex;flex-direction:column;justify-content:center;gap:.9rem}
+.ba-side h3{font-size:1.55rem;font-weight:800;line-height:1.15}
+.ba-side p{color:#3c5f61;font-size:.95rem}
+.ba-side .btn{text-align:center}
+.ba-side small{color:#6b8f8f;font-size:.8rem}
+@media(max-width:860px){.ba-layout{grid-template-columns:1fr}.ba-badge{right:1rem;text-align:center}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style></head><body>
 <div class="preview-bar">Preview concept for Vision32 Dental Clinic · sample imagery · final photos, prices &amp; details to be confirmed by the clinic</div>
@@ -187,7 +200,7 @@ body{background:linear-gradient(180deg,#f2faf8,#eef7f5 45%,#f6fbfa)}
 <div class="car-wrap reveal"><div class="track" id="track"></div>
 <div class="car-ctl"><button class="arrow" id="prev" aria-label="Previous treatment">←</button>
 <button class="arrow" id="next" aria-label="Next treatment">→</button>
-<div class="progress"><i id="bar"></i></div><span class="count" id="count">01 / 06</span></div></div>
+<div class="progress"><i id="bar"></i></div><span class="count" id="count" aria-live="polite">01 / 06</span></div></div>
 </div></section>
 
 <section style="padding-top:1rem"><div class="wrap">
@@ -202,12 +215,20 @@ body{background:linear-gradient(180deg,#f2faf8,#eef7f5 45%,#f6fbfa)}
 <section style="padding-top:1rem"><div class="wrap">
 <div class="sec-head reveal"><div><p class="kick">Illustrative preview</p><h2>Drag to see<br><span class="grad">the difference.</span></h2></div>
 <p class="sub">An illustrative before / after slider using a sample photo with a brightness effect — not a patient result. Your own outcome is planned and explained at examination.</p></div>
-<div class="ba reveal" id="ba">
-<div class="before"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop" alt="Illustrative sample photo — before effect" loading="lazy"></div>
-<div class="after"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop" alt="Illustrative sample photo — after effect" loading="lazy"></div>
-<span class="lab l">Before · Illustrative</span><span class="lab r">After · Illustrative</span>
+<div class="ba-layout reveal">
+<div class="ba" id="ba" tabindex="0" role="slider" aria-label="Illustrative before and after slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50 percent after">
+<div class="before"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop" alt="Illustrative sample photo — before effect" loading="lazy" draggable="false"></div>
+<div class="after"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop" alt="Illustrative sample photo — after effect" loading="lazy" draggable="false"></div>
+<span class="lab l">Before</span><span class="lab r">After</span>
+<span class="ba-badge">Illustrative preview — not a real patient</span>
 <div class="handle"><span class="knob">⇔</span></div></div>
-<p class="ba-note">Sample imagery with a filter effect for illustration only — not a treatment claim or a real patient.</p>
+<aside class="ba-side"><p class="kick">Teeth whitening</p>
+<h3>Like the brighter side?</h3>
+<p>This slider is an illustrative preview — not a real patient, and not a promised result. The clinic examines first, then explains what whitening can do for your teeth and confirms the cost for your case.</p>
+<a class="btn" href="https://wa.me/919999506709?text=Hello%20Vision32%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20teeth%20whitening.%20Please%20share%20the%20next%20slot." target="_blank" rel="noopener">Book This Treatment on WhatsApp →</a>
+<small>Drag the handle, or focus it and use ← → keys.</small></aside>
+</div>
+<p class="ba-note">Illustrative preview — not a real patient. Sample imagery with a filter effect only — not a treatment claim.</p>
 </div></section>
 <section class="journey" id="journey"><div class="wrap">
 <div class="sec-head reveal"><div><p class="kick">Your smile journey</p><h2>No surprises.<br><span class="grad">Just a clear plan.</span></h2></div>
@@ -341,11 +362,24 @@ const end=+e.target.dataset.count,t0=performance.now();
 if(k<1)requestAnimationFrame(tick)})(t0)}),{threshold:.5});
 document.querySelectorAll("[data-count]").forEach(el=>cio.observe(el));
 const ba=document.getElementById("ba");
-function baMove(x){const r=ba.getBoundingClientRect();
-ba.style.setProperty("--pos",Math.max(4,Math.min(96,(x-r.left)/r.width*100))+"%")}
-let baDown=false;
-ba.addEventListener("pointerdown",e=>{baDown=true;ba.setPointerCapture(e.pointerId);baMove(e.clientX)});
-ba.addEventListener("pointermove",e=>{if(baDown)baMove(e.clientX)});
-ba.addEventListener("pointerup",()=>baDown=false);
-
+let baPos=50;
+function baSet(pct){baPos=Math.max(4,Math.min(96,pct));
+ba.style.setProperty("--pos",baPos+"%");
+ba.setAttribute("aria-valuenow",Math.round(baPos));
+ba.setAttribute("aria-valuetext",Math.round(baPos)+" percent after")}
+function baMove(x){const r=ba.getBoundingClientRect();baSet((x-r.left)/r.width*100)}
+/* direction-lock: touch-action pan-y keeps vertical scroll; horizontal drag moves the handle */
+let baDrag=null;
+ba.addEventListener("pointerdown",e=>{baDrag={id:e.pointerId,x:e.clientX,y:e.clientY,axis:e.pointerType==="mouse"?"x":null};
+if(baDrag.axis==="x")baMove(e.clientX)});
+ba.addEventListener("pointermove",e=>{if(!baDrag||e.pointerId!==baDrag.id)return;
+const dx=e.clientX-baDrag.x,dy=e.clientY-baDrag.y;
+if(!baDrag.axis&&Math.hypot(dx,dy)>10){baDrag.axis=Math.abs(dx)>Math.abs(dy)?"x":"y";
+if(baDrag.axis==="x"){try{ba.setPointerCapture(e.pointerId)}catch(_){}}}
+if(baDrag.axis==="x")baMove(e.clientX)});
+const baEnd=()=>baDrag=null;
+ba.addEventListener("pointerup",baEnd);ba.addEventListener("pointercancel",baEnd);
+ba.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){baSet(baPos-4);e.preventDefault()}
+if(e.key==="ArrowRight"){baSet(baPos+4);e.preventDefault()}});
+baSet(50);
 </script></body></html>
