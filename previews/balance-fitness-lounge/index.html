@@ -62,15 +62,63 @@ footer .big{font-family:Fraunces,serif;font-size:clamp(2.6rem,8vw,6rem);color:#f
 footer p{margin-top:18px;font-size:.9rem;color:#a9bda4}
 .floatwa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#08351a;font-weight:800;padding:14px 20px;border-radius:99px;box-shadow:0 14px 30px #0003}
 .reveal{opacity:0;transform:translateY(34px);transition:.8s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+
+/* CRAZY ANIMATION PASS — library 3.8 parallax hero + 3.9 rail + 3.11 booking */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--sage),var(--clay));z-index:80}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none;opacity:.55;animation:drift 11s ease-in-out infinite alternate}
+.orb.o1{width:150px;height:150px;background:radial-gradient(circle at 35% 35%,#e6efdc,#a8bda2);left:2%;top:16%}
+.orb.o2{width:80px;height:80px;background:radial-gradient(circle at 35% 35%,#f3dfc8,#c08a6a);right:6%;bottom:12%;animation-delay:-4s}
+.orb.o3{width:46px;height:46px;background:#dbe7d2;left:44%;top:8%;animation-delay:-7s}
+@keyframes drift{to{transform:translate(28px,-36px) scale(1.12)}}
+.giant{position:absolute;left:50%;bottom:-.18em;transform:translateX(-50%);font-family:Fraunces,serif;font-weight:600;font-size:clamp(5rem,17vw,15rem);letter-spacing:.04em;color:transparent;-webkit-text-stroke:1.5px #7d927955;white-space:nowrap;pointer-events:none;z-index:0}
+.hero>*{position:relative;z-index:2}
+.heroimg{transform-style:preserve-3d;will-change:transform}
+.heroimg .main{animation:kenburns 18s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.09) translateY(-8px)}}
+.heroimg .float{will-change:transform}
+.badge{animation:floaty 5s ease-in-out infinite}
+.scrollhint{position:absolute;left:5vw;bottom:22px;z-index:3;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);font-weight:800}
+.scrollhint:after{content:"";display:block;width:1px;height:42px;background:var(--sage);margin-top:8px;animation:drip 1.8s ease-in-out infinite;transform-origin:top}
+@keyframes drip{0%{transform:scaleY(0)}55%{transform:scaleY(1)}100%{transform:scaleY(0);transform-origin:bottom}}
+h1 .line{display:block;overflow:hidden}
+h1 .line>span{display:block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+h1 .line:nth-child(2)>span{animation-delay:.14s}h1 .line:nth-child(3)>span{animation-delay:.28s}
+@keyframes rise{from{transform:translateY(110%)}}
+.marquee.rev{background:var(--clay);color:#fff7ec;transform:rotate(1deg) scale(1.02);margin-top:-8px}
+.marquee.rev div{animation-direction:reverse;animation-duration:32s}
+.card{transform-style:preserve-3d;will-change:transform}
+.card img{animation:kenburns 14s ease-in-out infinite alternate}
+.split{position:relative;overflow:hidden}
+.split>img{animation:kenburns 20s ease-in-out infinite alternate}
+.book{position:relative;overflow:hidden}
+.book:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#a8bda233,transparent 65%);right:-160px;top:-200px;animation:breathe 8s ease-in-out infinite}
+.step{transition:.4s}.step.pulse{transform:translateY(-4px);border-color:#cfe0c8;box-shadow:0 18px 36px #0003}
+.opt{position:relative;overflow:hidden}.opt:active{transform:scale(.96)}
+.summary{transition:.35s}.summary.flash{transform:scale(1.015);background:#35503f}
+.wa,.btn,.floatwa{transition:.3s}.wa:hover,.btn:hover,.floatwa:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 16px 34px #33473a33}
+.floatwa{animation:floaty 4.5s ease-in-out infinite}
+.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:6px 2px 18px;cursor:grab;scrollbar-width:none}
+.gallery::-webkit-scrollbar{display:none}.gallery.dragging{cursor:grabbing;scroll-snap-type:none}
+.gallery img{flex:0 0 min(340px,78vw);height:420px;margin:0!important;scroll-snap-align:start;pointer-events:none}
+.railbar{height:4px;background:#ddd2bd;border-radius:99px;overflow:hidden;margin-top:4px}
+.railbar i{display:block;height:100%;width:18%;background:var(--sage);border-radius:99px;transition:width .2s}
+.railnav{display:flex;gap:10px;margin-top:18px}
+.railnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--sage2);background:var(--card);font-size:1.1rem;cursor:pointer;transition:.3s}
+.railnav button:hover{background:var(--deep);color:#fff;transform:scale(1.08)}
+footer .big{background:linear-gradient(100deg,#f6f1e7 30%,#a8bda2 50%,#f6f1e7 70%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:-200% 0}}
+.reveal{transition-duration:1s}.reveal[data-d="1"]{transition-delay:.12s}.reveal[data-d="2"]{transition-delay:.24s}
+@media(max-width:820px){.giant{font-size:24vw}.orb.o1{width:90px;height:90px}.gallery img{height:340px}.scrollhint{display:none}}
+
 @media(max-width:820px){.hero,.split,.visit{grid-template-columns:1fr}.hero{padding-top:96px}.heroimg .main{height:56svh}.grid,.steps{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:190px;margin:0!important}.split img{height:340px}.float.a{left:0}.badge{left:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style></head><body>
+</style></head><body><div id="progress"></div>
 <header class="top"><div class="logo">Balance <span>Fitness Lounge</span></div><a class="cta" href="#book">Book a trial</a></header>
 
-<div class="hero">
+<div class="hero" id="hero"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="giant" data-px="0.06">BALANCE</div>
  <div>
   <p class="eyebrow">Sector 10A · Gurugram</p>
-  <h1>Strong body.<br><em>Calm mind.</em><br>Real balance.</h1>
+  <h1><span class="line"><span>Strong body.</span></span><span class="line"><span><em>Calm mind.</em></span></span><span class="line"><span>Real balance.</span></span></h1>
   <p class="sub">Welcome to Balance Fitness Lounge at Huda Market, Sector 10A — personal training, steam recovery and supplements under one roof, open from early morning to night.</p>
   <div class="chips"><span class="chip">★ 4.3 · 59 Google reviews</span><span class="chip">Mon–Sat · 5 AM – 10 PM</span><span class="chip">Sunday closed</span></div>
   <div class="btns"><a class="btn" href="#book">Book your trial →</a><a class="btn alt" href="#visit">Visit us</a></div>
@@ -81,21 +129,21 @@ footer p{margin-top:18px;font-size:.9rem;color:#a9bda4}
   <img class="float a" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700&q=75&auto=format&fit=crop" alt="Strength training (sample photo)">
   <img class="float b" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=700&q=75&auto=format&fit=crop" alt="Mobility and balance work (sample photo)">
  </div>
-</div>
+<div class="scrollhint">Scroll</div></div>
 
-<div class="marquee"><div><span>Personal Training ✦ Steam Recovery ✦ Supplements ✦ Strength ✦ Cardio ✦ Balance ✦&nbsp;</span><span>Personal Training ✦ Steam Recovery ✦ Supplements ✦ Strength ✦ Cardio ✦ Balance ✦&nbsp;</span></div></div>
+<div class="marquee"><div><span>Personal Training ✦ Steam Recovery ✦ Supplements ✦ Strength ✦ Cardio ✦ Balance ✦&nbsp;</span><span>Personal Training ✦ Steam Recovery ✦ Supplements ✦ Strength ✦ Cardio ✦ Balance ✦&nbsp;</span></div></div><div class="marquee rev"><div><span>Sector 10A ✦ Huda Market ✦ 5 AM – 10 PM ✦ Mon–Sat ✦ Free Trial ✦&nbsp;</span><span>Sector 10A ✦ Huda Market ✦ 5 AM – 10 PM ✦ Mon–Sat ✦ Free Trial ✦&nbsp;</span></div></div>
 
 <section>
  <p class="eyebrow">Train · Recover · Refuel</p>
  <h2>Everything your routine needs, <em>in one lounge.</em></h2>
  <p class="lead">Sample photos shown — your real gym photos will replace these in the final website.</p>
  <div class="grid">
-  <article class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=900&q=75&auto=format&fit=crop" alt="Personal trainer coaching (sample photo)"><div><h3>Personal Training</h3><p>One-to-one coaching, a plan built around your goal, and form correction on every set.</p></div></article>
-  <article class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=900&q=75&auto=format&fit=crop" alt="Strength training (sample photo)"><div><h3>Strength &amp; Weights</h3><p>Build muscle and power with progressive training for beginners to advanced lifters.</p></div></article>
-  <article class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=900&q=75&auto=format&fit=crop" alt="Cardio training (sample photo)"><div><h3>Cardio &amp; Conditioning</h3><p>Fat-loss and stamina sessions that fit before office or after a long day.</p></div></article>
-  <article class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=900&q=75&auto=format&fit=crop" alt="Yoga and mobility (sample photo)"><div><h3>Mobility &amp; Balance</h3><p>Stretch, posture and core work — the balance your body actually needs.</p></div></article>
-  <article class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900&q=75&auto=format&fit=crop" alt="Steam and recovery (sample photo)"><div><h3>Steam Recovery</h3><p>Unwind after training with steam — recover faster, sleep better, come back stronger.</p></div></article>
-  <article class="card reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=900&q=75&auto=format&fit=crop" alt="Supplements (sample photo)"><div><h3>Supplements</h3><p>Protein and daily nutrition support available at the gym — ask our team what's right for you.</p></div></article>
+  <article class="card reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=900&q=75&auto=format&fit=crop" alt="Personal trainer coaching (sample photo)"><div><h3>Personal Training</h3><p>One-to-one coaching, a plan built around your goal, and form correction on every set.</p></div></article>
+  <article class="card reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=900&q=75&auto=format&fit=crop" alt="Strength training (sample photo)"><div><h3>Strength &amp; Weights</h3><p>Build muscle and power with progressive training for beginners to advanced lifters.</p></div></article>
+  <article class="card reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=900&q=75&auto=format&fit=crop" alt="Cardio training (sample photo)"><div><h3>Cardio &amp; Conditioning</h3><p>Fat-loss and stamina sessions that fit before office or after a long day.</p></div></article>
+  <article class="card reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=900&q=75&auto=format&fit=crop" alt="Yoga and mobility (sample photo)"><div><h3>Mobility &amp; Balance</h3><p>Stretch, posture and core work — the balance your body actually needs.</p></div></article>
+  <article class="card reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900&q=75&auto=format&fit=crop" alt="Steam and recovery (sample photo)"><div><h3>Steam Recovery</h3><p>Unwind after training with steam — recover faster, sleep better, come back stronger.</p></div></article>
+  <article class="card reveal" data-tilt><img loading="lazy" src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=900&q=75&auto=format&fit=crop" alt="Supplements (sample photo)"><div><h3>Supplements</h3><p>Protein and daily nutrition support available at the gym — ask our team what's right for you.</p></div></article>
  </div>
 </section>
 
@@ -146,7 +194,7 @@ footer p{margin-top:18px;font-size:.9rem;color:#a9bda4}
   <img loading="lazy" class="reveal" src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=75&auto=format&fit=crop" alt="Evening training (sample photo)">
   <img loading="lazy" class="reveal" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=75&auto=format&fit=crop" alt="Dumbbell training (sample photo)">
  </div>
- <p style="color:var(--mut);font-size:.88rem;margin-top:16px">Sample photos — replaced with Balance Fitness Lounge's real photos in the final website.</p>
+ <div class="railbar"><i id="railfill"></i></div><div class="railnav"><button id="railprev" aria-label="Previous photos">←</button><button id="railnext" aria-label="Next photos">→</button></div><p style="color:var(--mut);font-size:.88rem;margin-top:16px">Drag to explore · Sample photos — replaced with Balance Fitness Lounge's real photos in the final website.</p>
 </section>
 
 <section class="visit" id="visit">
@@ -196,5 +244,41 @@ const cio=new IntersectionObserver(es=>es.forEach(e=>{
  (function tick(t){const p=Math.min((t-t0)/1200,1);e.target.textContent=dec?(end*p).toFixed(1):Math.round(end*p);if(p<1)requestAnimationFrame(tick)})(t0);
 }),{threshold:.5});
 document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+// --- Crazy animation pass ---
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const prog=document.getElementById('progress');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+if(!RM){
+ const hero=document.getElementById('hero'),himg=document.querySelector('.heroimg'),giant=document.querySelector('.giant');
+ hero.addEventListener('pointermove',e=>{
+   const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+   himg.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg)`;
+   document.querySelector('.float.a').style.translate=`${x*-22}px ${y*-16}px`;
+   document.querySelector('.float.b').style.translate=`${x*26}px ${y*18}px`;
+   document.querySelector('.badge').style.translate=`${x*14}px ${y*10}px`;
+ });
+ hero.addEventListener('pointerleave',()=>{himg.style.transform=''});
+ addEventListener('scroll',()=>{const y=scrollY;if(y<innerHeight){giant.style.transform=`translateX(calc(-50% + ${y*.12}px))`;himg.style.translate=`0 ${y*.06}px`}},{passive:true});
+ document.querySelectorAll('[data-tilt]').forEach(c=>{
+   c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(800px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-6px)`});
+   c.addEventListener('pointerleave',()=>c.style.transform='');
+ });
+}
+// Booking animated transitions
+document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{
+ if(!e.target.closest('.opt'))return;
+ const step=g.closest('.step');step.classList.add('pulse');setTimeout(()=>step.classList.remove('pulse'),450);
+ const sum=document.querySelector('.summary');sum.classList.add('flash');setTimeout(()=>sum.classList.remove('flash'),380);
+}));
+// Gallery drag rail (library 3.9, swipe on phone)
+const rail=document.querySelector('.gallery'),fill=document.getElementById('railfill');
+let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{down=true;sx=e.clientX;sl=rail.scrollLeft;rail.classList.add('dragging')});
+addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+addEventListener('pointerup',()=>{down=false;rail.classList.remove('dragging')});
+rail.addEventListener('scroll',()=>{const max=rail.scrollWidth-rail.clientWidth;fill.style.width=(18+ (max?rail.scrollLeft/max*82:0))+'%'},{passive:true});
+document.getElementById('railnext').onclick=()=>rail.scrollBy({left:356,behavior:'smooth'});
+document.getElementById('railprev').onclick=()=>rail.scrollBy({left:-356,behavior:'smooth'});
 </script>
 </body></html>
