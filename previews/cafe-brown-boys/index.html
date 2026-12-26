@@ -332,6 +332,71 @@ footer .credit a{color:var(--mustard);font-weight:700}
 @media(max-width:960px){.stats{grid-template-columns:1fr 1fr}.st-pasta{display:none}}
 @media(max-width:760px){.st-momos{width:min(180px,48%);bottom:-2%}}
 @media(prefers-reduced-motion:reduce){.sticker,.badge,.doodle path,.steam i,.hero h1 .l2 i,.handline,.rp-track,.btn-wa::after,.open-pill i{animation:none}.steam{display:none}}
+
+/* ===== §3.10 menu filter + cart + WhatsApp order ===== */
+.sample-banner{margin:2rem auto 0;max-width:760px;background:var(--mustard);border:2.5px dashed var(--deep);border-radius:16px;padding:.9rem 1.3rem;text-align:center;font-weight:800;color:var(--deep);transform:rotate(-.5deg)}
+.sample-banner small{display:block;font-weight:600}
+.menu-tabs{position:sticky;top:66px;z-index:45;display:flex;gap:.55rem;overflow-x:auto;padding:.8rem .2rem;margin-top:1.4rem;background:var(--cream);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.menu-tabs::-webkit-scrollbar{display:none}
+.menu-tab{flex:none;min-height:48px;padding:.65rem 1.25rem;border-radius:999px;border:2.5px solid var(--choc);background:var(--paper);color:var(--choc);font-family:var(--display);font-weight:700;font-size:1rem;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.menu-tab:hover{transform:translateY(-2px) rotate(-1deg)}
+.menu-tab[aria-pressed="true"]{background:var(--choc);color:var(--mustard)}
+.menu-count{font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:.2rem 0 1rem}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.item{background:var(--paper);border:2.5px solid var(--choc);border-radius:20px;padding:1.25rem 1.35rem;box-shadow:5px 5px 0 rgba(59,33,19,.16);display:flex;flex-direction:column}
+.item[hidden]{display:none}
+.item .cat{font-size:.62rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--tomato)}
+.item h3{font-family:var(--display);font-weight:800;font-size:1.35rem;line-height:1.15;margin:.25rem 0 .3rem}
+.item p{color:var(--muted);font-size:.93rem;flex:1}
+.item .row{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1rem}
+.item .price{font-family:var(--display);font-weight:800;font-size:1.2rem;color:var(--choc)}
+.item .price small{display:block;font-family:var(--sans);font-size:.62rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--caramel)}
+.add-btn{min-height:48px;min-width:96px;padding:.65rem 1.4rem;border-radius:999px;border:2.5px solid var(--deep);background:#1faa55;color:#fff;font-family:var(--display);font-weight:700;font-size:1.05rem;cursor:pointer;box-shadow:0 4px 0 var(--deep);transition:transform .2s}
+.add-btn:hover{transform:translateY(-2px)}
+.stepper{display:flex;align-items:center;border:2.5px solid var(--deep);border-radius:999px;background:var(--cream);overflow:hidden;min-height:48px}
+.stepper button{width:48px;height:48px;border:0;background:transparent;font-size:1.35rem;font-weight:800;cursor:pointer;color:var(--choc)}
+.stepper button:hover{background:#f7e3bc}
+.stepper output{min-width:2rem;text-align:center;font-family:var(--display);font-weight:800;font-size:1.15rem}
+.cart-bar{position:fixed;left:50%;bottom:1.2rem;transform:translate(-50%,160%);z-index:66;display:flex;align-items:center;gap:1.1rem;background:var(--deep);color:var(--cream);border:2.5px solid var(--mustard);border-radius:999px;padding:.65rem .7rem .65rem 1.4rem;box-shadow:0 18px 40px rgba(36,18,9,.45);transition:transform .35s cubic-bezier(.2,.8,.3,1.1);max-width:94vw}
+.cart-bar.show{transform:translate(-50%,0)}
+.cart-bar p{font-weight:700;white-space:nowrap}
+.cart-bar p b{color:var(--mustard)}
+.cart-bar button{min-height:48px;padding:.7rem 1.4rem;border-radius:999px;border:2.5px solid var(--deep);background:#1faa55;color:#fff;font-family:var(--display);font-weight:700;font-size:1rem;cursor:pointer;white-space:nowrap}
+.cart-overlay{position:fixed;inset:0;background:rgba(36,18,9,.55);z-index:70;opacity:0;pointer-events:none;transition:opacity .3s}
+.cart-overlay.open{opacity:1;pointer-events:auto}
+.cart-drawer{position:fixed;top:0;right:0;bottom:0;z-index:71;width:min(430px,94vw);background:var(--paper);border-left:3px solid var(--deep);box-shadow:-18px 0 44px rgba(36,18,9,.35);transform:translateX(105%);transition:transform .38s cubic-bezier(.2,.8,.25,1);display:flex;flex-direction:column}
+.cart-drawer.open{transform:none}
+.cart-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 1.4rem;border-bottom:2.5px dashed var(--line)}
+.cart-head h3{font-family:var(--display);font-weight:800;font-size:1.6rem}
+.cart-close{width:48px;height:48px;flex:none;border-radius:50%;border:2.5px solid var(--choc);background:var(--cream);font-size:1.2rem;cursor:pointer}
+.cart-body{overflow-y:auto;padding:1.1rem 1.4rem 1.4rem;flex:1}
+.cart-empty{text-align:center;color:var(--muted);padding:2rem .5rem}
+.cart-empty .hand{display:block;font-size:1.9rem;color:var(--tomato)}
+.cart-line{display:flex;gap:.9rem;align-items:center;padding:.85rem 0;border-bottom:2px dashed var(--line)}
+.cart-line .info{flex:1;min-width:0}
+.cart-line b{font-family:var(--display);font-size:1.05rem;line-height:1.2;display:block}
+.cart-line span{color:var(--muted);font-size:.88rem}
+.cart-line .line-total{font-family:var(--display);font-weight:800;white-space:nowrap}
+.cart-total{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-top:1.1rem;padding-top:1rem;border-top:3px solid var(--choc);font-family:var(--display);font-weight:800;font-size:1.3rem}
+.cart-total small{display:block;font-family:var(--sans);font-size:.72rem;font-weight:700;color:var(--caramel);letter-spacing:.08em;text-transform:uppercase}
+.cart-foot{padding:1rem 1.4rem 1.3rem;border-top:2.5px dashed var(--line);background:var(--cream)}
+.cart-foot .btn{width:100%}
+.cart-foot .btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+body.cart-open{overflow:hidden}
+.order-panel{background:var(--paper);border:2.5px solid var(--deep);border-radius:24px;padding:2rem;box-shadow:9px 9px 0 rgba(59,33,19,.22);transform:rotate(.4deg)}
+.order-panel h3{font-family:var(--display);font-weight:800;font-size:1.7rem}
+.order-panel .sum{font-family:var(--display);font-weight:700;font-size:1.25rem;margin:.8rem 0;color:var(--choc2)}
+@media(max-width:960px){.items{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  .menu-tabs{top:62px}
+  .cart-bar{left:1rem;right:1rem;bottom:5.55rem;transform:translateY(220%);justify-content:space-between;padding-left:1.1rem}
+  .cart-bar.show{transform:none}
+  .cart-drawer{top:auto;left:0;right:0;width:auto;height:88dvh;border-left:0;border-top:3px solid var(--deep);border-radius:24px 24px 0 0;transform:translateY(105%)}
+  .cart-drawer.open{transform:none}
+  .order-panel{transform:none}
+}
+@media(max-width:560px){.items{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.menu-tab,.add-btn,.cart-bar,.cart-drawer,.cart-overlay{transition:none}}
 </style>
 </head>
 <body>
@@ -398,17 +463,46 @@ footer .credit a{color:var(--mustard);font-weight:700}
     <div class="shead rv">
       <span class="eyebrow">The menu board</span><span class="hand">chalked fresh daily!</span>
       <h2 style="margin-top:.9rem">Eat. Sip. <span class="hl">Stay a while.</span></h2>
-      <p class="lead">The café's favourites, chalked up like the board outside the shop. Prices are not shown in this preview — ask on WhatsApp for today's menu and prices.</p>
+      <p class="lead">The café's favourites, chalked up like the board outside the shop. Filter by craving, add to your order, and send it on WhatsApp.</p>
     </div>
-    <div class="chalkgrid">
+
+    <div class="sample-banner rv">Sample menu prices — final prices confirmed by cafe<small>Tap Add, build your order, and send it on WhatsApp. Nothing is charged here.</small></div>
+    <div class="menu-tabs" role="group" aria-label="Filter menu by category" id="menuTabs">
+      <button type="button" class="menu-tab" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="menu-tab" data-filter="burgers" aria-pressed="false">Burgers</button>
+      <button type="button" class="menu-tab" data-filter="momos" aria-pressed="false">Momos</button>
+      <button type="button" class="menu-tab" data-filter="pasta" aria-pressed="false">Pasta</button>
+      <button type="button" class="menu-tab" data-filter="cold-coffee" aria-pressed="false">Cold Coffee</button>
+      <button type="button" class="menu-tab" data-filter="more" aria-pressed="false">Sandwiches, Maggi &amp; Shakes</button>
+    </div>
+    <p class="menu-count" id="menuCount" aria-live="polite"></p>
+    <div class="items" id="menuItems">
+      <article class="item" data-cat="burgers" data-id="classic-veg-burger" data-name="Classic Veg Burger" data-price="79"><span class="cat">Burgers</span><h3>Classic Veg Burger</h3><p>Crisp veg patty, house sauce and fresh crunch in a toasted bun.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹79</p><div data-controls="classic-veg-burger"><button type="button" class="add-btn" data-add="classic-veg-burger">Add +</button></div></div></article>
+      <article class="item" data-cat="burgers" data-id="cheese-burst-burger" data-name="Cheese Burst Burger" data-price="119"><span class="cat">Burgers</span><h3>Cheese Burst Burger</h3><p>Molten cheese over a crunchy patty — the lecture-break favourite.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹119</p><div data-controls="cheese-burst-burger"><button type="button" class="add-btn" data-add="cheese-burst-burger">Add +</button></div></div></article>
+      <article class="item" data-cat="burgers" data-id="paneer-crunch-burger" data-name="Paneer Crunch Burger" data-price="129"><span class="cat">Burgers</span><h3>Paneer Crunch Burger</h3><p>Spiced paneer crunch with mint mayo and onion rings.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹129</p><div data-controls="paneer-crunch-burger"><button type="button" class="add-btn" data-add="paneer-crunch-burger">Add +</button></div></div></article>
+      <article class="item" data-cat="momos" data-id="steamed-veg-momos" data-name="Steamed Veg Momos (8 pc)" data-price="99"><span class="cat">Momos</span><h3>Steamed Veg Momos (8 pc)</h3><p>Soft steamed momos with fiery red chutney.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹99</p><div data-controls="steamed-veg-momos"><button type="button" class="add-btn" data-add="steamed-veg-momos">Add +</button></div></div></article>
+      <article class="item" data-cat="momos" data-id="fried-momos" data-name="Fried Momos (8 pc)" data-price="119"><span class="cat">Momos</span><h3>Fried Momos (8 pc)</h3><p>Golden and crisp outside, juicy inside, chutney on the side.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹119</p><div data-controls="fried-momos"><button type="button" class="add-btn" data-add="fried-momos">Add +</button></div></div></article>
+      <article class="item" data-cat="momos" data-id="tandoori-momos" data-name="Tandoori Momos (8 pc)" data-price="139"><span class="cat">Momos</span><h3>Tandoori Momos (8 pc)</h3><p>Smoky tandoori masala, charred edges, mint chutney.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹139</p><div data-controls="tandoori-momos"><button type="button" class="add-btn" data-add="tandoori-momos">Add +</button></div></div></article>
+      <article class="item" data-cat="pasta" data-id="white-sauce-pasta" data-name="White Sauce Pasta" data-price="149"><span class="cat">Pasta</span><h3>White Sauce Pasta</h3><p>Creamy, cheesy and properly filling — a full meal bowl.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹149</p><div data-controls="white-sauce-pasta"><button type="button" class="add-btn" data-add="white-sauce-pasta">Add +</button></div></div></article>
+      <article class="item" data-cat="pasta" data-id="red-sauce-pasta" data-name="Red Sauce Pasta" data-price="139"><span class="cat">Pasta</span><h3>Red Sauce Pasta</h3><p>Tangy tomato-herb sauce with a gentle chilli kick.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹139</p><div data-controls="red-sauce-pasta"><button type="button" class="add-btn" data-add="red-sauce-pasta">Add +</button></div></div></article>
+      <article class="item" data-cat="pasta" data-id="mix-sauce-pasta" data-name="Mix Sauce Pasta" data-price="159"><span class="cat">Pasta</span><h3>Mix Sauce Pasta</h3><p>Pink sauce comfort: creamy, tangy and loaded.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹159</p><div data-controls="mix-sauce-pasta"><button type="button" class="add-btn" data-add="mix-sauce-pasta">Add +</button></div></div></article>
+      <article class="item" data-cat="cold-coffee" data-id="classic-cold-coffee" data-name="Classic Cold Coffee" data-price="99"><span class="cat">Cold Coffee</span><h3>Classic Cold Coffee</h3><p>Thick, chilled and frothy — the HUDA Market ritual.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹99</p><div data-controls="classic-cold-coffee"><button type="button" class="add-btn" data-add="classic-cold-coffee">Add +</button></div></div></article>
+      <article class="item" data-cat="cold-coffee" data-id="chocolate-cold-coffee" data-name="Chocolate Cold Coffee" data-price="129"><span class="cat">Cold Coffee</span><h3>Chocolate Cold Coffee</h3><p>Cold coffee blended with chocolate, served extra chilled.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹129</p><div data-controls="chocolate-cold-coffee"><button type="button" class="add-btn" data-add="chocolate-cold-coffee">Add +</button></div></div></article>
+      <article class="item" data-cat="cold-coffee" data-id="cold-coffee-ice-cream" data-name="Cold Coffee with Ice Cream" data-price="149"><span class="cat">Cold Coffee</span><h3>Cold Coffee with Ice Cream</h3><p>Classic cold coffee crowned with a scoop of ice cream.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹149</p><div data-controls="cold-coffee-ice-cream"><button type="button" class="add-btn" data-add="cold-coffee-ice-cream">Add +</button></div></div></article>
+      <article class="item" data-cat="more" data-id="grilled-sandwich" data-name="Grilled Sandwich" data-price="89"><span class="cat">Sandwiches &amp; Maggi</span><h3>Grilled Sandwich</h3><p>Triple-layer grilled sandwich, mint chutney and crunch.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹89</p><div data-controls="grilled-sandwich"><button type="button" class="add-btn" data-add="grilled-sandwich">Add +</button></div></div></article>
+      <article class="item" data-cat="more" data-id="masala-maggi" data-name="Masala Maggi" data-price="79"><span class="cat">Sandwiches &amp; Maggi</span><h3>Masala Maggi</h3><p>Chatpata masala noodles, made fresh in minutes.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹79</p><div data-controls="masala-maggi"><button type="button" class="add-btn" data-add="masala-maggi">Add +</button></div></div></article>
+      <article class="item" data-cat="more" data-id="chocolate-shake" data-name="Chocolate Shake" data-price="139"><span class="cat">Shakes &amp; Coolers</span><h3>Chocolate Shake</h3><p>Thick chocolate shake for sweet endings.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹139</p><div data-controls="chocolate-shake"><button type="button" class="add-btn" data-add="chocolate-shake">Add +</button></div></div></article>
+      <article class="item" data-cat="more" data-id="mint-cooler" data-name="Virgin Mint Cooler" data-price="89"><span class="cat">Shakes &amp; Coolers</span><h3>Virgin Mint Cooler</h3><p>Minty, fizzy cooler — summer's lecture-break saviour.</p><div class="row"><p class="price"><small>Sample price</small>Sample ₹89</p><div data-controls="mint-cooler"><button type="button" class="add-btn" data-add="mint-cooler">Add +</button></div></div></article>
+    </div>
+    <div class="chalkgrid" style="margin-top:3rem">
       <article class="chalk rv">
         <div class="top"><span class="no">no. 01 — headline act</span>
           <div class="ph"><img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/hero-burger.webp" alt="Loaded burger — sample photo" loading="lazy"><span>Sample photo</span></div></div>
         <h3>Burgers<span class="hand">loaded!</span></h3>
         <p>The reason the queue forms after class. Stacked, saucy and made fresh when you order — the burger you plan your break around.</p>
         <div class="chips"><span>Made fresh on order</span><span>Student portions</span><span>Group orders</span></div>
-        <div class="foot"><p class="ask">ask on WhatsApp<small>today's menu &amp; prices</small></p>
-          <a class="order-link" href="#order" data-item="Burgers">Order burgers →</a></div>
+        <div class="foot"><p class="ask">sample prices above<small>final prices confirmed by cafe</small></p>
+          <a class="order-link" href="#menu" data-filter-link="burgers">Order burgers →</a></div>
       </article>
       <article class="chalk rv">
         <div class="top"><span class="no">no. 02 — chutney bites back</span>
@@ -416,8 +510,8 @@ footer .credit a{color:var(--mustard);font-weight:700}
         <h3>Momos<span class="hand">hot &amp; steamy</span></h3>
         <p>Steamed soft or fried crisp, always with chutney. The plate that disappears fastest when the group is “just tasting” — order your own.</p>
         <div class="chips"><span>Steamed</span><span>Fried</span><span>Spicy chutney</span><span>Shareable</span></div>
-        <div class="foot"><p class="ask">ask on WhatsApp<small>today's menu &amp; prices</small></p>
-          <a class="order-link" href="#order" data-item="Momos">Order momos →</a></div>
+        <div class="foot"><p class="ask">sample prices above<small>final prices confirmed by cafe</small></p>
+          <a class="order-link" href="#menu" data-filter-link="momos">Order momos →</a></div>
       </article>
       <article class="chalk rv">
         <div class="top"><span class="no">no. 03 — comfort in a bowl</span>
@@ -425,8 +519,8 @@ footer .credit a{color:var(--mustard);font-weight:700}
         <h3>Pasta<span class="hand">generous!</span></h3>
         <p>Creamy, cheesy and properly filling — a full meal, not a side note. For deadline nights when a snack won't cut it.</p>
         <div class="chips"><span>Creamy sauces</span><span>Cheesy</span><span>Full-meal portions</span></div>
-        <div class="foot"><p class="ask">ask on WhatsApp<small>today's menu &amp; prices</small></p>
-          <a class="order-link" href="#order" data-item="Pasta">Order pasta →</a></div>
+        <div class="foot"><p class="ask">sample prices above<small>final prices confirmed by cafe</small></p>
+          <a class="order-link" href="#menu" data-filter-link="pasta">Order pasta →</a></div>
       </article>
       <article class="chalk rv">
         <div class="top"><span class="no">no. 04 — lecture-break ritual</span>
@@ -434,12 +528,12 @@ footer .credit a{color:var(--mustard);font-weight:700}
         <h3>Cold Coffee<span class="hand">thick &amp; chilled</span></h3>
         <p>Exactly what a long day of classes needs. Pair it with a burger, end a plate of momos with it, or watch HUDA Market go by.</p>
         <div class="chips"><span>Served chilled</span><span>Pairs with everything</span><span>Takeaway friendly</span></div>
-        <div class="foot"><p class="ask">ask on WhatsApp<small>today's menu &amp; prices</small></p>
-          <a class="order-link" href="#order" data-item="Cold Coffee">Order cold coffee →</a></div>
+        <div class="foot"><p class="ask">sample prices above<small>final prices confirmed by cafe</small></p>
+          <a class="order-link" href="#menu" data-filter-link="cold-coffee">Order cold coffee →</a></div>
       </article>
     </div>
-    <div class="more rv"><div class="more-card"><div class="mc-ph"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=800&auto=format&fit=crop" alt="Grilled sandwich — sample photo" loading="lazy"><span>Sample photo</span></div><div class="mc-in"><h4>Sandwiches <span class="hand">&amp; Maggi</span></h4><p>The all-day comfort menu — grilled, loaded and made fresh whenever hunger shows up.</p><p class="ask">ask on WhatsApp →</p></div></div><div class="more-card"><div class="mc-ph"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=800&auto=format&fit=crop" alt="Thick shakes — sample photo" loading="lazy"><span>Sample photo</span></div><div class="mc-in"><h4>Shakes <span class="hand">&amp; coolers</span></h4><p>Sweet endings and summer saviours, after the spicy plate or instead of dessert.</p><p class="ask">ask on WhatsApp →</p></div></div><div class="more-card"><div class="mc-ph"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=800&auto=format&fit=crop" alt="The whole gang — sample photo" loading="lazy"><span>Sample photo</span></div><div class="mc-in"><h4>Group <span class="hand">orders</span></h4><p>Whole class coming? Send the full list on WhatsApp and the café confirms it back.</p><p class="ask">ask on WhatsApp →</p></div></div></div>
-    <p class="menu-note rv">Sample menu for preview · <b>no prices shown</b> · the café's real photos replace these samples in the final site</p>
+    <div class="more rv"><div class="more-card"><div class="mc-ph"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=800&auto=format&fit=crop" alt="Grilled sandwich — sample photo" loading="lazy"><span>Sample photo</span></div><div class="mc-in"><h4>Sandwiches <span class="hand">&amp; Maggi</span></h4><p>The all-day comfort menu — grilled, loaded and made fresh whenever hunger shows up.</p><p class="ask">in the menu above ↑</p></div></div><div class="more-card"><div class="mc-ph"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=800&auto=format&fit=crop" alt="Thick shakes — sample photo" loading="lazy"><span>Sample photo</span></div><div class="mc-in"><h4>Shakes <span class="hand">&amp; coolers</span></h4><p>Sweet endings and summer saviours, after the spicy plate or instead of dessert.</p><p class="ask">in the menu above ↑</p></div></div><div class="more-card"><div class="mc-ph"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=800&auto=format&fit=crop" alt="The whole gang — sample photo" loading="lazy"><span>Sample photo</span></div><div class="mc-in"><h4>Group <span class="hand">orders</span></h4><p>Whole class coming? Send the full list on WhatsApp and the café confirms it back.</p><p class="ask">in the menu above ↑</p></div></div></div>
+    <p class="menu-note rv">Sample menu for preview · <b>sample prices — final prices confirmed by cafe</b> · the café's real photos replace these samples in the final site</p>
   </div>
 </section>
 
@@ -493,41 +587,24 @@ footer .credit a{color:var(--mustard);font-weight:700}
 <section id="order">
   <div class="wrap order-grid">
     <div class="rv">
-      <span class="eyebrow">Order · one tap to WhatsApp</span>
+      <span class="eyebrow">Order · cart to WhatsApp</span>
       <h2 style="margin-top:.9rem">Order in <span class="hl">one tap.</span></h2>
-      <p class="lead" style="margin-top:1rem">Pick what you're craving, tap the green button — WhatsApp opens with your order already written to Cafe Brown Boys. The café confirms availability and price on chat.</p>
+      <p class="lead" style="margin-top:1rem">Build your order from the menu above — WhatsApp opens with the full list already written to Cafe Brown Boys at HUDA Market. The café confirms availability and final price on chat.</p>
       <div class="steps">
-        <div class="step"><div class="no">1</div><div><h3>Pick your item</h3><p>Burgers, momos, pasta, cold coffee — and how many.</p></div></div>
-        <div class="step"><div class="no">2</div><div><h3>Tap the green button</h3><p>Your order opens ready-written in WhatsApp.</p></div></div>
-        <div class="step"><div class="no">3</div><div><h3>Café confirms</h3><p>Price and timing confirmed on chat before you pay anything.</p></div></div>
+        <div class="step"><div class="no">1</div><div><h3>Filter &amp; add</h3><p>Burgers, momos, pasta, cold coffee — tap Add and set quantities.</p></div></div>
+        <div class="step"><div class="no">2</div><div><h3>Check your cart</h3><p>Running sample total, pickup or dine-in, your name if you like.</p></div></div>
+        <div class="step"><div class="no">3</div><div><h3>Café confirms</h3><p>Final price and timing confirmed on WhatsApp before you pay anything.</p></div></div>
       </div>
     </div>
-    <form class="order rv" id="orderForm" novalidate>
-      <div class="fk"><h3>Your order</h3><span class="hand">almost there!</span></div>
-      <div class="form-err" id="formErr">Please add your name and pick an item, then tap again.</div>
-      <label for="fName">Your name</label>
-      <input id="fName" type="text" placeholder="e.g. Rohan" autocomplete="name">
-      <div class="frow">
-        <div><label for="fItem">What are you craving?</label>
-          <select id="fItem">
-            <option value="">Choose an item…</option>
-            <option>Burgers</option><option>Momos</option><option>Pasta</option><option>Cold Coffee</option>
-            <option>Sandwiches &amp; Maggi</option><option>Shakes &amp; Coolers</option>
-            <option>Group order (full list in note)</option>
-          </select></div>
-        <div><label>Quantity</label>
-          <div class="qty"><button type="button" id="qMinus" aria-label="Decrease quantity">−</button><output id="qOut">1</output><button type="button" id="qPlus" aria-label="Increase quantity">+</button></div></div>
+    <div class="order-panel rv">
+      <h3>Your order</h3>
+      <p class="sum" id="orderSummary">Your cart is empty — add something tasty from the menu.</p>
+      <p style="color:var(--muted)">Sample menu prices — final prices confirmed by cafe on WhatsApp (+91 89500 30283). Nothing is charged here.</p>
+      <div style="display:grid;gap:.8rem;margin-top:1.4rem">
+        <button type="button" class="btn btn-wa" id="openCartBtn">View cart &amp; order →</button>
+        <a class="btn btn-g" href="#menu">Browse the menu ↓</a>
       </div>
-      <label>Pickup or dine-in?</label>
-      <div class="seg" id="segMode">
-        <button type="button" class="on" data-mode="Pickup">Pickup</button>
-        <button type="button" data-mode="Dine-in">Dine-in</button>
-      </div>
-      <label for="fNote">Note for the café (optional)</label>
-      <textarea id="fNote" rows="3" placeholder="Extra spicy chutney, less sweet coffee, arriving at 2 PM…"></textarea>
-      <button class="btn btn-wa" type="submit">Send order on WhatsApp →</button>
-      <p class="form-note">Opens WhatsApp to Cafe Brown Boys (+91 89500 30283). Prices are confirmed by the café on chat — nothing is charged here.</p>
-    </form>
+    </div>
   </div>
 </section>
 
@@ -553,8 +630,8 @@ footer .credit a{color:var(--mustard);font-weight:700}
     <div class="faq rv">
       <details><summary>Where exactly is Cafe Brown Boys?</summary><p>Shop 15, HUDA Market, near PG College, Gurugram. Tap “Get directions” above and Google Maps will take you straight there.</p></details>
       <details><summary>What are the timings?</summary><p>10 AM to 11 PM in this preview (sample timing, to be confirmed by the café) — covering the first lecture break through to late-evening plans.</p></details>
-      <details><summary>How do I see prices?</summary><p>Prices aren't shown in this preview. Message the café on WhatsApp using the order form above and they'll confirm today's menu and prices on chat before you commit to anything.</p></details>
-      <details><summary>Can I order before reaching?</summary><p>Yes — that's the point of the WhatsApp order form. Send your order, the café confirms it, and your food can be ready when you walk in.</p></details>
+      <details><summary>How do I see prices?</summary><p>The menu above shows clearly labelled sample prices so you can see how ordering works. The café confirms the final menu and prices on WhatsApp before you commit to anything.</p></details>
+      <details><summary>Can I order before reaching?</summary><p>Yes — that's the point of the cart. Add your items, send the order on WhatsApp, the café confirms it, and your food can be ready when you walk in.</p></details>
       <details><summary>Is this the café's official website?</summary><p>Not yet — this is a preview concept showing how the café's website can look and work, with sample photos. The final website will carry Cafe Brown Boys' real photos, full menu and prices.</p></details>
     </div>
   </div>
@@ -570,7 +647,7 @@ footer .credit a{color:var(--mustard);font-weight:700}
       <span>WhatsApp <a href="https://wa.me/918950030283" target="_blank" rel="noopener">+91 89500 30283</a></span>
     </div>
     <p class="credit">Preview concept by Horizon Web Studio — <a href="https://horizonmarketinsights.com" target="_blank" rel="noopener">horizonmarketinsights.com</a><br>
-    Sample photos &amp; sample timings · final website will use the café's real photos, menu &amp; prices</p>
+    Sample photos, sample timings &amp; sample menu prices · final website will use the café's real photos, menu &amp; prices</p>
   </div>
 </footer>
 
@@ -578,6 +655,29 @@ footer .credit a{color:var(--mustard);font-weight:700}
   <a class="menu-l" href="#menu">Menu</a>
   <a class="wa" href="#order">Order on WhatsApp</a>
 </div>
+
+<div class="cart-bar" id="cartBar"><p id="cartBarText"></p><button type="button" id="cartBarBtn">View cart →</button></div>
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Your order cart" aria-hidden="true">
+  <div class="cart-head"><h3>Your order</h3><button type="button" class="cart-close" id="cartClose" aria-label="Close cart">✕</button></div>
+  <div class="cart-body">
+    <div id="cartLines"></div>
+    <div class="cart-total"><span>Sample total<small>Final prices confirmed by cafe</small></span><span id="cartTotal">Sample ₹0</span></div>
+    <label>Pickup or dine-in?</label>
+    <div class="seg" id="segMode">
+      <button type="button" class="on" data-mode="Pickup">Pickup</button>
+      <button type="button" data-mode="Dine-in">Dine-in</button>
+    </div>
+    <label for="fName">Your name (optional)</label>
+    <input id="fName" type="text" placeholder="e.g. Rohan" autocomplete="name">
+    <label for="fNote">Note for the café (optional)</label>
+    <textarea id="fNote" rows="2" placeholder="Extra spicy chutney, less sweet coffee, arriving at 2 PM…"></textarea>
+  </div>
+  <div class="cart-foot">
+    <button type="button" class="btn btn-wa" id="cartSend">Send order on WhatsApp →</button>
+    <p class="form-note">Opens WhatsApp to Cafe Brown Boys (+91 89500 30283) with your order written out. Sample total only — the café confirms the final price on chat.</p>
+  </div>
+</aside>
 <div class="lb" role="dialog" aria-label="Photo viewer"><div><img alt=""><p></p></div></div>
 
 <script>
@@ -611,35 +711,92 @@ footer .credit a{color:var(--mustard);font-weight:700}
   lb.addEventListener("click",function(){lb.classList.remove("open");});
   document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("open");});
 
-  var qty=1,mode="Pickup";
-  var qOut=document.getElementById("qOut");
-  document.getElementById("qMinus").addEventListener("click",function(){qty=Math.max(1,qty-1);qOut.textContent=qty;});
-  document.getElementById("qPlus").addEventListener("click",function(){qty=Math.min(50,qty+1);qOut.textContent=qty;});
+  /* ---- menu filter + cart + WhatsApp order (§3.10) ---- */
+  var menuItems=[].slice.call(document.querySelectorAll("#menuItems .item"));
+  var catalogue={};
+  menuItems.forEach(function(el){catalogue[el.dataset.id]=
+    {id:el.dataset.id,name:el.dataset.name,price:+el.dataset.price};});
+  var cart={},mode="Pickup";
+  function inr(n){return "₹"+n.toLocaleString("en-IN");}
+  function cartTotals(){var count=0,total=0;
+    Object.keys(cart).forEach(function(id){count+=cart[id];total+=cart[id]*catalogue[id].price;});
+    return {count:count,total:total};}
+  function stepperHTML(id){return '<div class="stepper"><button type="button" data-dec="'+id+
+    '" aria-label="Remove one '+catalogue[id].name+'">−</button><output>'+cart[id]+
+    '</output><button type="button" data-inc="'+id+'" aria-label="Add one more '+
+    catalogue[id].name+'">+</button></div>';}
+  function cartRender(){
+    menuItems.forEach(function(el){var id=el.dataset.id,box=el.querySelector("[data-controls]");
+      box.innerHTML=cart[id]?stepperHTML(id):
+        '<button type="button" class="add-btn" data-add="'+id+'">Add +</button>';});
+    var lines=document.getElementById("cartLines"),ids=Object.keys(cart);
+    if(!ids.length){lines.innerHTML='<div class="cart-empty"><span class="hand">nothing here yet!</span>'+
+      'Add a burger, momos or a cold coffee from the menu and it will show up here.</div>';}
+    else lines.innerHTML=ids.map(function(id){var it=catalogue[id];
+      return '<div class="cart-line"><div class="info"><b>'+it.name+'</b><span>Sample '+inr(it.price)+
+      ' each</span></div>'+stepperHTML(id)+'<span class="line-total">Sample '+
+      inr(it.price*cart[id])+'</span></div>';}).join("");
+    var t=cartTotals();
+    document.getElementById("cartTotal").textContent="Sample "+inr(t.total);
+    document.getElementById("cartSend").disabled=!t.count;
+    var bar=document.getElementById("cartBar");
+    bar.classList.toggle("show",t.count>0);
+    document.getElementById("cartBarText").innerHTML=t.count+
+      (t.count===1?" item":" items")+" · <b>Sample "+inr(t.total)+"</b>";
+    document.getElementById("orderSummary").textContent=t.count?
+      t.count+(t.count===1?" item":" items")+" in your cart · Sample "+inr(t.total):
+      "Your cart is empty — add something tasty from the menu.";
+  }
+  function setQty(id,q){if(q<=0)delete cart[id];else cart[id]=Math.min(50,q);cartRender();}
+  document.addEventListener("click",function(e){
+    var add=e.target.closest("[data-add]"),inc=e.target.closest("[data-inc]"),dec=e.target.closest("[data-dec]");
+    if(add)setQty(add.dataset.add,(cart[add.dataset.add]||0)+1);
+    else if(inc)setQty(inc.dataset.inc,(cart[inc.dataset.inc]||0)+1);
+    else if(dec)setQty(dec.dataset.dec,(cart[dec.dataset.dec]||0)-1);
+  });
+  function setFilter(cat){
+    document.querySelectorAll("#menuTabs .menu-tab").forEach(function(t){
+      t.setAttribute("aria-pressed",String(t.dataset.filter===cat));});
+    var shown=0;
+    menuItems.forEach(function(el){var show=cat==="all"||el.dataset.cat===cat;
+      el.hidden=!show;if(show)shown++;});
+    document.getElementById("menuCount").textContent="Showing "+shown+
+      (shown===1?" item":" items")+" · sample prices";
+  }
+  document.querySelectorAll("#menuTabs .menu-tab").forEach(function(t){
+    t.addEventListener("click",function(){setFilter(t.dataset.filter);});});
+  document.querySelectorAll("[data-filter-link]").forEach(function(a){
+    a.addEventListener("click",function(){setFilter(a.dataset.filterLink);});});
+  setFilter("all");
+  var drawer=document.getElementById("cartDrawer"),overlay=document.getElementById("cartOverlay");
+  function openCart(){drawer.classList.add("open");overlay.classList.add("open");
+    drawer.setAttribute("aria-hidden","false");document.body.classList.add("cart-open");
+    document.getElementById("cartClose").focus();}
+  function closeCart(){drawer.classList.remove("open");overlay.classList.remove("open");
+    drawer.setAttribute("aria-hidden","true");document.body.classList.remove("cart-open");}
+  document.getElementById("cartBarBtn").addEventListener("click",openCart);
+  document.getElementById("openCartBtn").addEventListener("click",openCart);
+  document.getElementById("cartClose").addEventListener("click",closeCart);
+  overlay.addEventListener("click",closeCart);
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")closeCart();});
   document.querySelectorAll("#segMode button").forEach(function(b){
     b.addEventListener("click",function(){
       document.querySelectorAll("#segMode button").forEach(function(x){x.classList.remove("on");});
-      b.classList.add("on");mode=b.dataset.mode;
-    });
-  });
-  document.querySelectorAll("[data-item]").forEach(function(a){
-    a.addEventListener("click",function(){
-      var sel=document.getElementById("fItem");
-      for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===a.dataset.item){sel.selectedIndex=i;break;}}
-    });
-  });
-  document.getElementById("orderForm").addEventListener("submit",function(e){
-    e.preventDefault();
+      b.classList.add("on");mode=b.dataset.mode;});});
+  document.getElementById("cartSend").addEventListener("click",function(){
+    var t=cartTotals();if(!t.count)return;
     var name=document.getElementById("fName").value.trim();
-    var item=document.getElementById("fItem").value;
     var note=document.getElementById("fNote").value.trim();
-    var err=document.getElementById("formErr");
-    if(!name||!item){err.classList.add("show");return;}
-    err.classList.remove("show");
-    var msg="Hi Cafe Brown Boys! I'm "+name+". I want to order: "+qty+" x "+item+" ("+mode+").";
-    if(note)msg+=" Note: "+note;
-    msg+=" Please confirm availability and price.";
-    window.open("https://wa.me/918950030283?text="+encodeURIComponent(msg),"_blank");
+    var lines=["Hi Cafe Brown Boys! I want to order ("+mode+"):"];
+    Object.keys(cart).forEach(function(id){var it=catalogue[id];
+      lines.push(cart[id]+" x "+it.name+" — Sample "+inr(it.price*cart[id]));});
+    lines.push("Sample total: "+inr(t.total)+" (final price to be confirmed by cafe)");
+    if(name)lines.push("Name: "+name);
+    if(note)lines.push("Note: "+note);
+    lines.push("Please confirm availability, final price and timing.");
+    window.open("https://wa.me/918950030283?text="+encodeURIComponent(lines.join("\n")),"_blank");
   });
+  cartRender();
 })();
 </script>
 </body>
