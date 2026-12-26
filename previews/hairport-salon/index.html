@@ -150,6 +150,31 @@ body{background:linear-gradient(180deg,#241f1b,#1e1a17 45%,#241f1b)}
 .step{transition:transform .4s}.step:hover{transform:translateY(-6px)}
 .btn{border-radius:99px}.ask{border-radius:99px}
 @media(max-width:900px){.panels{grid-template-columns:1fr}.panel{min-height:280px}.brow .peek{display:none}}
+
+/* §3.7 service/look rail drag */
+.look-sec{overflow:hidden}
+.look-stage{position:relative}
+.look-giant{position:absolute;z-index:0;top:-1.5rem;left:0;white-space:nowrap;font-family:"Bebas Neue",sans-serif;font-size:clamp(8rem,24vw,20rem);line-height:.85;color:transparent;-webkit-text-stroke:1.5px rgba(224,154,99,.4);pointer-events:none;will-change:transform}
+.look-rail{position:relative;z-index:1;display:flex;gap:1.1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:3.2rem 6vw 1.2rem;touch-action:pan-x pan-y;overscroll-behavior-x:contain;cursor:grab}
+.look-rail::-webkit-scrollbar{display:none}
+.look-rail:active{cursor:grabbing}
+.look-card{flex:0 0 min(330px,80vw);scroll-snap-align:start;position:relative;overflow:hidden;border-radius:20px;border:1px solid var(--line);height:min(72vh,580px);min-height:480px;background:var(--panel)}
+.look-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.16);will-change:transform;pointer-events:none}
+.look-card figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:4.5rem 1.3rem 1.3rem;background:linear-gradient(transparent,rgba(24,19,15,.94))}
+.look-card .svc{font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;color:var(--copper2);font-weight:600}
+.look-card b{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:2.3rem;letter-spacing:.05em;line-height:1;display:block;margin:.3rem 0}
+.look-card .enq{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#d8cfbf}
+.look-card .wa{display:inline-block;margin-top:.9rem;background:var(--copper);color:#211d1a;border-radius:99px;padding:.75rem 1.35rem;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;min-height:44px}
+.look-card .wa:hover{background:var(--copper2)}
+.look-card .no{position:absolute;top:1rem;left:1.1rem;z-index:2;font-family:"Bebas Neue",sans-serif;font-size:1.3rem;color:var(--cream);text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.look-hud{display:flex;align-items:center;gap:1rem;margin-top:.6rem;flex-wrap:wrap}
+.look-hud button{width:52px;height:52px;border-radius:50%;border:2px solid var(--copper);background:transparent;color:var(--copper2);font-size:1.2rem;cursor:pointer;flex:0 0 auto}
+.look-hud button:hover{background:var(--copper);color:#211d1a}
+.look-progress{flex:1;min-width:90px;height:5px;background:#3a332c;border-radius:99px;overflow:hidden}
+.look-progress i{display:block;height:100%;width:11%;background:var(--copper);border-radius:99px;transition:width .35s}
+.look-count{font-family:"Bebas Neue",sans-serif;font-size:1.35rem;letter-spacing:.12em;color:var(--copper2)}
+.look-hint{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:#a89f92}
+@media(max-width:560px){.look-card{min-height:440px;height:68vh}.look-rail{padding-top:2.4rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style></head><body>
 <nav><div class="wrap"><a class="logo" href="#top"><span class="mark">H</span><span><b>HAIRPORT</b><small>Salon · Pataudi Road</small></span></a>
@@ -202,10 +227,16 @@ body{background:linear-gradient(180deg,#241f1b,#1e1a17 45%,#241f1b)}
 <p class="board-foot">Open daily 8 AM – 9:30 PM · Walk-ins welcome · WhatsApp booking recommended</p>
 </div></div></section>
 
-<section id="gallery" style="padding-top:1rem"><div class="wrap">
-<div class="sec-head reveal"><div><p class="kick">Gallery</p><h2>QUIET LUXURY,<br><em>LOUD RESULTS.</em></h2></div>
-<p class="sub">Sample photos of the finishes Hairport works in — bring the one closest to your mood and we will adapt it to your hair.</p></div>
-<div class="gal" id="galGrid"></div><div class="slider-ctl"><button id="galPrev" aria-label="Previous photo">←</button><button id="galNext" aria-label="Next photo">→</button><span class="hint">Swipe / drag · Sample photos</span></div></div></section>
+<section id="gallery" class="look-sec" style="padding-top:1rem">
+<div class="wrap"><div class="sec-head reveal"><div><p class="kick">The look rail · Drag</p><h2>QUIET LUXURY,<br><em>LOUD RESULTS.</em></h2></div>
+<p class="sub">Drag through the looks Hairport works in — sample photos, price on enquiry. Tap a look and WhatsApp opens with it already written.</p></div></div>
+<div class="look-stage">
+<div class="look-giant" id="lookGiant" aria-hidden="true">LOOKS · LOOKS</div>
+<div class="look-rail" id="lookRail" aria-label="Draggable rail of sample looks"></div>
+<div class="wrap look-hud"><button id="galPrev" aria-label="Previous look">←</button><button id="galNext" aria-label="Next look">→</button>
+<div class="look-progress"><i id="lookBar"></i></div><span class="look-count" id="lookCount" aria-live="polite">01 / 09</span>
+<span class="look-hint">Drag / swipe · Price on enquiry</span></div>
+</div></section>
 
 <section id="visit" style="padding-top:1rem"><div class="wrap">
 <div class="sec-head reveal"><div><p class="kick">The visit</p><h2>FOUR STEPS,<br><em>ZERO GUESSWORK.</em></h2></div></div>
@@ -271,11 +302,18 @@ document.getElementById("boardRows").innerHTML=SVC.map((s,i)=>
 `<div class="brow"><div class="no">0${i+1}</div>
 <div><p class="cat">${s[0]}</p><h4>${s[1]}</h4><p>${s[2]}</p></div>
 <button class="ask" data-book="${s[3]}">Book →</button><img class="peek" src="https://images.unsplash.com/photo-${PEEK[i]}?q=80&w=500&auto=format&fit=crop" alt="Sample photo — ${s[3]}" loading="lazy"></div>`).join("");
-const GAL=[["The craft","1503951914875-452162b0f3f1"],["The chair","1585747860715-2ba37e788b70"],["Beard detail","1599351431202-1e0f0137899a"],
-["Inside Hairport","1517832606299-7ae9b720a186"],["Hot towel ritual","1621605815971-fbc98d665033"],["The fade","1493256338651-d82f7acb2b38"],["Colour work","1595476108010-b4d1f102b1b1"],["Sleek finish","1605497788044-5a32c7078486"],["For her","1519699047748-de8e457a634e"]];
-document.getElementById("galGrid").innerHTML=GAL.map((g,i)=>
-`<figure class="reveal"><img src="https://images.unsplash.com/photo-${g[1]}?q=80&w=800&auto=format&fit=crop" alt="Sample photo — ${g[0]}" loading="lazy">
-<figcaption><b>${g[0]}</b><span>Sample · 0${i+1}</span></figcaption></figure>`).join("");
+const LOOKS=[["The Fade","Haircut · Fade","1493256338651-d82f7acb2b38"],["Beard Detail","Beard shaping","1599351431202-1e0f0137899a"],
+["Colour Work","Colour","1595476108010-b4d1f102b1b1"],["Sleek Finish","Straightening","1605497788044-5a32c7078486"],
+["The Craft","Haircut · Scissor work","1503951914875-452162b0f3f1"],["Hot Towel Ritual","Classic shave","1621605815971-fbc98d665033"],
+["Inside Hairport","The chair","1517832606299-7ae9b720a186"],["For Her","Layers · Finish","1519699047748-de8e457a634e"],
+["Skin Reset","Facial / Clean-up","1570172619644-dfd03ed5d881"]];
+document.getElementById("lookRail").innerHTML=LOOKS.map((g,i)=>{
+const msg=encodeURIComponent("Hi Hairport Salon, I like the \""+g[0]+"\" look ("+g[1]+"). Price on enquiry — please share the price and a slot.");
+return `<figure class="look-card"><span class="no">0${i+1}</span>
+<img src="https://images.unsplash.com/photo-${g[2]}?q=80&w=760&auto=format&fit=crop" alt="Sample photo — ${g[0]}" ${i<2?"":"loading=\"lazy\""} draggable="false">
+<figcaption><span class="svc">${g[1]} · Sample photo</span><b>${g[0].toUpperCase()}</b>
+<span class="enq">Price on enquiry</span><br>
+<a class="wa" href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">Enquire on WhatsApp →</a></figcaption></figure>`}).join("");
 const STEPS=[["Message first","Send the service and a reference photo on WhatsApp. The salon confirms the price and a slot between 8 AM and 9:30 PM that suits you."],
 ["Consult in chair","Your stylist checks hair type, growth pattern and what you will maintain at home — then locks the plan before a single cut."],
 ["The work","Cut, beard, colour or straightening done with patience. Precision is the product; speed is just a side effect."],
@@ -311,14 +349,33 @@ lines.push("","Please confirm availability and price. Thank you!");
 window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(lines.join("\n")),"_blank","noopener")});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".reveal").forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+"ms";io.observe(el)});
-// gallery slider controls + drag
-const gal=document.getElementById("galGrid");
-const stepBy=()=>Math.min(400,gal.clientWidth*.85);
-document.getElementById("galPrev").onclick=()=>gal.scrollBy({left:-stepBy(),behavior:"smooth"});
-document.getElementById("galNext").onclick=()=>gal.scrollBy({left:stepBy(),behavior:"smooth"});
-let down=false,startX=0,startL=0;
-gal.addEventListener("pointerdown",e=>{down=true;startX=e.clientX;startL=gal.scrollLeft});
-addEventListener("pointermove",e=>{if(down)gal.scrollLeft=startL-(e.clientX-startX)},{passive:true});
-addEventListener("pointerup",()=>down=false);
-
+// §3.7 look rail: native snap swipe (vertical scroll preserved) + mouse drag + parallax + progress HUD
+const rail=document.getElementById("lookRail"),lookCards=[...rail.children],
+lookBar=document.getElementById("lookBar"),lookCount=document.getElementById("lookCount"),
+lookGiant=document.getElementById("lookGiant"),
+reducedMotion=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let lookIdx=0,lookTick=false;
+function lookSync(){const max=rail.scrollWidth-rail.clientWidth,ratio=max>0?rail.scrollLeft/max:0;
+lookBar.style.width=(11+ratio*89)+"%";
+let best=0,bd=1e9;lookCards.forEach((c,i)=>{const d=Math.abs(c.offsetLeft-rail.offsetLeft-rail.scrollLeft-parseFloat(getComputedStyle(rail).paddingLeft));if(d<bd){bd=d;best=i}});
+lookIdx=best;lookCount.textContent=String(best+1).padStart(2,"0")+" / 09";
+if(!reducedMotion){lookGiant.style.transform=`translate3d(${(-rail.scrollLeft*.09).toFixed(1)}px,0,0)`;
+const mid=rail.scrollLeft+rail.clientWidth/2;
+lookCards.forEach(c=>{const off=Math.max(-1,Math.min(1,((c.offsetLeft-rail.offsetLeft)+c.clientWidth/2-mid)/rail.clientWidth));
+c.querySelector("img").style.transform=`translate3d(${(off*-20).toFixed(1)}px,0,0) scale(1.16)`})}}
+rail.addEventListener("scroll",()=>{if(lookTick)return;lookTick=true;
+requestAnimationFrame(()=>{lookTick=false;lookSync()})},{passive:true});
+function lookGo(n){const c=lookCards[Math.max(0,Math.min(lookCards.length-1,n))];
+rail.scrollTo({left:c.offsetLeft-rail.offsetLeft-parseFloat(getComputedStyle(rail).paddingLeft),
+behavior:reducedMotion?"auto":"smooth"})}
+document.getElementById("galPrev").onclick=()=>lookGo(lookIdx-1);
+document.getElementById("galNext").onclick=()=>lookGo(lookIdx+1);
+let railDrag=null,railMoved=false;
+rail.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse")return;
+railDrag={x:e.clientX,l:rail.scrollLeft};railMoved=false});
+addEventListener("pointermove",e=>{if(!railDrag)return;const dx=e.clientX-railDrag.x;
+if(Math.abs(dx)>6)railMoved=true;rail.scrollLeft=railDrag.l-dx},{passive:true});
+addEventListener("pointerup",()=>railDrag=null);
+rail.addEventListener("click",e=>{if(railMoved){e.preventDefault();e.stopPropagation();railMoved=false}},true);
+lookSync();
 </script></body></html>
