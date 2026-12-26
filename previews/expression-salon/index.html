@@ -122,30 +122,54 @@ body{background:linear-gradient(180deg,#fdf6f0,#fbf0e8 40%,#fdf8f3)}
 .btn:hover::after{transform:translateX(120%)}
 .step{transition:transform .4s,box-shadow .4s}.step:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 24px 44px -26px rgba(126,44,64,.5)}
 @media(max-width:900px){.ce1{right:0;height:160px}.ce2{bottom:-6%;height:130px}.portrait{margin-bottom:4rem}}
+
+/* §3.8 parallax photoreal hero with drag */
+.px-hero{min-height:calc(100svh - 118px);padding:0;display:flex;align-items:center;touch-action:pan-y;cursor:grab;isolation:isolate}
+.px-hero:active{cursor:grabbing}
+.px-bg{position:absolute;inset:-8% -4%;z-index:0;will-change:transform}
+.px-bg img{width:100%;height:100%;object-fit:cover;filter:saturate(.96)}
+.px-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(251,243,236,.96) 0%,rgba(251,243,236,.82) 38%,rgba(251,243,236,.14) 72%),linear-gradient(0deg,rgba(251,243,236,.92),transparent 34%)}
+.px-giant{position:absolute;z-index:2;top:9%;left:-2%;white-space:nowrap;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:clamp(5.5rem,17vw,15rem);line-height:.9;color:transparent;-webkit-text-stroke:1.5px rgba(184,74,98,.55);will-change:transform;pointer-events:none}
+.px-portrait{position:absolute;z-index:3;right:5vw;top:11%;width:min(34vw,450px);height:78%;will-change:transform;pointer-events:none}
+.px-portrait .main{width:100%;height:100%;object-fit:cover;border-radius:220px 220px 18px 18px;box-shadow:0 44px 84px -32px rgba(126,44,64,.55);animation:none}
+.px-portrait .small{position:absolute;left:-20%;bottom:-3%;width:48%;height:36%;object-fit:cover;border:8px solid var(--cream);border-radius:14px;box-shadow:0 24px 50px -20px rgba(126,44,64,.5)}
+.px-portrait .tag{position:absolute;top:1rem;right:1rem}
+.px-content{position:relative;z-index:5;padding:4.5rem 0 5rem;will-change:transform}
+.px-content .lede{max-width:31rem}
+.hud{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.7rem}
+.hud span,.hud a{font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;font-weight:600;background:rgba(251,243,236,.9);border:1px solid #e3bdb4;color:var(--deep);padding:.5rem .85rem;border-radius:99px}
+.hud a{background:var(--deep);color:#ffe9e4;border-color:var(--deep)}
+.drag-hint{margin-top:1.1rem;font-size:.64rem;letter-spacing:.3em;text-transform:uppercase;color:#8a5a63}
+@media(max-width:900px){.px-hero{min-height:calc(100svh - 104px)}
+.px-shade{background:linear-gradient(90deg,rgba(251,243,236,.94),rgba(251,243,236,.62) 62%,rgba(251,243,236,.18)),linear-gradient(0deg,rgba(251,243,236,.95),transparent 42%)}
+.px-giant{font-size:25vw;top:6%}
+.px-portrait{width:60vw;right:-15vw;top:15%;height:64%}
+.px-portrait .small{display:none}
+.px-content{padding:3rem 0 4rem}.px-content .lede{max-width:78%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style></head><body>
 <div class="issue">Vol. 01 · Khandsa Road Edition · Preview concept — sample photos &amp; sample timings</div>
 <nav><div class="wrap"><a class="logo" href="#top">Expression<small>Salon · Khandsa Road</small></a>
 <div class="links"><a href="#services">Services</a><a href="#looks">Looks</a><a href="#visit">The Visit</a><a href="#find">Find Us</a></div>
 <a class="btn" href="#book">Book a chair</a></div></nav>
-<header class="hero" id="top"><div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
-<div class="wrap"><div class="hero-grid"><div>
-<div class="hero-meta"><span>78 Khandsa Road</span><span>Sector 10A side · Gurugram</span><span>Hair — Colour — Bridal — Skin</span></div>
+<header class="hero px-hero" id="top">
+<div class="px-bg" data-px="12" data-sy="0.16"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1600&auto=format&fit=crop" alt="Sample photo — salon scene" fetchpriority="high"></div>
+<div class="px-shade"></div>
+<div class="px-giant" data-px="-24" data-sy="0.07" aria-hidden="true">Expression</div>
+<div class="px-portrait" data-px="-17" data-sy="-0.05" data-rot="-1.1">
+<img class="main" src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?q=80&w=900&auto=format&fit=crop" alt="Sample photo — editorial hair portrait" fetchpriority="high">
+<img class="small" src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=600&auto=format&fit=crop" alt="Sample photo — salon hair wash" loading="lazy">
+<span class="sample tag">Sample photo</span></div>
+<div class="wrap px-content" data-px="6" data-sy="-0.02">
+<div class="hud"><span>Khandsa Road · Gurugram</span><span>Sample timings · 10 AM – 8 PM</span><a href="#book">Book ↓</a></div>
 <p class="kick">Walk in ordinary · Walk out unmistakable</p>
 <h1><span class="line"><span>Your hair,</span></span><span class="line"><span><em>saying it</em></span></span><span class="line"><span>first.</span></span></h1>
 <p class="lede">Cuts, colour, keratin, facials and bridal styling on Khandsa Road — a chair, a consultation, and a finish that turns heads on the way home.</p>
-<div class="cta"><a class="btn" href="#book">Book on WhatsApp</a><a class="btn ghost" href="#services">See services</a></div>
+<div class="cta"><a class="btn" href="https://wa.me/918178875673?text=Hi%20Expression%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book on WhatsApp</a><a class="btn ghost" href="#services">See services</a></div>
 <p class="hero-note">Preview concept · sample photos · timings shown are <b>sample timings</b> — confirm on WhatsApp.</p>
-</div>
-<div class="portrait">
-<img class="main" src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?q=80&w=1000&auto=format&fit=crop" alt="Sample photo — editorial hair portrait">
-<img class="small" src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=700&auto=format&fit=crop" alt="Sample photo — salon hair wash">
-<img class="collage-extra ce1" data-parallax="0.06" src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=600&auto=format&fit=crop" alt="Sample photo — makeup detail">
-<img class="collage-extra ce2" data-parallax="-0.05" src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=600&auto=format&fit=crop" alt="Sample photo — beauty tools" loading="lazy">
-<span class="sample tag">Sample photo</span><span class="cap">Expression Salon · Gurugram</span>
-</div></div>
-<div class="stats"><div><b>06</b><span>Signature services</span></div><div><b>10A</b><span>Sector side, Gurugram</span></div><div><b>WA</b><span>Booking on WhatsApp</span></div></div>
+<p class="drag-hint" aria-hidden="true">Drag sideways · the layers move with you</p>
 </div></header>
+<div class="wrap"><div class="stats"><div><b>06</b><span>Signature services</span></div><div><b>10A</b><span>Sector side, Gurugram</span></div><div><b>WA</b><span>Booking on WhatsApp</span></div></div></div>
 <div class="marquee" aria-hidden="true"><div class="mq" id="mq"></div></div>
 <div class="strip" aria-label="Sample photo strip"><figure class="reveal"><img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?q=80&w=650&auto=format&fit=crop" alt="Sample photo — Gloss & movement" loading="lazy"><figcaption>Gloss & movement · Sample</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?q=80&w=650&auto=format&fit=crop" alt="Sample photo — Soft portrait finish" loading="lazy"><figcaption>Soft portrait finish · Sample</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?q=80&w=650&auto=format&fit=crop" alt="Sample photo — Editorial waves" loading="lazy"><figcaption>Editorial waves · Sample</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1522337094846-8a818192de1f?q=80&w=650&auto=format&fit=crop" alt="Sample photo — Colour in the chair" loading="lazy"><figcaption>Colour in the chair · Sample</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1526045478516-99145907023c?q=80&w=650&auto=format&fit=crop" alt="Sample photo — Bridal detail" loading="lazy"><figcaption>Bridal detail · Sample</figcaption></figure></div><section><div class="wrap">
 <div class="sec-head reveal"><div class="no">01</div><div><p class="kick">The salon</p><h2>A neighbourhood chair,<br>a <em>main-character</em> finish.</h2></div></div>
@@ -265,9 +289,29 @@ if(!reduced){const hero=document.querySelector(".hero");
 for(let i=0;i<14;i++){const d=document.createElement("i");d.className="fpetal";
 const sz=10+Math.random()*20;d.style.cssText=`left:${Math.random()*96}%;top:-4vh;width:${sz}px;height:${sz}px;animation-duration:${9+Math.random()*9}s;animation-delay:${-Math.random()*12}s;opacity:${.35+Math.random()*.4}`;
 hero.appendChild(d)}
-let ticking=false;addEventListener("scroll",()=>{if(ticking)return;ticking=true;requestAnimationFrame(()=>{ticking=false;
-document.querySelectorAll("[data-parallax]").forEach(el=>{const r=el.parentElement.getBoundingClientRect();
-el.style.translate=`0 ${(-r.top*parseFloat(el.dataset.parallax)).toFixed(1)}px`})})},{passive:true})}
+const pxHero=document.querySelector(".px-hero"),pxLayers=[...pxHero.querySelectorAll("[data-px]")];
+let tx=0,ty=0,cx=0,cy=0,pxRaf=0;
+function pxFrame(){pxRaf=0;cx+=(tx-cx)*.085;cy+=(ty-cy)*.085;
+const sy=Math.max(0,Math.min(scrollY,pxHero.offsetHeight));
+pxLayers.forEach(el=>{const d=parseFloat(el.dataset.px),r=parseFloat(el.dataset.rot||0);
+el.style.transform=`translate3d(${(cx*d).toFixed(1)}px,${(cy*d*.55+sy*parseFloat(el.dataset.sy)).toFixed(1)}px,0) rotate(${(cx*r).toFixed(2)}deg)`});
+if(Math.abs(tx-cx)>.001||Math.abs(ty-cy)>.001)pxWake()}
+function pxWake(){if(!pxRaf)pxRaf=requestAnimationFrame(pxFrame)}
+addEventListener("scroll",pxWake,{passive:true});pxWake();
+/* gentle pointer tilt; touch/pen drag is direction-locked so vertical scroll always wins */
+let drag=null;
+pxHero.addEventListener("pointermove",e=>{
+if(e.pointerType==="mouse"&&!drag){const r=pxHero.getBoundingClientRect();
+tx=((e.clientX-r.left)/r.width-.5)*2;ty=((e.clientY-r.top)/r.height-.5)*2;pxWake();return}
+if(!drag||e.pointerId!==drag.id)return;
+const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+if(!drag.axis&&Math.hypot(dx,dy)>10)drag.axis=Math.abs(dx)>Math.abs(dy)?"x":"y";
+if(drag.axis==="x"){tx=Math.max(-1,Math.min(1,drag.tx+dx/230));ty=Math.max(-1,Math.min(1,drag.ty+dy/420));pxWake()}});
+pxHero.addEventListener("pointerdown",e=>{if(e.target.closest("a,button"))return;
+drag={id:e.pointerId,x:e.clientX,y:e.clientY,tx:tx,ty:ty,axis:e.pointerType==="mouse"?"x":null}});
+const pxEnd=()=>{drag=null;tx=0;ty=0;pxWake()};
+pxHero.addEventListener("pointerup",pxEnd);pxHero.addEventListener("pointercancel",pxEnd);
+pxHero.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"&&!drag){tx=0;ty=0;pxWake()}})}
 const lb=document.getElementById("lb"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap");
 const figs=[...document.querySelectorAll(".masonry figure")];let li=0;
 function showLb(n){li=(n+figs.length)%figs.length;const img=figs[li].querySelector("img");
