@@ -112,6 +112,38 @@ footer .big{background:linear-gradient(100deg,#f6f1e7 30%,#a8bda2 50%,#f6f1e7 70
 
 @media(max-width:820px){.hero,.split,.visit{grid-template-columns:1fr}.hero{padding-top:96px}.heroimg .main{height:56svh}.grid,.steps{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:190px;margin:0!important}.split img{height:340px}.float.a{left:0}.badge{left:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* 3D PASS */
+.hero{perspective:1200px}
+.heroimg{transform-style:preserve-3d}
+.heroimg .main{transform:translateZ(0);box-shadow:0 50px 90px #33473a40,0 18px 30px #33473a26}
+.heroimg .float.a{transform:translateZ(70px)}
+.heroimg .float.b{transform:translateZ(110px)}
+.badge{transform:translateZ(90px)}
+.hero h1{text-shadow:0 2px 0 #fff8,0 18px 34px #33473a22}
+.chip{box-shadow:0 8px 18px #33473a14;transition:.3s}.chip:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn{box-shadow:0 14px 28px #33473a33}.btn:active{transform:translateY(2px)}
+.card{position:relative;transform-style:preserve-3d;box-shadow:0 18px 36px #33473a14}
+.card:before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:26px;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),#ffffff55,transparent 45%);opacity:0;transition:opacity .3s}
+.card:hover:before{opacity:1}
+.card div{transform:translateZ(28px)}
+.card img{transform:translateZ(12px)}
+.split{box-shadow:0 40px 80px #33473a22;transform:perspective(1200px) rotateX(1deg)}
+.split img{box-shadow:0 34px 64px #33473a33;transform:rotate(-1.2deg)}
+.stat{transform-style:preserve-3d}.stat b{text-shadow:0 10px 22px #33473a26}
+.book{box-shadow:0 44px 90px #1f2f2466}
+.step{transform-style:preserve-3d;box-shadow:0 20px 40px #00000026;transition:.4s}
+.step:hover{transform:translateY(-5px) rotateX(2deg)}
+.summary{box-shadow:inset 0 1px 0 #ffffff22,0 18px 36px #0003}
+.gallery{perspective:1000px;padding-top:26px;padding-bottom:30px}
+.gallery img{transform:rotateY(-7deg);box-shadow:0 30px 54px #33473a30;transition:transform .5s}
+.gallery img:nth-child(even){transform:rotateY(7deg) translateY(14px)}
+.gallery img:hover{transform:rotateY(0) scale(1.04) translateY(-6px)}
+.info{transform:perspective(900px) rotateY(-2.5deg);box-shadow:24px 30px 60px #33473a22;transition:.5s}
+.info:hover{transform:perspective(900px) rotateY(0)}
+footer .big{filter:drop-shadow(0 14px 24px #0006)}
+.floatwa{box-shadow:0 18px 36px #25d36655}
+@media(max-width:820px){.gallery img{transform:none}.info{transform:none}.split{transform:none}}
 </style></head><body><div id="progress"></div>
 <header class="top"><div class="logo">Balance <span>Fitness Lounge</span></div><a class="cta" href="#book">Book a trial</a></header>
 
@@ -280,5 +312,17 @@ addEventListener('pointerup',()=>{down=false;rail.classList.remove('dragging')})
 rail.addEventListener('scroll',()=>{const max=rail.scrollWidth-rail.clientWidth;fill.style.width=(18+ (max?rail.scrollLeft/max*82:0))+'%'},{passive:true});
 document.getElementById('railnext').onclick=()=>rail.scrollBy({left:356,behavior:'smooth'});
 document.getElementById('railprev').onclick=()=>rail.scrollBy({left:-356,behavior:'smooth'});
+
+// 3D PASS: glare tracking + layered parallax + touch tilt
+if(!RM){
+ document.querySelectorAll('[data-tilt]').forEach(c=>{
+  c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');c.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')});
+ });
+ const layers=[['.orb.o1',.18],['.orb.o2',-.14],['.orb.o3',.1]];
+ addEventListener('scroll',()=>{const y=scrollY;if(y<innerHeight)layers.forEach(([sel,f])=>{const el=document.querySelector(sel);if(el)el.style.translate=`0 ${y*f}px`})},{passive:true});
+ // gentle device-orientation-free touch tilt on hero image
+ const himg2=document.querySelector('.heroimg');
+ himg2.addEventListener('pointermove',e=>{if(e.pointerType==='touch'){const r=himg2.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5;himg2.style.transform=`perspective(900px) rotateY(${x*6}deg)`}});
+}
 </script>
 </body></html>
