@@ -311,6 +311,63 @@ footer .credit a{color:var(--saffron2);font-weight:700}
 @media(max-width:900px){.panels{grid-template-columns:1fr 1fr}.panel{min-height:230px}.panel:nth-child(even){transform:rotate(.7deg)}}
 @media(max-width:520px){.panels{grid-template-columns:1fr}.panel{min-height:210px}}
 @media(prefers-reduced-motion:reduce){.hero-bg img,.stamp,.stamp svg,.hero-photos figure,.steam i,.rp-track,.btn-a::after{animation:none}.steam{display:none}}
+
+/* ===== §3.6 build-your-cake customiser ===== */
+.builder{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.2rem;align-items:start;margin-top:2.6rem}
+.cake-stage{position:sticky;top:92px;background:var(--paper);border:3px solid var(--maroon);border-radius:24px;overflow:hidden;box-shadow:10px 10px 0 rgba(221,154,69,.35)}
+.cake-photo{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--deep)}
+.cake-photo img{width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.cake-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 52%,rgba(59,26,36,.78))}
+.cake-photo .ptag{position:absolute;top:.9rem;left:.9rem;z-index:3;background:rgba(253,244,227,.94);color:var(--maroon);font-size:.58rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:.36rem .78rem;border-radius:999px}
+.cake-size-badge{position:absolute;top:.9rem;right:.9rem;z-index:3;background:var(--maroon);color:var(--saffron2);border:2px dashed var(--saffron);border-radius:999px;padding:.45rem .95rem;font-family:var(--serif);font-weight:800;font-size:1rem;min-height:44px;display:grid;place-items:center}
+.cake-visual{position:absolute;left:50%;bottom:1.15rem;transform:translateX(-50%);z-index:3;text-align:center;width:min(280px,72%);transition:transform .55s cubic-bezier(.2,.8,.3,1.15)}
+.tier{margin:0 auto;border:2.5px solid rgba(77,34,48,.75);position:relative;transition:background .4s,border-radius .4s}
+.tier::before{content:"";position:absolute;inset:0 0 auto 0;height:38%;background:rgba(255,250,241,.55);border-radius:inherit}
+.tier.t1{width:52%;height:34px}.tier.t2{width:74%;height:40px;margin-top:-3px}.tier.t3{width:100%;height:46px;margin-top:-3px}
+.cake-visual.round .tier{border-radius:50%/16px}
+.cake-visual.square .tier{border-radius:9px}
+.cherries{display:flex;justify-content:center;gap:.55rem;margin-bottom:-7px;position:relative;z-index:2}
+.cherries i{width:13px;height:13px;border-radius:50%;background:var(--maroon2);border:2px solid rgba(255,250,241,.8)}
+.plate{height:13px;margin:3px auto 0;width:112%;margin-left:-6%;background:linear-gradient(180deg,#fffaf1,#eeddc0);border:2px solid rgba(77,34,48,.6);border-radius:50%}
+.cake-msg{margin-top:.7rem;display:inline-block;max-width:100%;background:rgba(255,250,241,.95);color:var(--maroon);font-family:var(--serif);font-style:italic;font-weight:800;font-size:1.12rem;line-height:1.2;padding:.4rem 1rem;border-radius:999px;border:1.5px dashed var(--saffron);overflow-wrap:anywhere}
+.cake-summary{padding:1.35rem 1.5rem 1.5rem}
+.cake-summary h3{font-family:var(--serif);font-weight:800;font-size:1.45rem;color:var(--maroon)}
+.bill{margin-top:.7rem;border-top:2px dashed var(--line)}
+.bill div{display:flex;justify-content:space-between;gap:1.2rem;padding:.52rem 0;border-bottom:2px dashed var(--line);font-size:.96rem}
+.bill span{color:var(--muted);font-weight:600;flex:none}
+.bill b{color:var(--maroon);text-align:right;overflow-wrap:anywhere}
+.bill .todo{color:var(--muted);font-weight:600;font-style:italic}
+.bill .price-line b{color:var(--deep)}
+.cake-controls{background:var(--paper);border:2px solid var(--maroon);border-radius:24px;padding:1.8rem;box-shadow:8px 8px 0 rgba(92,16,32,.14)}
+.cake-controls fieldset{border:0;margin:0 0 1.35rem;padding:.2rem;border-radius:16px;transition:box-shadow .3s,background .3s}
+.cake-controls fieldset.missing{background:#fdf0e4;box-shadow:0 0 0 2px var(--saffron)}
+.cake-controls legend,.cake-controls .flabel{font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.55rem;padding:0}
+.cake-controls .flabel{display:block;margin-top:0}
+.chiprow{display:flex;flex-wrap:wrap;gap:.6rem}
+.chip{min-height:48px;padding:.65rem 1.05rem;border-radius:999px;border:2px solid var(--line);background:var(--cream);color:var(--ink);font:inherit;font-weight:700;font-size:.95rem;cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;transition:transform .2s,background .2s,border-color .2s,color .2s}
+.chip small{font-weight:600;color:var(--muted);font-size:.8rem}
+.chip:hover{transform:translateY(-2px);border-color:var(--saffron)}
+.chip[aria-pressed="true"]{background:var(--maroon);border-color:var(--deep);color:var(--cream)}
+.chip[aria-pressed="true"] small{color:var(--saffron2)}
+.chip .dot{width:16px;height:16px;border-radius:50%;border:2px solid rgba(77,34,48,.45);flex:none}
+.cake-controls input{margin-bottom:.2rem}
+.cake-status{display:none;background:#fdf0e4;border:2px solid var(--saffron);color:var(--deep);border-radius:14px;padding:.85rem 1.1rem;font-weight:600;margin:1rem 0}
+.cake-status.show{display:block}
+.cake-status.ok{background:#eef6e9;border-color:#9db98a}
+.cake-actions{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.2rem}
+.cake-actions .btn{width:100%}
+.cake-mini{display:none}
+@media(max-width:900px){
+  .builder{grid-template-columns:1fr}
+  .cake-stage{position:static}
+  .cake-actions{grid-template-columns:1fr}
+  .cake-mini{position:fixed;left:1rem;right:1rem;bottom:5.55rem;z-index:64;background:var(--deep);color:var(--cream);border:2px solid var(--saffron);border-radius:18px;padding:.7rem .9rem;align-items:center;gap:.8rem;box-shadow:0 16px 36px rgba(61,10,22,.4);transform:translateY(140%);opacity:0;transition:transform .35s,opacity .35s}
+  .cake-mini.show{display:flex;transform:none;opacity:1}
+  .cake-mini p{flex:1;font-size:.86rem;line-height:1.35;min-width:0}
+  .cake-mini p b{display:block;color:var(--saffron2);font-family:var(--serif);font-size:1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cake-mini a{flex:none;background:var(--saffron);color:var(--deep);font-weight:800;border-radius:999px;padding:.8rem 1.1rem;min-height:48px;display:grid;place-items:center}
+}
+@media(prefers-reduced-motion:reduce){.cake-photo img,.cake-visual,.tier,.chip,.cake-mini{transition:none}}
 </style>
 </head>
 <body>
@@ -335,7 +392,7 @@ footer .credit a{color:var(--saffron2);font-weight:700}
       <div class="sign-rule"><span>◆</span></div>
       <p class="hero-sub">Custom celebration cakes, warm patties, <b>paneer kulcha</b> and <b>moongfali chaat</b> — the old-bazaar bakery Gurugram stops at, morning to night.</p>
       <div class="ctas">
-        <a class="btn btn-a" href="#order">Plan my cake order →</a>
+        <a class="btn btn-a" href="#order">Build my cake →</a>
         <a class="btn btn-g" href="tel:+911242336761">Call 0124 233 6761</a>
       </div>
       <div class="hero-meta">
@@ -400,7 +457,7 @@ footer .credit a{color:var(--saffron2);font-weight:700}
 
     <div class="cards rv" style="margin-top:3.2rem">
       <article class="card"><div class="ph"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-02.webp" alt="Chocolate cake — sample photo" loading="lazy"><span>Sample photo</span></div>
-        <div class="bd"><h3>Celebration cakes</h3><p>Sized to your guest list, finished by hand, ready for pickup in Sadar Bazaar.</p><a href="#order">Start a cake enquiry →</a></div></article>
+        <div class="bd"><h3>Celebration cakes</h3><p>Sized to your guest list, finished by hand, ready for pickup in Sadar Bazaar.</p><a href="#order">Build your cake →</a></div></article>
       <article class="card"><div class="ph"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-05.webp" alt="Fresh breads and bakes — sample photo" loading="lazy"><span>Sample photo</span></div>
         <div class="bd"><h3>Kulcha &amp; bakes</h3><p>Paneer kulcha and daily bakes from the oven through the day — ask what's fresh.</p><a href="#menu">See the menu board →</a></div></article>
       <article class="card"><div class="ph"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-04.webp" alt="Assorted pastries — sample photo" loading="lazy"><span>Sample photo</span></div>
@@ -466,36 +523,84 @@ footer .credit a{color:var(--saffron2);font-weight:700}
 <div class="patstrip cream" aria-hidden="true"></div>
 
 <section class="order-sec" id="order">
-  <div class="wrap book">
-    <div class="rv">
-      <p class="eyebrow">Order enquiry</p>
-      <h2 style="margin-top:.6rem">Plan it here,<br><em>confirm on call.</em></h2>
-      <p class="lead" style="margin-top:1rem">Fill in your cake or bulk-order enquiry, then call the bakery to confirm flavour, size and pickup time.</p>
-      <div class="callcard">
-        <p class="lab">Call the bakery · Landline</p>
-        <p class="num">0124 233 6761</p>
-        <p>Sadar Bazaar, near Main Post Office, Gurugram · 7 AM – 10 PM (sample timing, to be confirmed)</p>
-        <a class="btn btn-a" href="tel:+911242336761">Call now →</a>
+  <div class="wrap">
+    <div class="shead rv" style="margin-bottom:0">
+      <p class="eyebrow">Build your cake</p>
+      <h2 style="margin-top:.6rem">Design it here,<br><em>confirm on call.</em></h2>
+      <p class="lead" style="margin:1rem auto 0">Pick a size, flavour and shape, add your message and pickup date — then call Bharat Bakery in Sadar Bazaar to confirm. <b>Price is confirmed on call</b>; this preview shows no guessed rates.</p>
+    </div>
+    <div class="builder">
+      <div class="cake-stage rv">
+        <div class="cake-photo">
+          <img id="cakeImg" src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-02.webp" alt="Celebration cake — sample photo" loading="lazy">
+          <span class="ptag">Sample photo</span>
+          <span class="cake-size-badge" id="cakeSizeBadge">Pick a size</span>
+          <div class="cake-visual round" id="cakeVisual" aria-hidden="true">
+            <div class="cherries"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"></div>
+            <div class="plate"></div>
+            <span class="cake-msg" id="cakeMsgPreview">Your message here</span>
+          </div>
+        </div>
+        <div class="cake-summary" aria-live="polite">
+          <h3>Your cake summary</h3>
+          <div class="bill" id="cakeBill">
+            <div><span>Size</span><b class="todo" data-bill="size">Not chosen yet</b></div>
+            <div><span>Flavour</span><b class="todo" data-bill="flavour">Not chosen yet</b></div>
+            <div><span>Shape</span><b class="todo" data-bill="shape">Not chosen yet</b></div>
+            <div><span>Message</span><b class="todo" data-bill="message">No message yet</b></div>
+            <div><span>Pickup</span><b class="todo" data-bill="pickup">Date not chosen yet</b></div>
+            <div class="price-line"><span>Price</span><b>Price confirmed on call</b></div>
+          </div>
+          <p class="note" style="text-align:left">Enquiries are by phone only (landline) — <b>call 0124 233 6761</b> and read out this summary. Pickup from Sadar Bazaar, near Main Post Office, Gurugram.</p>
+        </div>
+      </div>
+      <div class="cake-controls rv" id="cakeBuilder">
+        <fieldset data-group="size"><legend>1 · Cake size</legend>
+          <div class="chiprow">
+            <button type="button" class="chip" data-value="0.5 kg" data-scale="0.78" aria-pressed="false">0.5 kg <small>small celebration</small></button>
+            <button type="button" class="chip" data-value="1 kg" data-scale="1" aria-pressed="false">1 kg <small>family size</small></button>
+            <button type="button" class="chip" data-value="2 kg" data-scale="1.22" aria-pressed="false">2 kg <small>big gathering</small></button>
+          </div>
+        </fieldset>
+        <fieldset data-group="flavour"><legend>2 · Flavour</legend>
+          <div class="chiprow">
+            <button type="button" class="chip" data-value="Chocolate Truffle" data-colour="#5a3428" data-img="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=900&auto=format&fit=crop" aria-pressed="false"><i class="dot" style="background:#5a3428"></i>Chocolate Truffle</button>
+            <button type="button" class="chip" data-value="Black Forest" data-colour="#74303f" data-img="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=900&auto=format&fit=crop" aria-pressed="false"><i class="dot" style="background:#74303f"></i>Black Forest</button>
+            <button type="button" class="chip" data-value="Pineapple Fresh Cream" data-colour="#f2d492" data-img="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=900&auto=format&fit=crop" aria-pressed="false"><i class="dot" style="background:#f2d492"></i>Pineapple Fresh Cream</button>
+            <button type="button" class="chip" data-value="Butterscotch" data-colour="#dd9a45" data-img="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=900&auto=format&fit=crop" aria-pressed="false"><i class="dot" style="background:#dd9a45"></i>Butterscotch</button>
+            <button type="button" class="chip" data-value="Fruit &amp; Fresh Cream" data-colour="#e8a7b8" data-img="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-07.webp" aria-pressed="false"><i class="dot" style="background:#e8a7b8"></i>Fruit &amp; Fresh Cream</button>
+            <button type="button" class="chip" data-value="Vanilla Classic" data-colour="#f7ead2" data-img="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=900&auto=format&fit=crop" aria-pressed="false"><i class="dot" style="background:#f7ead2"></i>Vanilla Classic</button>
+          </div>
+          <p class="note" style="text-align:left;margin-top:.7rem">Flavours shown for this preview — ask on call what is fresh and available for your date.</p>
+        </fieldset>
+        <fieldset data-group="shape"><legend>3 · Shape</legend>
+          <div class="chiprow">
+            <button type="button" class="chip" data-value="Round" aria-pressed="false">Round</button>
+            <button type="button" class="chip" data-value="Square" aria-pressed="false">Square</button>
+          </div>
+        </fieldset>
+        <div>
+          <label class="flabel" for="cakeMessage">4 · Message on the cake (optional)</label>
+          <input id="cakeMessage" maxlength="32" placeholder="e.g. Happy Birthday Aarav" autocomplete="off">
+        </div>
+        <div class="frow" style="margin-top:1.1rem">
+          <div><label class="flabel" for="cakeDate">5 · Pickup date</label><input id="cakeDate" type="date"></div>
+          <div><label class="flabel" for="cakeTime">Pickup time (approx.)</label><input id="cakeTime" type="time"></div>
+        </div>
+        <div style="margin-top:1.1rem">
+          <label class="flabel" for="cakeName">Your name (optional, for the call)</label>
+          <input id="cakeName" placeholder="Full name" autocomplete="name">
+        </div>
+        <p class="cake-status" id="cakeStatus" role="status"></p>
+        <div class="cake-actions">
+          <button type="button" class="btn btn-g" id="cakeCheck">Check my cake</button>
+          <a class="btn btn-a" href="tel:+911242336761">Call 0124 233 6761 →</a>
+        </div>
+        <button type="button" class="btn btn-m" id="cakeCopy" style="width:100%;margin-top:.8rem">Copy summary to read on the call</button>
+        <p class="note">Calling is the enquiry — the bakery confirms flavour, size, pickup time and price with you directly. Nothing is booked or charged here.</p>
       </div>
     </div>
-    <form class="rv" id="orderForm">
-      <h3>Cake &amp; order enquiry</h3>
-      <p class="fsub">This prepares your enquiry summary — then one tap calls the bakery to confirm.</p>
-      <div class="frow">
-        <div><label for="n">Your name</label><input id="n" required placeholder="Full name" autocomplete="name"></div>
-        <div><label for="p">Phone</label><input id="p" type="tel" required placeholder="Mobile number" autocomplete="tel"></div>
-      </div>
-      <label for="t">What are you planning?</label>
-      <select id="t"><option>Custom birthday cake</option><option>Anniversary / celebration cake</option><option>Patties / bulk snacks</option><option>Paneer kulcha / chaat order</option><option>Other enquiry</option></select>
-      <div class="frow">
-        <div><label for="d">Needed on</label><input id="d" type="date"></div>
-        <div><label for="s">Approx. size / quantity</label><input id="s" placeholder="e.g. 1 kg cake, serves 10"></div>
-      </div>
-      <label for="m">Flavour, message on cake, anything else?</label>
-      <textarea id="m" rows="3" placeholder="Chocolate truffle, name on cake…"></textarea>
-      <button class="btn btn-m" type="submit">Prepare enquiry &amp; call bakery →</button>
-      <p class="note" id="summary">Enquiries are by phone only — <b>call 0124 233 6761</b> to confirm.</p>
-    </form>
   </div>
 </section>
 
@@ -537,9 +642,10 @@ footer .credit a{color:var(--saffron2);font-weight:700}
 </footer>
 
 <div class="sticky">
-  <a href="#order" style="background:var(--paper);color:var(--maroon)">Cake enquiry</a>
+  <a href="#order" style="background:var(--paper);color:var(--maroon)">Build your cake</a>
   <a href="tel:+911242336761" style="background:var(--maroon);color:var(--cream)">Call to order</a>
 </div>
+<div class="cake-mini" id="cakeMini"><p><b id="cakeMiniTitle">Build your cake</b><span id="cakeMiniText">Pick size, flavour &amp; shape · price confirmed on call</span></p><a href="tel:+911242336761">Call</a></div>
 <div class="lb" role="dialog" aria-label="Photo viewer"><div><img alt=""><p></p></div></div>
 
 <script>
@@ -563,12 +669,104 @@ footer .credit a{color:var(--saffron2);font-weight:700}
   });
   lb.addEventListener("click",function(){lb.classList.remove("open");});
   document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("open");});
-  document.getElementById("orderForm").addEventListener("submit",function(e){
-    e.preventDefault();
-    var v=function(id){return document.getElementById(id).value.trim();};
-    document.getElementById("summary").textContent="Your enquiry: "+v("t")+" · "+(v("s")||"size to confirm")+" · needed "+(v("d")||"date to confirm")+" · "+(v("m")||"no extra note")+" — now call 0124 233 6761 to confirm.";
-    location.href="tel:+911242336761";
+  /* ---- build-your-cake customiser (§3.6) ---- */
+  var cake={size:"",flavour:"",shape:""};
+  var cakeImg=document.getElementById("cakeImg"),cakeVisual=document.getElementById("cakeVisual"),
+      cakeBadge=document.getElementById("cakeSizeBadge"),cakeMsg=document.getElementById("cakeMessage"),
+      cakeDate=document.getElementById("cakeDate"),cakeTime=document.getElementById("cakeTime"),
+      cakeName=document.getElementById("cakeName"),cakeStatus=document.getElementById("cakeStatus");
+  function bill(key,val){var el=document.querySelector('[data-bill="'+key+'"]');
+    el.textContent=val||el.dataset.empty||"Not chosen yet";el.classList.toggle("todo",!val);}
+  document.querySelectorAll('[data-bill]').forEach(function(el){el.dataset.empty=el.textContent;});
+  function fmtDate(v){if(!v)return "";var d=new Date(v+"T00:00:00");
+    return d.toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",year:"numeric"});}
+  function pickupText(){var d=fmtDate(cakeDate.value);if(!d)return "";
+    return d+(cakeTime.value?" · around "+cakeTime.value:"");}
+  function cakeSummaryText(){
+    var lines=["Cake enquiry for Bharat Bakery, Sadar Bazaar:"];
+    lines.push("Size: "+(cake.size||"to confirm"));
+    lines.push("Flavour: "+(cake.flavour||"to confirm"));
+    lines.push("Shape: "+(cake.shape||"to confirm"));
+    if(cakeMsg.value.trim())lines.push("Message on cake: "+cakeMsg.value.trim());
+    lines.push("Pickup: "+(pickupText()||"date to confirm"));
+    if(cakeName.value.trim())lines.push("Name: "+cakeName.value.trim());
+    lines.push("Please confirm availability and price.");
+    return lines.join("\n");}
+  function cakeRender(){
+    bill("size",cake.size);bill("flavour",cake.flavour);bill("shape",cake.shape);
+    bill("message",cakeMsg.value.trim());bill("pickup",pickupText());
+    cakeBadge.textContent=cake.size||"Pick a size";
+    document.getElementById("cakeMsgPreview").textContent=cakeMsg.value.trim()||"Your message here";
+    var parts=[cake.size,cake.flavour,cake.shape].filter(Boolean);
+    document.getElementById("cakeMiniTitle").textContent=parts.length?parts.join(" · "):"Build your cake";
+    document.getElementById("cakeMiniText").textContent=
+      (pickupText()?"Pickup "+pickupText()+" · ":"")+"Price confirmed on call";
+  }
+  document.querySelectorAll("#cakeBuilder fieldset[data-group]").forEach(function(fs){
+    var group=fs.dataset.group;
+    fs.querySelectorAll(".chip").forEach(function(chip){
+      chip.addEventListener("click",function(){
+        fs.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false");});
+        chip.setAttribute("aria-pressed","true");
+        cake[group]=chip.dataset.value;fs.classList.remove("missing");
+        if(group==="size"){cakeVisual.style.transform="translateX(-50%) scale("+chip.dataset.scale+")";}
+        if(group==="flavour"){
+          cakeVisual.querySelectorAll(".tier").forEach(function(t){t.style.background=chip.dataset.colour;});
+          if(cakeImg.getAttribute("src")!==chip.dataset.img){
+            cakeImg.style.opacity="0";
+            var pre=new Image();
+            pre.onload=function(){cakeImg.src=chip.dataset.img;cakeImg.style.opacity="1";};
+            pre.onerror=function(){cakeImg.style.opacity="1";};
+            pre.src=chip.dataset.img;
+          }
+        }
+        if(group==="shape"){cakeVisual.classList.toggle("square",cake.shape==="Square");
+          cakeVisual.classList.toggle("round",cake.shape!=="Square");}
+        cakeStatus.classList.remove("show","ok");cakeRender();
+      });
+    });
   });
+  [cakeMsg,cakeDate,cakeTime,cakeName].forEach(function(el){
+    el.addEventListener("input",function(){cakeStatus.classList.remove("show","ok");cakeRender();});
+  });
+  var today=new Date();today.setMinutes(today.getMinutes()-today.getTimezoneOffset());
+  cakeDate.min=today.toISOString().slice(0,10);
+  function cakeMissing(){
+    var miss=[];
+    if(!cake.size)miss.push("size");if(!cake.flavour)miss.push("flavour");
+    if(!cake.shape)miss.push("shape");if(!cakeDate.value)miss.push("pickup date");
+    return miss;}
+  document.getElementById("cakeCheck").addEventListener("click",function(){
+    var miss=cakeMissing();
+    document.querySelectorAll("#cakeBuilder fieldset[data-group]").forEach(function(fs){
+      fs.classList.toggle("missing",!cake[fs.dataset.group]);});
+    if(cakeDate.value&&cakeDate.value<cakeDate.min){
+      cakeStatus.textContent="That pickup date has already passed — please pick today or a future date.";
+      cakeStatus.classList.add("show");cakeStatus.classList.remove("ok");
+      cakeDate.focus();return;}
+    if(miss.length){
+      cakeStatus.textContent="Almost there — still to choose: "+miss.join(", ")+". You can still call and decide with the bakery.";
+      cakeStatus.classList.add("show");cakeStatus.classList.remove("ok");
+      var first=document.querySelector("#cakeBuilder fieldset.missing .chip")||cakeDate;
+      first.focus();return;}
+    cakeStatus.textContent="Your cake is ready to confirm: "+cake.size+" "+cake.flavour+", "+cake.shape.toLowerCase()+
+      ", pickup "+pickupText()+". Call 0124 233 6761 — price is confirmed on the call.";
+    cakeStatus.classList.add("show","ok");});
+  document.getElementById("cakeCopy").addEventListener("click",function(){
+    var text=cakeSummaryText(),btn=this;
+    function done(ok){cakeStatus.textContent=ok?
+      "Summary copied — paste it anywhere, or just read it out when you call 0124 233 6761.":
+      "Copy did not work on this phone — your summary is in the box above to read on the call.";
+      cakeStatus.classList.add("show");cakeStatus.classList.toggle("ok",ok);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});
+    }else done(false);
+  });
+  var cakeMini=document.getElementById("cakeMini");
+  new IntersectionObserver(function(es){es.forEach(function(e){
+    cakeMini.classList.toggle("show",e.isIntersecting);});},{threshold:.08})
+    .observe(document.getElementById("order"));
+  cakeRender();
 })();
 </script>
 </body>
