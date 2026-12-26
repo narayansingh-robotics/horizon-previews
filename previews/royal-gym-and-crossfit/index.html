@@ -220,6 +220,55 @@ footer{border-top:1px solid var(--line);background:#122e25;padding:76px 0 42px;t
 .stat b,.hero-meta b{font-variant-numeric:tabular-nums}
 @media(prefers-reduced-motion:reduce){.arch img,.mini-arch,.marquee-track,.hero-crest svg,.hero h1 em{animation:none!important}.hero-text>*{animation:none!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+
+/* ===== signature: pinned scroll tour zones (library 3.3) ===== */
+.tour{position:relative;background:#122e25}
+.tour-pin{position:relative}
+.zone-panel{position:relative;overflow:hidden;background:var(--em2)}
+.zone-panel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.zone-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,42,34,.42),transparent 34%,transparent 46%,rgba(14,38,30,.88) 88%)}
+.zone-in{position:absolute;z-index:2;left:0;right:0;bottom:0;width:min(1240px,100% - 44px);margin-inline:auto;padding-bottom:64px}
+.zone-micro{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-family:Cinzel,serif;font-size:.64rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold2)}
+.zone-micro .znum{border:1px solid var(--gold);border-radius:999px;padding:7px 14px;color:var(--cream)}
+.zone-in h2{font-size:clamp(3.4rem,9vw,8.2rem);margin:16px 0 12px;text-shadow:0 18px 50px rgba(0,0,0,.5)}
+.zone-in h2 em{font-style:italic;color:var(--gold2)}
+.zone-in p{max-width:560px;color:#eef0df;font-size:1.05rem}
+.zone-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.zone-next{font-family:Cinzel,serif;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(246,240,223,.78)}
+.zone-panel .sample-tag{top:88px;right:22px;bottom:auto}
+.tour-hud{display:none}
+@media(min-width:821px){
+.tour{height:380vh}
+.tour-pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.zone-panel{position:absolute;inset:0;opacity:0;visibility:hidden;will-change:transform,opacity}
+.zone-panel:first-child{opacity:1;visibility:visible}
+.tour-hud{display:flex;position:absolute;z-index:5;right:26px;top:50%;transform:translateY(-50%);flex-direction:column;align-items:center;gap:2px}
+.tour-hud .tour-count{font-family:Cinzel,serif;font-size:.72rem;letter-spacing:.3em;color:var(--gold2);writing-mode:vertical-rl;margin-bottom:10px}
+.tour-dot{width:44px;height:44px;background:none;border:0;display:grid;place-items:center}
+.tour-dot i{display:block;width:8px;height:8px;border-radius:50%;border:1px solid var(--gold);transition:transform .35s,background .35s}
+.tour-dot.on i{background:var(--gold2);transform:scale(1.55)}
+.tour-bar{position:absolute;z-index:5;left:0;right:0;bottom:0;height:3px;background:rgba(246,240,223,.14)}
+.tour-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));transform-origin:0 50%;transform:scaleX(0)}
+}
+@media(max-width:820px){
+.tour-pin{display:block}
+.zone-panel{min-height:100svh}
+.zone-panel>img{transform:scale(1.08)}
+.zone-panel.zone-inview>img{animation:zoneKen 9s ease-in-out infinite alternate}
+@keyframes zoneKen{from{transform:scale(1.08) translateY(0)}to{transform:scale(1.2) translateY(-2.4%)}}
+.zone-in{width:calc(100% - 34px);padding-bottom:96px;opacity:.15;transform:translateY(36px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+.zone-panel.zone-inview .zone-in{opacity:1;transform:none}
+.zone-in h2{font-size:clamp(3.1rem,15vw,4.8rem)}
+.zone-panel .sample-tag{top:84px;right:16px}
+}
+@media(prefers-reduced-motion:reduce){
+.tour{height:auto!important}
+.tour-pin{position:static!important;height:auto!important;overflow:visible!important}
+.zone-panel{position:relative!important;inset:auto!important;min-height:92svh;opacity:1!important;visibility:visible!important;transform:none!important}
+.zone-panel>img{animation:none!important;transform:none!important}
+.zone-in{opacity:1!important;transform:none!important}
+.tour-hud,.tour-bar{display:none!important}
+}
 </style></head><body>
 <div class="progress"><i id="prog"></i></div>
 <!-- crown symbol -->
@@ -231,7 +280,7 @@ footer{border-top:1px solid var(--line);background:#122e25;padding:76px 0 42px;t
 
 <header id="hdr"><div class="wrap hbar">
 <a class="logo" href="#top"><svg aria-hidden="true"><use href="#crown"/></svg><span><b>ROYAL</b><span>Gym &amp; Crossfit</span></span></a>
-<nav class="main" id="nav"><a href="#disciplines">Disciplines</a><a href="#gallery">Gallery</a><a href="#trial">Free Trial</a><a href="#visit">Visit</a></nav>
+<nav class="main" id="nav"><a href="#disciplines">Disciplines</a><a href="#tour">Tour</a><a href="#gallery">Gallery</a><a href="#trial">Free Trial</a><a href="#visit">Visit</a></nav>
 <a class="btn btn-gold" href="#trial">Free trial</a>
 <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></div></header>
 
@@ -294,10 +343,46 @@ footer{border-top:1px solid var(--line);background:#122e25;padding:76px 0 42px;t
 <p style="text-align:center;margin-top:34px;color:var(--muted)" class="reveal">Membership plans change with offers — <a href="https://wa.me/918010117100?text=Hi%20Royal%20Gym%20and%20Crossfit%2C%20please%20share%20your%20current%20plan%20details." target="_blank" rel="noopener" style="color:var(--gold2)">ask on WhatsApp for current plans</a>.</p>
 </section>
 
-<section class="parallax-band"><img class="plx" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1800&q=80&auto=format&fit=crop" alt="The training floor — sample imagery" loading="lazy" decoding="async">
-<div class="pb-in reveal"><p class="kicker">The floor</p><h2>Where the work <em>gets done.</em></h2>
-<p>CrossFit energy, powerlifting focus and a proper cool-down after — sauna and steam included. Sample imagery shown; Royal's real photography goes here on the live site.</p>
-<p style="margin-top:24px"><a class="btn btn-gold" href="#trial">Book free trial</a></p></div></section>
+<!-- PINNED SCROLL TOUR: 4 zones (desktop pinned, phone stacked) -->
+<section class="tour" id="tour" aria-label="Tour the training zones at Royal Gym and Crossfit">
+<div class="tour-pin" id="tourPin">
+<div class="tour-stage">
+<article class="zone-panel" data-zone>
+<img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=1800&q=80&auto=format&fit=crop" alt="CrossFit floor — sample imagery" loading="lazy" decoding="async">
+<span class="sample-tag">Sample imagery · Preview concept</span>
+<div class="zone-in"><p class="zone-micro"><span class="znum">01 / 04</span><span>CrossFit floor</span><span>New Colony</span></p>
+<h2>The CrossFit <em>floor.</em></h2>
+<p>Functional, high-energy training built around varied workouts — and a group that pushes together, morning and evening.</p>
+<div class="zone-cta"><a class="btn btn-gold" href="https://wa.me/918010117100?text=Hi%20Royal%20Gym%20and%20Crossfit%2C%20I%20want%20to%20know%20more%20about%20CrossFit%20training." target="_blank" rel="noopener">Ask about CrossFit</a><span class="zone-next">Keep scrolling · Powerlifting ↓</span></div></div></article>
+<article class="zone-panel" data-zone>
+<img src="https://narayansingh-robotics.github.io/forge-strength-club/assets/scene-performance.webp" alt="Powerlifting — sample imagery" loading="lazy" decoding="async">
+<span class="sample-tag">Sample imagery · Preview concept</span>
+<div class="zone-in"><p class="zone-micro"><span class="znum">02 / 04</span><span>Squat · Bench · Deadlift</span><span>Strength</span></p>
+<h2>Power<em>lifting.</em></h2>
+<p>Strength-focused programming for lifters who track every kilo. Chalk up, lift heavy, log it, repeat.</p>
+<div class="zone-cta"><a class="btn btn-gold" href="https://wa.me/918010117100?text=Hi%20Royal%20Gym%20and%20Crossfit%2C%20I%20want%20to%20know%20more%20about%20powerlifting." target="_blank" rel="noopener">Ask about powerlifting</a><span class="zone-next">Keep scrolling · Group training ↓</span></div></div></article>
+<article class="zone-panel" data-zone>
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1800&q=80&auto=format&fit=crop" alt="Group training — sample imagery" loading="lazy" decoding="async">
+<span class="sample-tag">Sample imagery · Preview concept</span>
+<div class="zone-in"><p class="zone-micro"><span class="znum">03 / 04</span><span>Group + women's training</span><span>Coached</span></p>
+<h2>Train <em>together.</em></h2>
+<p>Group training and dedicated women's training — group energy, varied sessions, coaching throughout. Personal training if you want it one-on-one.</p>
+<div class="zone-cta"><a class="btn btn-gold" href="https://wa.me/918010117100?text=Hi%20Royal%20Gym%20and%20Crossfit%2C%20I%20want%20to%20know%20more%20about%20group%20training." target="_blank" rel="noopener">Ask about group training</a><span class="zone-next">Keep scrolling · Recovery ↓</span></div></div></article>
+<article class="zone-panel" data-zone>
+<img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1800&q=80&auto=format&fit=crop" alt="Sauna and steam recovery — sample imagery" loading="lazy" decoding="async">
+<span class="sample-tag">Sample imagery · Preview concept</span>
+<div class="zone-in"><p class="zone-micro"><span class="znum">04 / 04</span><span>Sauna &amp; steam</span><span>★ 5.0 · 108 reviews</span></p>
+<h2>Recover like <em>royalty.</em></h2>
+<p>Train hard, then recover properly — sauna and steam on site, so the session ends as well as it starts. Your first session is free.</p>
+<div class="zone-cta"><a class="btn btn-gold" href="#trial">Book free trial</a><a class="btn btn-line" href="https://wa.me/918010117100?text=Hi%20Royal%20Gym%20and%20Crossfit%2C%20I%20want%20to%20know%20more%20about%20sauna%20and%20steam%20recovery." target="_blank" rel="noopener">Ask about recovery</a></div></div></article>
+</div>
+<div class="tour-hud" aria-hidden="false"><span class="tour-count" id="tourCount">01 / 04</span>
+<button type="button" class="tour-dot on" data-goto="0" aria-label="Go to zone 1, CrossFit floor"><i></i></button>
+<button type="button" class="tour-dot" data-goto="1" aria-label="Go to zone 2, Powerlifting"><i></i></button>
+<button type="button" class="tour-dot" data-goto="2" aria-label="Go to zone 3, Group training"><i></i></button>
+<button type="button" class="tour-dot" data-goto="3" aria-label="Go to zone 4, Recovery"><i></i></button></div>
+<div class="tour-bar" aria-hidden="true"><i id="tourBar"></i></div>
+</div></section>
 <!-- STATS -->
 <section class="stats-band"><div class="wrap stats reveal">
 <div class="stat"><b><span data-count="5.0" data-dec="1">0.0</span> ★</b><span>Google rating</span></div>
@@ -427,4 +512,41 @@ const t0=performance.now();(function st(t){const q=Math.min((t-t0)/1500,1);
 el.textContent=(end*(1-Math.pow(1-q,3))).toFixed(dec);if(q<1)requestAnimationFrame(st)})(t0)}),{threshold:.5});
 $$('.hero-meta [data-count]').forEach(el=>hio.observe(el));
 const dt=document.querySelector('input[type=date]');if(dt)dt.min=new Date().toISOString().slice(0,10);
+
+/* pinned scroll tour: desktop sticky + scroll progress (transform/opacity only);
+   phone <=820px and reduced-motion stay unpinned stacked (CSS), JS only reveals */
+(function(){
+const tour=$('#tour');if(!tour)return;
+const panels=$$('[data-zone]'),dots=$$('.tour-dot'),count=$('#tourCount'),bar=$('#tourBar');
+const desk=matchMedia('(min-width:821px)');
+const zio=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('zone-inview',e.isIntersecting)),{threshold:.32});
+panels.forEach(pn=>zio.observe(pn));
+dots.forEach(d=>d.onclick=()=>{const i=+d.dataset.goto,span=tour.offsetHeight-innerHeight;
+scrollTo({top:tour.offsetTop+span*(i/(panels.length-1)),behavior:reduced?'auto':'smooth'})});
+if(reduced)return;
+let tick=false;
+function update(){tick=false;
+if(!desk.matches){panels.forEach(pn=>{pn.style.opacity='';pn.style.visibility='';pn.style.transform='';pn.querySelector('img').style.transform=''});return}
+const span=tour.offsetHeight-innerHeight;
+const prog=Math.min(1,Math.max(0,(scrollY-tour.offsetTop)/Math.max(span,1)));
+const pos=prog*(panels.length-1),active=Math.round(pos);
+panels.forEach((pn,i)=>{const local=pos-i,dist=Math.abs(local);
+const op=Math.max(0,1-dist);
+pn.style.opacity=op.toFixed(3);
+pn.style.visibility=op>0.02?'visible':'hidden';
+pn.style.transform='translateY('+(local*-46)+'px)';
+pn.style.zIndex=String(10-Math.round(dist*2));
+pn.querySelector('img').style.transform='scale('+(1.1+Math.min(dist,1)*0.06)+') translateY('+(local*2.2)+'%)';
+pn.querySelector('.zone-in').style.transform='translateY('+(local*34)+'px)';
+pn.querySelector('.zone-in').style.opacity=Math.max(0,1-dist*1.4).toFixed(3);
+pn.setAttribute('aria-hidden',i===active?'false':'true');
+pn.querySelectorAll('a').forEach(a=>a.tabIndex=i===active?0:-1)});
+if(bar)bar.style.transform='scaleX('+prog.toFixed(4)+')';
+if(count)count.textContent=String(active+1).padStart(2,'0')+' / 04';
+dots.forEach((d,i)=>d.classList.toggle('on',i===active))}
+function queue(){if(!tick){tick=true;requestAnimationFrame(update)}}
+addEventListener('scroll',queue,{passive:true});
+addEventListener('resize',queue);
+update();
+})();
 </script></body></html>
