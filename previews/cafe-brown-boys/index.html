@@ -12,9 +12,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Archivo:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --choc:#3b2113; --choc2:#54301b; --deep:#241209;
-  --cream:#fff3df; --paper:#fffaf0; --caramel:#c97b2d; --mustard:#f2a81d;
-  --tomato:#e0522e; --muted:#8a6a52; --line:#ecd9bd;
+  --choc:#4a3226; --choc2:#63452f; --deep:#332016;
+  --cream:#fdf3e2; --paper:#fffaf1; --caramel:#c08a4e; --mustard:#eeb04a;
+  --tomato:#d96a4a; --muted:#97765e; --line:#eeddc2;
   --display:"Baloo 2",system-ui,sans-serif; --sans:"Archivo",system-ui,sans-serif; --hand:"Caveat",cursive;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -267,6 +267,71 @@ footer .credit a{color:var(--mustard);font-weight:700}
   form.order{transform:none}
 }
 @media(prefers-reduced-motion:reduce){.mq{animation:none}.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ===== richness pass: soft playful motion + photos ===== */
+.sticker{animation:stickerFloat 6s ease-in-out infinite}
+.st-coffee{animation-delay:-2s}.st-grill{animation-delay:-4s}.st-momos{animation-delay:-1s}.st-pasta{animation-delay:-3s}
+@keyframes stickerFloat{0%,100%{margin-top:0}50%{margin-top:-12px}}
+.st-main{--r:-4deg}.st-coffee{--r:5deg}.st-grill{--r:-3deg}
+.st-momos{width:min(215px,46%);left:6%;bottom:-4%;transform:rotate(4deg);z-index:4}
+.st-momos img{aspect-ratio:4/3}
+.st-pasta{width:min(190px,42%);left:44%;bottom:26%;transform:rotate(-6deg);z-index:5}
+.st-pasta img{aspect-ratio:4/3}
+.badge{animation:badgeWiggle 4.5s ease-in-out infinite}
+.badge.b2{animation-delay:-1.5s}.badge.b3{animation-delay:-3s}
+@keyframes badgeWiggle{0%,100%{translate:0 0}50%{translate:0 -7px}}
+.doodle path{stroke-dasharray:6 7;animation:dashMove 2.6s linear infinite}
+@keyframes dashMove{to{stroke-dashoffset:-26}}
+.steam{position:absolute;left:50%;top:-8px;width:14px;height:44px;pointer-events:none;z-index:7}
+.steam i{position:absolute;bottom:0;left:0;width:11px;height:30px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,250,241,.9),transparent 70%);filter:blur(3px);opacity:0;animation:steamUp 3s ease-in-out infinite}
+.steam i:nth-child(2){left:13px;animation-delay:1s}.steam i:nth-child(3){left:-13px;animation-delay:2s}
+@keyframes steamUp{0%{transform:translateY(6px);opacity:0}35%{opacity:.9}100%{transform:translateY(-40px) translateX(7px) scaleX(1.9);opacity:0}}
+.hero h1 .l2 i{display:inline-block;animation:dotBounce 2.2s ease-in-out infinite}
+@keyframes dotBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px) rotate(8deg)}}
+.handline{animation:handSway 5s ease-in-out infinite}
+@keyframes handSway{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(.5deg)}}
+.rv{transition-delay:calc(var(--d,0)*90ms)}
+/* photo ribbon */
+.ribbon-photos{overflow:hidden;background:var(--paper);padding:1.1rem 0;border-bottom:2.5px solid var(--line)}
+.rp-track{display:flex;gap:1rem;width:max-content;animation:mq 44s linear infinite reverse}
+.ribbon-photos:hover .rp-track{animation-play-state:paused}
+.rp-track figure{width:225px;flex:none;border-radius:16px;overflow:hidden;position:relative;border:2.5px solid var(--choc);transform:rotate(-1deg)}
+.rp-track figure:nth-child(even){transform:rotate(1.2deg)}
+.rp-track img{width:100%;height:148px;object-fit:cover;transition:transform .7s}
+.rp-track figure:hover img{transform:scale(1.09)}
+.rp-track figcaption{position:absolute;left:.6rem;bottom:.6rem;background:rgba(51,32,22,.85);color:#f7e3bc;font-size:.58rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:.32rem .7rem;border-radius:999px}
+/* chalk photo zoom + more-card photos */
+.chalk .ph img{transition:transform .8s}.chalk:hover .ph img{transform:scale(1.12) rotate(-2deg)}
+.chalk{transition:transform .35s}.chalk:hover{transform:rotate(0) translateY(-4px)!important}
+.more-card{overflow:hidden;padding:0}
+.more-card .mc-ph{height:150px;overflow:hidden;position:relative}
+.more-card .mc-ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.more-card:hover .mc-ph img{transform:scale(1.08)}
+.more-card .mc-ph span{position:absolute;left:.7rem;bottom:.7rem;background:rgba(51,32,22,.85);color:#f7e3bc;font-size:.56rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:.3rem .65rem;border-radius:999px}
+.more-card .mc-in{padding:1.3rem 1.5rem 1.5rem}
+/* counters + open status */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:2.6rem}
+.stat{background:var(--paper);border:2.5px solid var(--choc);border-radius:20px;padding:1.4rem 1rem;text-align:center;box-shadow:5px 5px 0 rgba(74,50,38,.18)}
+.stat:nth-child(odd){transform:rotate(-1deg)}.stat:nth-child(even){transform:rotate(1deg)}
+.stat b{font-family:var(--display);font-weight:800;font-size:2.6rem;line-height:1;color:var(--tomato);display:block}
+.stat span{font-size:.64rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.open-pill{display:inline-flex;align-items:center;gap:.55rem;background:var(--paper);border:2.5px solid var(--choc);border-radius:999px;padding:.55rem 1.15rem;font-weight:800;font-size:.86rem;box-shadow:4px 4px 0 rgba(74,50,38,.2);margin-top:1.2rem}
+.open-pill i{width:11px;height:11px;border-radius:50%;background:#1faa55;animation:pulseDot 1.8s ease-in-out infinite}
+.open-pill.closed i{background:var(--tomato);animation:none}
+@keyframes pulseDot{0%,100%{box-shadow:0 0 0 0 rgba(31,170,85,.45)}50%{box-shadow:0 0 0 7px rgba(31,170,85,0)}}
+/* polaroid gallery extra life */
+.gal figure{transition:transform .4s cubic-bezier(.2,.8,.3,1.2),box-shadow .4s}
+.gal figure:hover{transform:rotate(0) scale(1.07) translateY(-8px);box-shadow:0 30px 54px rgba(0,0,0,.45);z-index:4}
+.gal figcaption{transition:color .3s}.gal figure:hover figcaption{color:var(--tomato)}
+.why-card,.step{transition:transform .35s}
+.why-card:hover{transform:rotate(0) translateY(-6px)!important}
+.step:hover{transform:rotate(0) translateY(-4px)}
+.btn-wa{position:relative;overflow:hidden}
+.btn-wa::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 3.6s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-80%}85%,100%{left:135%}}
+@media(max-width:960px){.stats{grid-template-columns:1fr 1fr}.st-pasta{display:none}}
+@media(max-width:760px){.st-momos{width:min(180px,48%);bottom:-2%}}
+@media(prefers-reduced-motion:reduce){.sticker,.badge,.doodle path,.steam i,.hero h1 .l2 i,.handline,.rp-track,.btn-wa::after,.open-pill i{animation:none}.steam{display:none}}
 </style>
 </head>
 <body>
@@ -293,6 +358,7 @@ footer .credit a{color:var(--mustard);font-weight:700}
         <div><b>Shop 15</b><span>HUDA Market, Gurugram</span></div>
         <div><b>WhatsApp orders</b><span>Pick · tap · done</span></div>
       </div>
+      <p class="open-pill" id="openPill"><i></i><span id="openText">Checking today's hours…</span></p>
     </div>
     <div class="collage" aria-label="Sample food photos">
       <svg class="doodle d-star" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 L29 18 L44 18 L32 27 L36 42 L24 33 L12 42 L16 27 L4 18 L19 18 Z"/></svg>
@@ -307,6 +373,12 @@ footer .credit a{color:var(--mustard);font-weight:700}
       <figure class="sticker st-grill"><span class="tape"></span>
         <img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/smash-press.webp" alt="Burger pressed on a hot griddle — sample photo" loading="lazy">
         <figcaption>hot off the griddle</figcaption></figure>
+      <figure class="sticker st-momos"><span class="steam" aria-hidden="true"><i></i><i></i><i></i></span><span class="tape"></span>
+        <img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?q=80&w=800&auto=format&fit=crop" alt="Steaming momos — sample photo" loading="lazy">
+        <figcaption>momos, steaming!</figcaption></figure>
+      <figure class="sticker st-pasta"><span class="tape"></span>
+        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=800&auto=format&fit=crop" alt="Creamy pasta bowl — sample photo" loading="lazy">
+        <figcaption>pasta o'clock</figcaption></figure>
       <span class="badge b3">Near PG College</span>
       <span class="badge b1">Momos · Pasta · Burgers</span>
       <span class="badge b2">Order on WhatsApp</span>
@@ -320,6 +392,7 @@ footer .credit a{color:var(--mustard);font-weight:700}
   <span>Burgers</span><i>★</i><span>Momos</span><i>★</i><span>Pasta</span><i>★</i><span>Cold Coffee</span><i>★</i><span>HUDA Market</span><i>★</i><span>Between Lectures</span><i>★</i>
 </div></div>
 
+<div class="ribbon-photos" aria-label="Sample café photos"><div class="rp-track"><figure><img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/hero-burger.webp" alt="Loaded burgers — sample photo" loading="lazy"><figcaption>Loaded burgers · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?q=80&w=800&auto=format&fit=crop" alt="Steaming momos — sample photo" loading="lazy"><figcaption>Steaming momos · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=800&auto=format&fit=crop" alt="Creamy pasta — sample photo" loading="lazy"><figcaption>Creamy pasta · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop" alt="Cold coffee — sample photo" loading="lazy"><figcaption>Cold coffee · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800&auto=format&fit=crop" alt="Burger breaks — sample photo" loading="lazy"><figcaption>Burger breaks · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=800&auto=format&fit=crop" alt="Sandwiches — sample photo" loading="lazy"><figcaption>Sandwiches · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=800&auto=format&fit=crop" alt="Café corners — sample photo" loading="lazy"><figcaption>Café corners · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=800&auto=format&fit=crop" alt="Fries & friends — sample photo" loading="lazy"><figcaption>Fries & friends · sample</figcaption></figure><figure><img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/hero-burger.webp" alt="Loaded burgers — sample photo" loading="lazy"><figcaption>Loaded burgers · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?q=80&w=800&auto=format&fit=crop" alt="Steaming momos — sample photo" loading="lazy"><figcaption>Steaming momos · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=800&auto=format&fit=crop" alt="Creamy pasta — sample photo" loading="lazy"><figcaption>Creamy pasta · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop" alt="Cold coffee — sample photo" loading="lazy"><figcaption>Cold coffee · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800&auto=format&fit=crop" alt="Burger breaks — sample photo" loading="lazy"><figcaption>Burger breaks · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=800&auto=format&fit=crop" alt="Sandwiches — sample photo" loading="lazy"><figcaption>Sandwiches · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=800&auto=format&fit=crop" alt="Café corners — sample photo" loading="lazy"><figcaption>Café corners · sample</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=800&auto=format&fit=crop" alt="Fries & friends — sample photo" loading="lazy"><figcaption>Fries & friends · sample</figcaption></figure></div></div>
 <section class="menu-sec" id="menu">
   <div class="wrap">
     <div class="shead rv">
@@ -339,7 +412,7 @@ footer .credit a{color:var(--mustard);font-weight:700}
       </article>
       <article class="chalk rv">
         <div class="top"><span class="no">no. 02 — chutney bites back</span>
-          <div class="type-tile"><div><b>MOMOS</b><span>steamed &amp; fried</span></div></div></div>
+          <div class="ph"><img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?q=80&w=700&auto=format&fit=crop" alt="Steaming momos — sample photo" loading="lazy"><span>Sample photo</span></div></div>
         <h3>Momos<span class="hand">hot &amp; steamy</span></h3>
         <p>Steamed soft or fried crisp, always with chutney. The plate that disappears fastest when the group is “just tasting” — order your own.</p>
         <div class="chips"><span>Steamed</span><span>Fried</span><span>Spicy chutney</span><span>Shareable</span></div>
@@ -348,7 +421,7 @@ footer .credit a{color:var(--mustard);font-weight:700}
       </article>
       <article class="chalk rv">
         <div class="top"><span class="no">no. 03 — comfort in a bowl</span>
-          <div class="type-tile"><div><b>PASTA</b><span>creamy &amp; cheesy</span></div></div></div>
+          <div class="ph"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=700&auto=format&fit=crop" alt="Creamy pasta — sample photo" loading="lazy"><span>Sample photo</span></div></div>
         <h3>Pasta<span class="hand">generous!</span></h3>
         <p>Creamy, cheesy and properly filling — a full meal, not a side note. For deadline nights when a snack won't cut it.</p>
         <div class="chips"><span>Creamy sauces</span><span>Cheesy</span><span>Full-meal portions</span></div>
@@ -365,15 +438,8 @@ footer .credit a{color:var(--mustard);font-weight:700}
           <a class="order-link" href="#order" data-item="Cold Coffee">Order cold coffee →</a></div>
       </article>
     </div>
-    <div class="more rv">
-      <div class="more-card"><h4>Sandwiches <span class="hand">&amp; Maggi</span></h4>
-        <p>The all-day comfort menu — grilled, loaded and made fresh whenever hunger shows up.</p><p class="ask">ask on WhatsApp →</p></div>
-      <div class="more-card"><h4>Shakes <span class="hand">&amp; coolers</span></h4>
-        <p>Sweet endings and summer saviours, after the spicy plate or instead of dessert.</p><p class="ask">ask on WhatsApp →</p></div>
-      <div class="more-card"><h4>Group <span class="hand">orders</span></h4>
-        <p>Whole class coming? Send the full list on WhatsApp and the café confirms it back.</p><p class="ask">ask on WhatsApp →</p></div>
-    </div>
-    <p class="menu-note rv">Sample menu for preview · <b>no prices shown</b> · momos &amp; pasta photos come with the café's real photos in the final site</p>
+    <div class="more rv"><div class="more-card"><div class="mc-ph"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=800&auto=format&fit=crop" alt="Grilled sandwich — sample photo" loading="lazy"><span>Sample photo</span></div><div class="mc-in"><h4>Sandwiches <span class="hand">&amp; Maggi</span></h4><p>The all-day comfort menu — grilled, loaded and made fresh whenever hunger shows up.</p><p class="ask">ask on WhatsApp →</p></div></div><div class="more-card"><div class="mc-ph"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=800&auto=format&fit=crop" alt="Thick shakes — sample photo" loading="lazy"><span>Sample photo</span></div><div class="mc-in"><h4>Shakes <span class="hand">&amp; coolers</span></h4><p>Sweet endings and summer saviours, after the spicy plate or instead of dessert.</p><p class="ask">ask on WhatsApp →</p></div></div><div class="more-card"><div class="mc-ph"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=800&auto=format&fit=crop" alt="The whole gang — sample photo" loading="lazy"><span>Sample photo</span></div><div class="mc-in"><h4>Group <span class="hand">orders</span></h4><p>Whole class coming? Send the full list on WhatsApp and the café confirms it back.</p><p class="ask">ask on WhatsApp →</p></div></div></div>
+    <p class="menu-note rv">Sample menu for preview · <b>no prices shown</b> · the café's real photos replace these samples in the final site</p>
   </div>
 </section>
 
@@ -391,6 +457,12 @@ footer .credit a{color:var(--mustard);font-weight:700}
       <div class="why-card"><span class="hand">no waiting!</span><h3>Order ahead</h3>
         <p>Message on WhatsApp before you leave class and walk in to food that's ready when you are.</p></div>
     </div>
+    <div class="stats rv" aria-label="Café at a glance">
+      <div class="stat"><b data-count="4">0</b><span>Headline favourites</span></div>
+      <div class="stat"><b data-count="13">0</b><span>Hours open · sample timing</span></div>
+      <div class="stat"><b data-count="3">0</b><span>Steps to order</span></div>
+      <div class="stat"><b data-count="1">0</b><span>Tap to WhatsApp</span></div>
+    </div>
   </div>
 </section>
 
@@ -403,13 +475,17 @@ footer .credit a{color:var(--mustard);font-weight:700}
     </div>
     <div class="gal rv">
       <figure data-cap="The cheese pull — sample photo"><img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/cheese-melt.webp" alt="Melting cheese over a burger — sample photo" loading="lazy"><figcaption>the cheese pull!</figcaption></figure>
-      <figure class="type-fig" data-cap="Momos — café's real photo in the final site"><div class="inner"><div><b>MOMOS</b><span>photo coming with the real site</span></div></div><figcaption>steamed &amp; fried</figcaption></figure>
+      <figure data-cap="Steaming momos — sample photo"><img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?q=80&w=900&auto=format&fit=crop" alt="Steaming momos — sample photo" loading="lazy"><figcaption>steamed &amp; fried</figcaption></figure>
       <figure data-cap="Coffee o'clock — sample photo"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-08.webp" alt="Coffee with cake — sample photo" loading="lazy"><figcaption>coffee o'clock</figcaption></figure>
-      <figure class="type-fig" data-cap="Pasta — café's real photo in the final site"><div class="inner"><div><b>PASTA</b><span>photo coming with the real site</span></div></div><figcaption>creamy &amp; cheesy</figcaption></figure>
+      <figure data-cap="Creamy pasta — sample photo"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=900&auto=format&fit=crop" alt="Creamy pasta — sample photo" loading="lazy"><figcaption>creamy &amp; cheesy</figcaption></figure>
       <figure data-cap="On the griddle — sample photo"><img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/smash-press.webp" alt="Burger on the griddle — sample photo" loading="lazy"><figcaption>on the griddle</figcaption></figure>
       <figure data-cap="The loaded burger — sample photo"><img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/hero-burger.webp" alt="Loaded burger — sample photo" loading="lazy"><figcaption>loaded!</figcaption></figure>
-      <figure data-cap="Cheese melt, close up — sample photo"><img src="https://narayansingh-robotics.github.io/smash-burger-website/assets/cheese-melt.webp" alt="Cheese melt close up — sample photo" loading="lazy" style="object-position:center 30%"><figcaption>say cheese</figcaption></figure>
-      <figure data-cap="Cold coffee break — sample photo"><img src="https://narayansingh-robotics.github.io/daily-crumb-bakery-starter-sample/assets/img-08.webp" alt="Cold coffee break — sample photo" loading="lazy" style="object-position:center 70%"><figcaption>break time</figcaption></figure>
+      <figure data-cap="Burger and fries with friends — sample photo"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=900&auto=format&fit=crop" alt="Burger and fries — sample photo" loading="lazy"><figcaption>say cheese</figcaption></figure>
+      <figure data-cap="The café corner — sample photo"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=900&auto=format&fit=crop" alt="Café corner — sample photo" loading="lazy"><figcaption>our corner</figcaption></figure>
+      <figure data-cap="Cold coffee, chilled — sample photo"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=900&auto=format&fit=crop" alt="Cold coffee — sample photo" loading="lazy"><figcaption>break time</figcaption></figure>
+      <figure data-cap="Sandwich stack — sample photo"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=900&auto=format&fit=crop" alt="Sandwich stack — sample photo" loading="lazy"><figcaption>stacked!</figcaption></figure>
+      <figure data-cap="Thick shakes — sample photo"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=900&auto=format&fit=crop" alt="Thick shake — sample photo" loading="lazy"><figcaption>shake it</figcaption></figure>
+      <figure data-cap="After-class table — sample photo"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=900&auto=format&fit=crop" alt="Friends at a café table — sample photo" loading="lazy"><figcaption>after class</figcaption></figure>
     </div>
   </div>
 </section>
@@ -508,7 +584,21 @@ footer .credit a{color:var(--mustard);font-weight:700}
 (function(){
   "use strict";
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.1});
-  document.querySelectorAll(".rv").forEach(function(el){io.observe(el);});
+  document.querySelectorAll(".rv").forEach(function(el,i){el.style.setProperty("--d",i%3);io.observe(el);});
+  var reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+    var end=+e.target.dataset.count,t0=null;
+    if(reduced){e.target.textContent=end;return;}
+    function tick(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/1100);e.target.textContent=Math.round(end*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(tick);}
+    requestAnimationFrame(tick);});},{threshold:.5});
+  document.querySelectorAll("[data-count]").forEach(function(el){cio.observe(el);});
+  (function(){var now=new Date(),h=now.getHours()+now.getMinutes()/60,pill=document.getElementById("openPill"),txt=document.getElementById("openText");
+    if(h>=10&&h<23){txt.textContent="Open now · till 11 PM (sample timing)";}
+    else{pill.classList.add("closed");txt.textContent=h<10?"Opens 10 AM today (sample timing)":"Closed now · opens 10 AM (sample timing)";}})();
+  if(!reduced&&matchMedia("(hover:hover)").matches){var col=document.querySelector(".collage");
+    col.addEventListener("pointermove",function(e){var r=col.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      col.querySelectorAll(".sticker,.badge").forEach(function(el,i){var f=(i%3+1)*5;el.style.translate=(x*f)+"px "+(y*f)+"px";});});
+    col.addEventListener("pointerleave",function(){col.querySelectorAll(".sticker,.badge").forEach(function(el){el.style.translate="";});});}
 
   var lb=document.querySelector(".lb"),lbi=lb.querySelector("img"),lbc=lb.querySelector("p");
   document.querySelectorAll(".gal figure").forEach(function(f){
