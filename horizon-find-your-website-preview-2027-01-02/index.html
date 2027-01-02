@@ -346,7 +346,13 @@ section{padding:96px 0}
 
 /* pricing */
 .pricing{background:linear-gradient(180deg,var(--paper2),var(--paper));position:relative}
-.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch;perspective:1400px}
+.price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch;perspective:1400px}
+.plan-custom{background:linear-gradient(165deg,#2a1c0d,#120d08 62%);color:#fff;border-color:rgba(234,196,122,.55);box-shadow:0 24px 54px rgba(0,0,0,.45)}
+.plan-custom .for{color:#d8cbb6}.plan-custom ul{color:#e9dfcd;border-top-color:rgba(255,255,255,.18)}
+.plan-custom li::before{color:var(--accent-bright)}.plan-custom .tag{background:#8a6527;color:#fff}
+.plan-custom .milestones{color:var(--accent-bright)}.plan .addon-line{margin-top:12px;font-size:.92rem;color:var(--muted)}
+.plan-custom .addon-line{color:#d8cbb6}
+@media(max-width:1100px) and (min-width:941px){.price-grid{grid-template-columns:repeat(2,1fr)}}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px 28px;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,0,0,.35);transform-style:preserve-3d;will-change:transform;transition:opacity .35s ease,transform .35s ease-out,box-shadow .25s ease}
 .plan.featured{background:linear-gradient(165deg,#3a2510,#1c130b 62%);color:#fff;border-color:#6b4423;box-shadow:0 34px 70px rgba(0,0,0,.5);transform:scale(1.025)}
 .plan.featured .for{color:#d8cbb6}
@@ -1031,6 +1037,9 @@ html[data-theme="light"] .fyw-intro-sec .btn-ghost,html[data-theme="light"] #fyw
 .fyw-rec ul{margin:0;padding-left:20px;color:var(--ink2);display:grid;gap:5px}
 .fyw-mismatch{margin-top:18px;background:var(--accent-soft);border:1px dashed var(--accent);border-radius:14px;padding:15px 17px;color:var(--ink2);font-size:.96rem}
 .fyw-mismatch b{color:var(--ink)}
+.fyw-itemised{margin-top:16px;border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:7px;color:var(--ink2);font-size:.96rem}
+.fyw-itemised .row{display:flex;justify-content:space-between;gap:16px}
+.fyw-itemised .total{border-top:1px solid var(--line);padding-top:9px;font-weight:850;color:var(--ink);font-size:1.05rem}
 .fyw-samples{display:grid;gap:12px}
 .fyw-samples h5{font-family:"Archivo",sans-serif;font-size:1.1rem;margin:0 0 2px}
 .fyw-sample{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px;text-decoration:none;transition:border-color .18s ease}
@@ -1086,7 +1095,7 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
     <a href="#about" data-nav="about"><span class="s-txt"><span class="s-name">About</span><span class="s-sub">The studio &amp; how it works</span></span><span class="s-arr" aria-hidden="true">→</span></a>
     <a href="#samples" data-nav="samples"><span class="s-txt"><span class="s-name">Samples</span><span class="s-sub">Live demo websites</span></span><span class="s-arr" aria-hidden="true">→</span></a>
     <a href="#findYourWebsite" data-fyw-link><span class="s-txt"><span class="s-name">Find your website</span><span class="s-sub">5 quick questions, honest recommendation</span></span><span class="s-arr" aria-hidden="true">→</span></a>
-    <a href="#packages" data-nav="packages"><span class="s-txt"><span class="s-name">Packages</span><span class="s-sub">₹5,000 · ₹15,000 · ₹20,000</span></span><span class="s-arr" aria-hidden="true">→</span></a>
+    <a href="#packages" data-nav="packages"><span class="s-txt"><span class="s-name">Packages</span><span class="s-sub">₹5,000 · ₹15,000 · ₹20,000 · ₹20,000+</span></span><span class="s-arr" aria-hidden="true">→</span></a>
     <a href="#qa" data-nav="qa"><span class="s-txt"><span class="s-name">Q&amp;A</span><span class="s-sub">Common questions</span></span><span class="s-arr" aria-hidden="true">→</span></a>
   </div>
   <div class="sidebar-actions">
@@ -1198,7 +1207,7 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
   <div class="fyw-points reveal">
    <div class="fyw-point"><b>Simple to 3D — your choice</b><span>A kirana store, a café and a luxury brand do not need the same website. Yours is built around how your customers buy.</span></div>
    <div class="fyw-point"><b>Your style, your speed</b><span>Clean, bright, premium dark or cinematic — with static, subtle, dynamic or immersive animation, chosen separately.</span></div>
-   <div class="fyw-point"><b>Honest package, no surprises</b><span>Starter ₹5,000 · Business ₹15,000 · Growth ₹20,000. Anything beyond that is quoted in writing before work starts.</span></div>
+   <div class="fyw-point"><b>Honest package, no surprises</b><span>Starter ₹5,000 · Business ₹15,000 · Growth ₹20,000 · Custom ₹20,000+. Anything beyond Growth is quoted in writing before work starts.</span></div>
   </div>
  </div>
 </section><section aria-labelledby="servicesTitle">
@@ -1300,13 +1309,13 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
    <div class="fyw-step" data-fyw-step="4">
     <h4>4. How much movement do you want?</h4>
     <p class="fyw-sub">Some customers love animation; others want it simple and fast. 3D is an option, never a compulsion.</p>
-    <div class="fyw-grid anim"><button type="button" class="fyw-card noimg" data-fyw-anim="static" aria-pressed="false"><span class="fyw-card-in"><b>Static</b><span>No unnecessary movement. Fastest and simplest — best for quick information.</span></span></button><button type="button" class="fyw-card noimg" data-fyw-anim="subtle" aria-pressed="true"><span class="fyw-card-in"><b>Subtle</b><span>Gentle fades and hover effects. Attractive, still fast. Recommended for most shops.</span></span></button><button type="button" class="fyw-card noimg" data-fyw-anim="dynamic" aria-pressed="false"><span class="fyw-card-in"><b>Dynamic</b><span>Animated sections and interactive elements as customers scroll and tap.</span></span></button><button type="button" class="fyw-card noimg" data-fyw-anim="immersive" aria-pressed="false"><span class="fyw-card-in"><b>Immersive / 3D</b><span>3D views and cinematic scrolling. Only where it helps customers decide.</span></span></button></div>
+    <div class="fyw-grid anim"><button type="button" class="fyw-card noimg" data-fyw-anim="static" aria-pressed="false"><span class="fyw-card-in"><b>Static</b><span>No unnecessary movement. Fastest and simplest — best for quick information.</span><span><b>Included</b> in every package</span></span></button><button type="button" class="fyw-card noimg" data-fyw-anim="subtle" aria-pressed="true"><span class="fyw-card-in"><b>Subtle</b><span>Gentle fades and hover effects. Attractive, still fast. Recommended for most shops.</span><span><b>Included</b> in every package</span></span></button><button type="button" class="fyw-card noimg" data-fyw-anim="dynamic" aria-pressed="false"><span class="fyw-card-in"><b>Dynamic</b><span>Animated sections and interactive elements as customers scroll and tap.</span><span><b>Starter +₹3,000</b> · included in Business/Growth</span></span></button><button type="button" class="fyw-card noimg" data-fyw-anim="immersive" aria-pressed="false"><span class="fyw-card-in"><b>Immersive / 3D</b><span>3D views and cinematic scrolling. Only where it helps customers decide.</span><span><b>Included in Growth</b> (one basic immersive experience) · advanced 3D is Custom ₹20,000+</span></span></button></div>
    </div>
 
    <div class="fyw-step" data-fyw-step="5">
     <h4>5. What is your preferred budget?</h4>
-    <p class="fyw-sub">Founding prices for our first 3 clients. If your goals need more than your budget, we will say so plainly — no silent upselling.</p>
-    <div class="fyw-rows"><button type="button" class="fyw-row" data-fyw-budget="starter" aria-pressed="false"><span><b>Around ₹5,000</b><span>Simple one-page website — menu/services, photos, WhatsApp, maps</span></span><span class="fyw-price">Starter</span></button><button type="button" class="fyw-row" data-fyw-budget="business" aria-pressed="false"><span><b>Around ₹15,000</b><span>Up to 5 pages with booking / enquiry form to WhatsApp</span></span><span class="fyw-price">Business</span></button><button type="button" class="fyw-row" data-fyw-budget="growth" aria-pressed="false"><span><b>Around ₹20,000</b><span>Online ordering / booking flow with payment link in your account</span></span><span class="fyw-price">Growth</span></button><button type="button" class="fyw-row" data-fyw-budget="custom" aria-pressed="false"><span><b>Above ₹20,000</b><span>Full online store, dashboard, accounts or advanced 3D — quoted separately</span></span><span class="fyw-price">Custom</span></button><button type="button" class="fyw-row" data-fyw-budget="notsure" aria-pressed="false"><span><b>I&rsquo;m not sure</b><span>Recommend the best option for my business</span></span><span class="fyw-price">—</span></button></div>
+    <p class="fyw-sub">Founding prices for our first 3 clients. A higher budget never increases your quote — price follows your requirements. If your goals need more than your budget, we will say so plainly.</p>
+    <div class="fyw-rows"><button type="button" class="fyw-row" data-fyw-budget="starter" aria-pressed="false"><span><b>Around ₹5,000</b><span>Simple one-page website — menu/services, photos, WhatsApp, maps</span></span><span class="fyw-price">Starter</span></button><button type="button" class="fyw-row" data-fyw-budget="dynamic" aria-pressed="false"><span><b>Around ₹8,000–₹10,000</b><span>Animated one-page website — Starter with Dynamic animation</span></span><span class="fyw-price">Starter + Dynamic</span></button><button type="button" class="fyw-row" data-fyw-budget="business" aria-pressed="false"><span><b>Around ₹15,000</b><span>Up to 5 pages with booking / enquiry form to WhatsApp</span></span><span class="fyw-price">Business</span></button><button type="button" class="fyw-row" data-fyw-budget="growth" aria-pressed="false"><span><b>Around ₹20,000</b><span>Online ordering / booking flow, or one basic immersive experience</span></span><span class="fyw-price">Growth</span></button><button type="button" class="fyw-row" data-fyw-budget="custom" aria-pressed="false"><span><b>₹20,000+ Custom</b><span>Advanced 3D or functionality — discussed, feasibility-checked and quoted in writing</span></span><span class="fyw-price">Custom</span></button><button type="button" class="fyw-row" data-fyw-budget="notsure" aria-pressed="false"><span><b>I&rsquo;m not sure</b><span>Recommend the best option for my business</span></span><span class="fyw-price">—</span></button></div>
    </div>
 
    <div class="fyw-nav" id="fywNav">
@@ -1858,7 +1867,9 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
           <li>WhatsApp, call and Google Maps buttons</li>
           <li>Instagram link and counter QR code</li>
           <li>Two combined revision rounds included</li>
+          <li>Static/Subtle animation included</li>
         </ul>
+        <p class="addon-line">Dynamic animation <strong>+₹3,000</strong> (₹8,000 total · ₹4,000 + ₹4,000)</p>
         <button class="btn btn-dark" data-book="starter" type="button">Book Starter — pay ₹2,500 to start</button>
       </article>
       <article class="plan featured reveal" style="--d:.08s" data-tilt-sm>
@@ -1888,12 +1899,28 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
           <li>WhatsApp catalogue setup</li>
           <li>QR standee design for your counter</li>
           <li>1 month of free updates</li>
+          <li>Includes one basic immersive experience (one 360° product, seat-view or interactive hero)</li>
         </ul>
         <button class="btn btn-dark" data-book="growth" type="button">Book Growth — pay ₹6,000 to start</button>
       </article>
+      <article class="plan plan-custom reveal" style="--d:.24s" data-tilt-sm>
+        <span class="tag">Built around you</span>
+        <h3>Custom</h3>
+        <p class="for">Built around your unique requirements — timeline confirmed in writing after a short scoping discussion.</p>
+        <div class="amount"><span class="now">₹20,000+</span></div>
+        <p class="milestones">Quoted in writing · milestone payments as you approve each stage</p>
+        <ul>
+          <li>Bespoke website design</li>
+          <li>Advanced animations and 3D experiences, discussed and scoped with you</li>
+          <li>Advanced functionality — full store, accounts, inventory, dashboard, backend, automation or integrations — feasibility-checked and quoted in writing before work starts</li>
+          <li>Custom development timeline</li>
+          <li>Complete ownership and handover</li>
+        </ul>
+        <a class="btn btn-accent" href="https://wa.me/919211226933?text=Hello%20Narayan%2C%20I%20want%20to%20discuss%20a%20custom%20website%20quote%20for%20my%20business." target="_blank" rel="noopener">Request a custom quote</a>
+        <p class="addon-line">Free consultation before commitment.</p>
+      </article>
     </div>
     <div class="price-notes reveal">
-      <div class="price-note"><span class="ic" aria-hidden="true">✦</span><p><strong>Need something bigger?</strong> A full online store with customer accounts or inventory, an order dashboard, or advanced 3D beyond the Growth scope is <strong>quoted separately</strong> after a short discussion — the three packages above cover most local businesses, and nothing advanced is promised inside ₹20,000.</p></div>
       <div class="price-note"><span class="ic" aria-hidden="true">↻</span><p><strong>Maintenance: ₹499/month</strong> — price, menu, photo and offer updates, plus basic support. Optional, cancel anytime.</p></div>
       <div class="price-note"><span class="ic" aria-hidden="true">🛡</span><p><strong>30-day technical warranty included</strong> in every package — complimentary support for technical defects in the features we delivered (broken links, layout defects, form malfunction, mobile responsiveness, integration errors). New features, extra pages, redesigns and external service outages are not covered. Growth also includes 1 month of free updates.</p></div>
       <div class="price-note"><span class="ic" aria-hidden="true">◎</span><p><strong>Domain:</strong> registered in your own name at actual cost (about ₹800–₹1,500/year), not included in the package price. You own it — always.</p></div>
@@ -2100,7 +2127,7 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
       <details><summary>What will I pay next year?</summary><p>Only your domain renewal at actual cost (about ₹800–₹1,500/year), plus maintenance at ₹499/month only if you choose it. Standard hosting carries no extra studio charge, and your website keeps running without maintenance.</p></details>
       <details><summary>How do I request a refund?</summary><p>Message us on WhatsApp (9211226933) or email hello@horizonmarketinsights.com within 7 days of your first payment. Approved refunds are sent to your original UPI account within 3 working days of approval. Domain registration cost, once the domain is registered in your name, is not refundable.</p></details>
       <details><summary>How is my customers' information protected?</summary><p>Enquiries and orders from your website go to your own WhatsApp and your own accounts — customer money goes directly to you. We do not sell your data or your customers' data, and we never ask for anyone's OTP, UPI PIN or bank password.</p></details>
-      <details><summary>What if I need a full online store, dashboard or advanced 3D?</summary><p>That is a <strong>Custom</strong> build, quoted separately after a short discussion — for example a full online store with customer accounts or inventory, your own order dashboard, or advanced 3D beyond one interactive flow. Growth (₹20,000) covers an online order/booking flow to your WhatsApp with a payment link/gateway in your own account. Anything beyond that is scoped and priced in writing before work starts, paid in milestones like every package — never promised inside ₹20,000.</p></details>
+      <details><summary>What if I need a full online store, dashboard or advanced 3D?</summary><p>That is a <strong>Custom — ₹20,000+</strong> build, discussed, feasibility-checked and quoted in writing after a short discussion — for example a full online store with customer accounts or inventory, your own order dashboard, or advanced 3D beyond one interactive flow. Growth (₹20,000) covers an online order/booking flow to your WhatsApp with a payment link/gateway in your own account. Anything beyond that is scoped and priced in writing before work starts, paid in milestones like every package — never promised inside ₹20,000.</p></details>
       <details><summary>Do you guarantee more sales?</summary><p>No — nobody truthfully can. What your website does is make it easy for customers who already find you on Google or Instagram to see your menu and prices and reach you in one tap, instead of going to the next shop.</p></details>
     </div>
     <div class="page-cta reveal">
@@ -3175,12 +3202,14 @@ if (window.location.hash) scrollTopNow();
  var GOAL={find:'Help customers find my business',menu:'Show menu / services & prices',whatsapp:'Receive WhatsApp enquiries',booking:'Accept appointment / table bookings',orders:'Receive online orders',sell:'Sell products online',brand:'Build a premium brand image',portfolio:'Showcase my previous work',leads:'Generate leads / enquiries',interactive:'Create an interactive / 3D experience',notsure:'Not sure — recommend something'};
  var STYLE={clean:'Clean & Minimal',bright:'Bright & Friendly',premium:'Premium Dark & Gold',bold:'Bold & Modern',elegant:'Elegant Editorial',traditional:'Traditional Indian',cinematic:'Cinematic',notsure:'Recommend for me'};
  var ANIM={static:'Static',subtle:'Subtle',dynamic:'Dynamic',immersive:'Immersive / 3D'};
- var BUDGET={starter:'Around ₹5,000',business:'Around ₹15,000',growth:'Around ₹20,000',custom:'Above ₹20,000 (custom)',notsure:'Not sure — recommend'};
+ var BUDGET={starter:'Around ₹5,000',dynamic:'Around ₹8,000–₹10,000',business:'Around ₹15,000',growth:'Around ₹20,000',custom:'₹20,000+ Custom',notsure:'Not sure — recommend'};
+ var BUDGET_CAP={starter:5000,dynamic:10000,business:15000,growth:20000,custom:Infinity,notsure:Infinity};
+ function inr(n){return '₹'+n.toLocaleString('en-IN');}
  var PKG={
-  1:{name:'Starter',price:'₹5,000',time:'Live in 5–7 days from complete content (first preview in 2–3 days)',first:'₹5,800–₹6,500 including domain (₹800–₹1,500/yr)',feats:['One-page website with your menu/services and prices','Photo gallery, timings and offers','WhatsApp, call and Google Maps buttons','Instagram link and counter QR code','Two combined revision rounds included']},
-  2:{name:'Business',price:'₹15,000',time:'Live in 7–9 days from complete content (first preview in 3–4 days)',first:'₹15,800–₹16,500 including domain (₹800–₹1,500/yr)',feats:['Everything in Starter, across up to 5 pages','Bigger gallery and offers section','Enquiry / booking form that reaches your WhatsApp','Google Business Profile setup or fix','Two combined revision rounds included']},
-  3:{name:'Growth',price:'₹20,000',time:'Live in 9–10 days from complete content (first preview in 4–5 days)',first:'₹20,800–₹21,500 including domain (₹800–₹1,500/yr)',feats:['Everything in Business','Online order / booking flow to your WhatsApp, with a payment link/gateway in your own account','WhatsApp catalogue setup','QR standee design for your counter','1 month of free updates']},
-  4:{name:'Custom',price:'Quoted separately',time:'Timeline confirmed in writing after a short scoping discussion',first:'Quoted in writing, plus domain ₹800–₹1,500/yr in your name',feats:['Scoped around your exact requirement — full store, accounts, inventory, dashboard or advanced 3D','Written quote before any work starts','Milestone payments as you approve each stage — never full payment upfront','Domain and accounts in your name, full handover at launch']}
+  1:{name:'Starter',amt:5000,price:'₹5,000',miles:'₹2,500 to start · ₹2,500 after you approve the finished website, before launch',time:'Live in 5–7 days from complete content (first preview in 2–3 days)',first:'₹5,800–₹6,500 including domain (₹800–₹1,500/yr)',feats:['One-page website with your menu/services and prices','Photo gallery, timings and offers','WhatsApp, call and Google Maps buttons','Instagram link and counter QR code','Two combined revision rounds included']},
+  2:{name:'Business',amt:15000,price:'₹15,000',miles:'₹4,500 to start · ₹6,000 after first-preview approval · ₹4,500 after final approval, before launch',time:'Live in 7–9 days from complete content (first preview in 3–4 days)',first:'₹15,800–₹16,500 including domain (₹800–₹1,500/yr)',feats:['Everything in Starter, across up to 5 pages','Bigger gallery and offers section','Enquiry / booking form that reaches your WhatsApp','Google Business Profile setup or fix','Two combined revision rounds included']},
+  3:{name:'Growth',amt:20000,price:'₹20,000',miles:'₹6,000 to start · ₹8,000 after first-preview approval · ₹6,000 after final approval, before launch',time:'Live in 9–10 days from complete content (first preview in 4–5 days)',first:'₹20,800–₹21,500 including domain (₹800–₹1,500/yr)',feats:['Everything in Business','Online order / booking flow to your WhatsApp, with a payment link/gateway in your own account','One basic immersive experience included (one 360° product, seat-view or interactive hero)','WhatsApp catalogue setup','QR standee design for your counter','1 month of free updates']},
+  4:{name:'Custom',amt:null,price:'₹20,000+ (quoted in writing)',miles:'Milestone payments as you approve each stage — never full payment upfront',time:'Timeline confirmed in writing after a short scoping discussion',first:'₹20,000+ quoted in writing, plus domain ₹800–₹1,500/yr in your name',feats:['Bespoke design scoped around your exact requirement','Advanced animation/3D and advanced functionality (full store, accounts, inventory, dashboard, backend, automation, integrations) are discussed, feasibility-checked and quoted in writing before work starts','Written quote before any work starts','Milestone payments as you approve each stage — never full payment upfront','Complete ownership and handover at launch']}
  };
  var SAMPLES=[
   {n:'SMASH — Griddle-Forged',c:'Restaurant / Café',t:3,img:'assets/img-8c2c57f0e1.webp',u:'https://narayansingh-robotics.github.io/smash-burger-website/',st:'bold',an:'dynamic',biz:['cafe'],g:['menu','orders','brand']},
@@ -3213,20 +3242,31 @@ if (window.location.hash) scrollTopNow();
   if(state.anim==='immersive') need=Math.max(need,3);
   if(state.style==='cinematic'&&state.anim==='immersive') need=3;
   var budget=state.budget||'notsure';
-  var cap={starter:1,business:2,growth:3,custom:4,notsure:need}[budget];
   var rec=need;
   /* Custom only when the requirement itself goes beyond Growth:
-     immersive 3D or full selling, with a custom budget. */
+     immersive 3D or full selling, with a custom budget. A higher
+     budget alone never increases the recommendation or the quote. */
   if(budget==='custom'&&(state.anim==='immersive'||g.indexOf('interactive')>-1||g.indexOf('sell')>-1)) rec=4;
+  /* Animation pricing: Static/Subtle included everywhere; Dynamic
+     +₹3,000 on Starter only (included in Business/Growth — never
+     charged twice); one basic immersive experience included in Growth. */
+  var addon=(rec===1&&state.anim==='dynamic')?3000:0;
+  var baseAmt=rec<4?PKG[rec].amt:null;
+  var total=rec<4?baseAmt+addon:null;
+  var miles=rec<4?(addon?'₹4,000 to start · ₹4,000 after you approve the finished website, before launch':PKG[rec].miles):PKG[4].miles;
+  var firstYear=rec<4?inr(total+800)+'–'+inr(total+1500)+' including domain (₹800–₹1,500/yr)':PKG[4].first;
   var mismatch='';
-  if(rec<4&&need>cap){
-    mismatch='<b>Honest note on budget:</b> your budget ('+BUDGET[budget].toLowerCase()+') covers the '+PKG[cap].name+' package ('+PKG[cap].price+'), but what you selected needs '+PKG[need].name+' ('+PKG[need].price+'). You can start with '+PKG[cap].name+' — menu/services, photos, WhatsApp and maps — and add the rest later, quoted in writing before work starts. Nothing advanced is promised inside a smaller package.';
-  } else if(rec===4){
-    mismatch='<b>Why Custom:</b> a full online store with accounts/inventory, a dashboard, or advanced 3D beyond one interactive flow is assessed and quoted separately — it is not promised inside the ₹20,000 Growth package. You get a written quote and milestones before any payment.';
-  } else if(budget==='custom'&&rec<4){
-    mismatch='<b>Good news:</b> what you selected fits inside '+PKG[rec].name+' ('+PKG[rec].price+') — you do not need a custom budget for this. Anything extra later is quoted in writing first.';
+  if(rec===4){
+    mismatch='<b>Why Custom ₹20,000+:</b> what you selected goes beyond one basic immersive experience / the Growth scope — for example advanced or multiple 3D, a full online store with accounts or inventory, a dashboard, backend, automation or integrations. Such requirements are discussed, feasibility-checked and quoted in writing before work starts; they are not promised inside the ₹20,000 Growth package. You get a written quote and milestones before any payment.';
+  } else if(total>BUDGET_CAP[budget]){
+    mismatch='<b>Honest note on budget:</b> your budget ('+BUDGET[budget].toLowerCase()+') is below this recommendation ('+inr(total)+'). '
+      +(addon?'With Static/Subtle animation this would be '+inr(baseAmt)+'. ':'')
+      +(need>1&&BUDGET_CAP[budget]<PKG[need].amt?'You can start smaller — menu/services, photos, WhatsApp and maps — and add the rest later, quoted in writing before work starts. ':'')
+      +'Nothing advanced is promised inside a smaller package, and we will confirm the exact scope together before anything is finalised.';
+  } else if(budget==='custom'){
+    mismatch='<b>Good news:</b> what you selected fits inside '+PKG[rec].name+' ('+inr(total)+') — a higher budget never increases your quote, so you do not need Custom for this. Anything extra later is quoted in writing first.';
   } else if(state.anim==='immersive'&&rec===3){
-    mismatch='<b>About the 3D:</b> Growth covers one interactive/3D flow like the samples below. A larger 3D build (for example a full booking platform) would be quoted separately in writing.';
+    mismatch='<b>About the 3D:</b> Growth includes one basic immersive experience — one 360° product, seat-view or interactive hero, like the samples below. Advanced or multiple 3D would be Custom ₹20,000+, discussed, feasibility-checked and quoted in writing.';
   }
   var style=state.style;
   if(!style||style==='notsure'){
@@ -3242,7 +3282,7 @@ if (window.location.hash) scrollTopNow();
     if(sm.t===(rec===4?3:rec)) sc+=2;
     return {sm:sm,sc:sc,i:i};
   }).sort(function(a,b){return b.sc-a.sc||a.i-b.i;});
-  return {biz:biz,goals:g,need:need,rec:rec,style:style,budget:budget,notes:notes,mismatch:mismatch,samples:scored.slice(0,3).map(function(x){return x.sm;})};
+  return {biz:biz,goals:g,need:need,rec:rec,style:style,budget:budget,notes:notes,mismatch:mismatch,addon:addon,baseAmt:baseAmt,total:total,miles:miles,firstYear:firstYear,samples:scored.slice(0,3).map(function(x){return x.sm;})};
  }
  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
  function renderResult(){
@@ -3254,21 +3294,39 @@ if (window.location.hash) scrollTopNow();
     +'Preferred style: '+STYLE[r.style]+'\n'
     +'Animation: '+ANIM[state.anim]+'\n'
     +'Budget: '+BUDGET[r.budget]+'\n'
-    +'Recommended: '+p.name+(r.rec<4?' — '+p.price:' (quoted separately)')+'\n'
-    +(r.rec<4?'Please share my free personalised preview website with my shop\'s own name.':'Please discuss a custom quote for my business.');
+    +'Recommended: '+p.name+(r.addon?' + Dynamic animation':'')+(r.rec<4?' — '+inr(r.baseAmt)+(r.addon?' + '+inr(r.addon)+' animation = '+inr(r.total)+' total':' total'):' — ₹20,000+ (quoted in writing)')+'\n'
+    +'Milestones: '+r.miles+'\n'
+    +'First year: '+r.firstYear+'\n'
+    +(r.rec<4?'Please share my free personalised preview website with my shop\'s own name.':'Please discuss a custom (₹20,000+) quote for my business.');
   var samplesHtml=r.samples.map(function(sm){
     return '<a class="fyw-sample" href="'+sm.u+'" target="_blank" rel="noopener"><img src="'+sm.img+'" alt="" loading="lazy" decoding="async"><span><b>'+esc(sm.n)+'</b><span>'+esc(sm.c)+' · '+PKG[sm.t].name+' level · '+PKG[sm.t].price+'</span><span>'+STYLE[sm.st]+' · '+ANIM[sm.an]+'</span></span><span class="fyw-go">Demo ↗</span></a>';
   }).join('');
+  var animLine=r.rec===4?'Discussed, feasibility-checked and quoted in writing'
+    :r.addon?ANIM[state.anim]+' animation — +'+inr(r.addon)
+    :ANIM[state.anim]+' animation — included'+(state.anim==='dynamic'?' in '+p.name+' (no extra charge)':state.anim==='immersive'?' in Growth (one basic immersive experience)':'');
+  var itemised=r.rec<4
+    ?'<div class="fyw-itemised" id="fywItemised">'
+      +'<div class="row"><span>'+p.name+' package</span><span>'+inr(r.baseAmt)+'</span></div>'
+      +'<div class="row"><span>'+animLine+'</span><span>'+(r.addon?inr(r.addon):'Included')+'</span></div>'
+      +'<div class="row total"><span>Total</span><span>'+inr(r.total)+'</span></div>'
+      +'<div class="row"><span>Milestones</span><span>'+r.miles+'</span></div>'
+      +'</div>'
+    :'<div class="fyw-itemised" id="fywItemised">'
+      +'<div class="row"><span>Custom build</span><span>₹20,000+</span></div>'
+      +'<div class="row"><span>'+animLine+'</span><span>Quoted in writing</span></div>'
+      +'<div class="row total"><span>Total</span><span>₹20,000+ (quoted in writing)</span></div>'
+      +'</div>';
   var html='<div class="fyw-result-grid"><div class="fyw-rec">'
     +'<p class="fyw-kicker">Your recommended website</p>'
-    +'<h4>'+p.name+(r.rec<4?' — <span class="fyw-price-big">'+p.price+'</span>':'')+'</h4>'
-    +(r.rec===4?'<p class="fyw-price-big">Quoted separately</p>':'')
+    +'<h4>'+p.name+(r.addon?' + Dynamic':'')+' — <span class="fyw-price-big">'+(r.rec<4?inr(r.total):'₹20,000+')+'</span></h4>'
+    +(r.rec===4?'<p class="fyw-price-big">Quoted in writing</p>':'')
+    +itemised
     +'<dl>'
     +'<dt>For</dt><dd>'+BIZ[r.biz]+'</dd>'
     +'<dt>Style</dt><dd>'+STYLE[r.style]+'</dd>'
     +'<dt>Animation</dt><dd>'+ANIM[state.anim]+'</dd>'
     +'<dt>Timeline</dt><dd>'+p.time+'</dd>'
-    +'<dt>First year</dt><dd>'+p.first+'</dd>'
+    +'<dt>First year</dt><dd>'+r.firstYear+'</dd>'
     +'</dl>'
     +'<p style="font-weight:800;margin-bottom:8px">Included</p><ul>'
     +p.feats.map(function(f){return '<li>'+esc(f)+'</li>';}).join('')
