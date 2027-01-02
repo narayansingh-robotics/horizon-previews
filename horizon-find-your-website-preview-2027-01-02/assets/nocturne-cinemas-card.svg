@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070a24"/><stop offset="1" stop-color="#02030d"/></linearGradient>
+<radialGradient id="scr" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#2b2f6e"/><stop offset=".55" stop-color="#141740"/><stop offset="1" stop-color="#090b28"/></radialGradient>
+<linearGradient id="seat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d92b36"/><stop offset="1" stop-color="#7d1019"/></linearGradient>
+</defs>
+<rect width="1200" height="760" fill="url(#bg)"/>
+<rect x="330" y="70" width="540" height="300" rx="14" fill="url(#scr)" stroke="#e8c97a" stroke-opacity=".35"/>
+<circle cx="600" cy="205" r="74" fill="#f4d488"/>
+<circle cx="568" cy="188" r="68" fill="#101338"/>
+<text x="600" y="335" text-anchor="middle" font-family="Georgia,serif" font-size="30" letter-spacing="8" fill="#f5ead2">THE LAST LIGHT</text>
+<g fill="#e8c97a" opacity=".8"><rect x="120" y="120" width="8" height="180" rx="4"/><rect x="1072" y="120" width="8" height="180" rx="4"/><rect x="180" y="150" width="6" height="150" rx="3" opacity=".55"/><rect x="1014" y="150" width="6" height="150" rx="3" opacity=".55"/></g>
+<g>
+<script type="text/ecmascript"><![CDATA[]]></script>
+</g>
+<g fill="url(#seat)">
+<!-- rows of seats, perspective -->
+<g id="r"></g>
+</g>
+<g fill="url(#seat)" stroke="#4d0a10" stroke-width="2">
+<rect x="250" y="430" width="52" height="42" rx="10"/><rect x="320" y="430" width="52" height="42" rx="10"/><rect x="390" y="430" width="52" height="42" rx="10"/><rect x="460" y="430" width="52" height="42" rx="10"/><rect x="530" y="430" width="52" height="42" rx="10"/><rect x="600" y="430" width="52" height="42" rx="10"/><rect x="670" y="430" width="52" height="42" rx="10"/><rect x="740" y="430" width="52" height="42" rx="10"/><rect x="810" y="430" width="52" height="42" rx="10"/><rect x="880" y="430" width="52" height="42" rx="10"/>
+<rect x="210" y="495" width="62" height="52" rx="12"/><rect x="292" y="495" width="62" height="52" rx="12"/><rect x="374" y="495" width="62" height="52" rx="12"/><rect x="456" y="495" width="62" height="52" rx="12"/><rect x="538" y="495" width="62" height="52" rx="12"/><rect x="620" y="495" width="62" height="52" rx="12" fill="#f7ead0"/><rect x="702" y="495" width="62" height="52" rx="12"/><rect x="784" y="495" width="62" height="52" rx="12"/><rect x="866" y="495" width="62" height="52" rx="12"/><rect x="948" y="495" width="62" height="52" rx="12"/>
+<rect x="160" y="575" width="76" height="66" rx="14"/><rect x="258" y="575" width="76" height="66" rx="14"/><rect x="356" y="575" width="76" height="66" rx="14"/><rect x="454" y="575" width="76" height="66" rx="14"/><rect x="552" y="575" width="76" height="66" rx="14"/><rect x="650" y="575" width="76" height="66" rx="14"/><rect x="748" y="575" width="76" height="66" rx="14"/><rect x="846" y="575" width="76" height="66" rx="14"/><rect x="944" y="575" width="76" height="66" rx="14"/>
+</g>
+<text x="600" y="725" text-anchor="middle" font-family="Georgia,serif" font-size="34" letter-spacing="12" fill="#f5ead2">NOCTURNE</text>
+</svg>
