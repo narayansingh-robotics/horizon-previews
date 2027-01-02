@@ -1010,6 +1010,7 @@ html[data-theme="light"] .plan-custom{color:#fff;box-shadow:0 0 0 1px rgba(201,1
 html[data-theme="light"] .plan-custom .for,html[data-theme="light"] .plan-custom ul{color:#e9dfcd}
 html[data-theme="light"] .plan-custom .quote-note{color:#ffe9b8}
 .fyw-why{color:var(--accent);font-weight:700;font-size:.86rem}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}
 </style></noscript>
@@ -1138,7 +1139,7 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
     <a href="#home" data-nav="home"><span class="s-txt"><span class="s-name">Home</span><span class="s-sub">Start here</span></span><span class="s-arr" aria-hidden="true">→</span></a>
     <a href="#about" data-nav="about"><span class="s-txt"><span class="s-name">About</span><span class="s-sub">The studio &amp; how it works</span></span><span class="s-arr" aria-hidden="true">→</span></a>
     <a href="#samples" data-nav="samples"><span class="s-txt"><span class="s-name">Samples</span><span class="s-sub">Live demo websites</span></span><span class="s-arr" aria-hidden="true">→</span></a>
-    <a href="#findYourWebsite" data-fyw-link><span class="s-txt"><span class="s-name">Find your website</span><span class="s-sub">5 quick questions, honest recommendation</span></span><span class="s-arr" aria-hidden="true">→</span></a>
+    <a href="#findYourWebsite" data-fyw-link><span class="s-txt"><span class="s-name">Find your website</span><span class="s-sub">Five quick questions, plus one extra step for advanced projects</span></span><span class="s-arr" aria-hidden="true">→</span></a>
     <a href="#packages" data-nav="packages"><span class="s-txt"><span class="s-name">Packages</span><span class="s-sub">₹5,000 · ₹15,000 · ₹20,000 · ₹20,000+</span></span><span class="s-arr" aria-hidden="true">→</span></a>
     <a href="#qa" data-nav="qa"><span class="s-txt"><span class="s-name">Q&amp;A</span><span class="s-sub">Common questions</span></span><span class="s-arr" aria-hidden="true">→</span></a>
   </div>
@@ -1241,7 +1242,7 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
    <p class="sec-tag">Find your website</p>
    <h2 id="fywIntroTitle" style="font-size:clamp(2.15rem,3.2vw,3.35rem);font-weight:800;letter-spacing:-.03em">What kind of website <em style="color:var(--accent)">suits your business?</em></h2>
    <p style="color:var(--ink2);margin-top:16px;font-size:1.05rem;max-width:56ch">From a simple online visiting card to an interactive online store, choose what works for your business, your customers and your budget. Not every shop needs a 3D website — and a simple website can still look premium.</p>
-   <p style="color:var(--muted);margin-top:10px;max-width:56ch">Answer five simple questions to discover your recommended website design — package, style, animation level and matching samples.</p>
+   <p style="color:var(--muted);margin-top:10px;max-width:56ch">Answer five quick questions (plus one extra step for advanced projects) to discover your recommended website design — package, style, animation level and matching samples.</p>
    <div class="fyw-actions">
     <a class="btn btn-accent" href="#findYourWebsite" data-fyw-link>Find my website <span class="arr" aria-hidden="true">&rarr;</span></a>
     <a class="btn btn-ghost" href="https://wa.me/919211226933?text=Hello%20Narayan%2C%20I%20want%20a%20free%20personalised%20preview%20website%20for%20my%20business." target="_blank" rel="noopener">Get my free preview</a>
@@ -1270,17 +1271,19 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
     <div class="compare-card reveal">
       <div>
         <p class="sec-tag">Compare before you choose</p>
-        <h2>See one café in <em>all 3 plans</em></h2>
+        <h2>See one café in <em>all 3 base plans</em></h2>
         <p>Open the same café website as Starter, Business and Growth, side by side — so you can see exactly what each package adds before you spend anything. Then ask for a free personalised preview with your own shop's name.</p>
         <div class="hero-cta" style="margin-top:26px">
           <a class="btn btn-accent" href="https://narayansingh-robotics.github.io/cafe-plan-comparison/" target="_blank" rel="noopener">Compare all 3 plans live <span class="arr" aria-hidden="true">↗</span></a>
           <a class="btn btn-ghost" href="https://wa.me/919211226933?text=Hello%20Narayan%2C%20I%20want%20a%20free%20personalised%20preview%20website%20for%20my%20business." target="_blank" rel="noopener">Get my free preview</a>
         </div>
       </div>
-      <div class="compare-tiers" aria-hidden="true">
+      <div class="compare-tiers">
         <div class="compare-tier"><span><b>Starter</b> · one page, menu, WhatsApp</span><span>₹5,000</span></div>
         <div class="compare-tier"><span><b>Business</b> · up to 5 pages, booking form</span><span>₹15,000</span></div>
         <div class="compare-tier"><span><b>Growth</b> · ordering flow, payment link</span><span>₹20,000</span></div>
+        <div class="compare-tier"><span><b>Starter + Dynamic</b> · optional visual upgrade on Starter</span><span>₹8,000</span></div>
+        <div class="compare-tier"><span><b>Custom</b> · advanced functionality / 3D, quoted individually</span><span>₹20,000+</span></div>
       </div>
     </div>
   </div>
@@ -1343,7 +1346,7 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
    <div class="fyw-step" data-fyw-step="2">
     <h4>2. What should your website help you achieve?</h4>
     <p class="fyw-sub">Choose as many as you like. We will recommend only what your business actually needs — nothing extra to manage.</p>
-    <div class="fyw-chips"><button type="button" class="fyw-chip" data-fyw-goal="find" aria-pressed="false">Help customers find my business</button><button type="button" class="fyw-chip" data-fyw-goal="menu" aria-pressed="false">Show menu / services &amp; prices</button><button type="button" class="fyw-chip" data-fyw-goal="whatsapp" aria-pressed="false">Receive WhatsApp enquiries</button><button type="button" class="fyw-chip" data-fyw-goal="booking" aria-pressed="false">Accept appointment / table bookings</button><button type="button" class="fyw-chip" data-fyw-goal="orders" aria-pressed="false">Receive online orders</button><button type="button" class="fyw-chip" data-fyw-goal="sell" aria-pressed="false">Sell products online</button><button type="button" class="fyw-chip" data-fyw-goal="brand" aria-pressed="false">Build a premium brand image</button><button type="button" class="fyw-chip" data-fyw-goal="portfolio" aria-pressed="false">Showcase my previous work</button><button type="button" class="fyw-chip" data-fyw-goal="leads" aria-pressed="false">Generate leads / enquiries</button><button type="button" class="fyw-chip" data-fyw-goal="interactive" aria-pressed="false">Create an interactive / 3D experience</button><button type="button" class="fyw-chip" data-fyw-goal="notsure" aria-pressed="false">I&rsquo;m not sure — recommend something</button></div>
+    <div class="fyw-chips"><button type="button" class="fyw-chip" data-fyw-goal="find" aria-pressed="false">Help customers find my business</button><button type="button" class="fyw-chip" data-fyw-goal="menu" aria-pressed="false">Show menu / services &amp; prices</button><button type="button" class="fyw-chip" data-fyw-goal="whatsapp" aria-pressed="false">Receive WhatsApp enquiries</button><button type="button" class="fyw-chip" data-fyw-goal="booking" aria-pressed="false">Accept appointment / table bookings</button><button type="button" class="fyw-chip" data-fyw-goal="orders" aria-pressed="false">Receive online orders</button><button type="button" class="fyw-chip" data-fyw-goal="sell" aria-pressed="false">Sell products online</button><button type="button" class="fyw-chip" data-fyw-goal="brand" aria-pressed="false">Build a premium brand image</button><button type="button" class="fyw-chip" data-fyw-goal="portfolio" aria-pressed="false">Showcase my previous work</button><button type="button" class="fyw-chip" data-fyw-goal="leads" aria-pressed="false">Generate leads / enquiries</button><button type="button" class="fyw-chip" data-fyw-goal="interactive" aria-pressed="false">Create an interactive / 3D experience</button><button type="button" class="fyw-chip" data-fyw-goal="advanced" aria-pressed="false">Customer accounts / dashboard / inventory</button><button type="button" class="fyw-chip" data-fyw-goal="notsure" aria-pressed="false">I&rsquo;m not sure — recommend something</button></div>
    </div>
 
    <div class="fyw-step" data-fyw-step="3">
@@ -2075,8 +2078,8 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
         <button type="button" data-quote-plan="custom" aria-pressed="false">Custom ₹20,000+</button>
       </div>
       <div class="p3-quote" id="quoteBox" aria-live="polite"></div>
-      <label style="display:flex;gap:10px;align-items:center;margin-top:18px;font-weight:700"><input type="checkbox" id="quoteMaintenance" style="width:22px;height:22px"> Add optional maintenance to the sample (₹499/month or ₹4,999/year)</label>
-      <div class="p3-actions"><button class="btn btn-accent" id="quotePrint" type="button">Print / save sample quote</button><button class="btn btn-dark" id="quoteCopy" type="button">Copy sample quote</button><span id="quoteStatus" role="status" aria-live="polite"></span></div>
+      <label style="display:flex;gap:10px;align-items:center;margin-top:18px;font-weight:700"><input type="checkbox" id="quoteMaintenance" aria-label="Add optional maintenance to the sample quote" style="width:22px;height:22px"> Add optional maintenance to the sample (₹499/month or ₹4,999/year)</label>
+      <div class="p3-actions"><button class="btn btn-accent" id="quotePrint" type="button">Print / save sample quote</button><button class="btn btn-dark" id="quoteCopy" type="button">Copy sample quote</button><button class="btn btn-dark" id="quoteReset" type="button">Reset choices</button><span id="quoteStatus" role="status" aria-live="polite"></span></div>
       <p class="p3-note">Maintenance is optional and off by default. Domain is paid at actual cost in your name. Standard hosting carries no extra studio charge.</p>
     </div>
     <div class="page-cta center reveal">
@@ -2139,6 +2142,7 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
         <p>Before you pay anything, your <strong>package, total price, milestones, timeline and refund terms are confirmed in writing</strong> on WhatsApp or email — and you can first ask for a <strong>free personalised preview with your shop's own name</strong> and an <strong>optional 15-minute video call</strong>. After paying the first milestone you get an <strong>instant booking acknowledgement</strong> here; your <strong>invoice/receipt is issued on WhatsApp/email after your UTR is verified</strong>, within 2 working hours (Mon–Sat, 10 AM–10 PM). You approve the finished website on a preview link, pay the final milestone, and we launch on your domain within 4 working hours (Mon–Sat, 10 AM–10 PM) — then hand over your domain, admin/access, website files and counter QR code.</p>
       </div>
 
+      <div class="pay-box" id="pkgInvalid" role="alert" hidden><h3>Please choose your package</h3><p>That booking link did not name a valid package, so nothing is selected for payment yet. Choose Starter, Starter + Dynamic, Business or Growth above — the amount will update before you pay.</p></div>
       <div class="pay-box" id="payBox">
         <h3>Pay <span id="payAmount">₹2,500</span> by UPI</h3>
         <p>Scan the QR code with GPay, PhonePe, Paytm or any UPI app — or tap the button below on this phone. The amount is filled in for you.</p>
@@ -2155,7 +2159,7 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
               <button class="copy-btn" id="copyUpi" type="button">Copy UPI ID</button>
             </div>
             <p class="pay-apps">Paying to: <strong>Narayan Singh</strong> · GPay / PhonePe / Paytm / any UPI app</p>
-            <div style="margin-top:16px"><a class="btn btn-accent" id="openUpi" href="#">Open UPI app — pay <span id="openUpiAmount">₹2,500</span></a></div>
+            <div style="margin-top:16px"><a class="btn btn-accent" id="openUpi" href="#">Open UPI app — pay <span id="openUpiAmount">₹2,500</span></a></div><p class="hint">If the payment fails or you cancel it in your UPI app, do not submit a UTR — simply try again or message us on WhatsApp. Only submit after a successful payment; duplicate payments are refunded after verification.</p>
           </div>
         </div>
         <p class="payee-note"><strong>Why the numbers are different:</strong> payments are received by <strong>Narayan Singh, founder of Horizon Web Studio</strong> — that is the name your UPI app will show. Our WhatsApp business number (9211226933) is for messages; the UPI ID is linked to the founder's bank account, so the numbers are different. Always check the payee name shows <strong>Narayan Singh</strong> before confirming.</p>
@@ -2356,7 +2360,7 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
         <li><strong>Growth:</strong> first preview in 4–5 days, live in 9–10 days</li>
         <li><strong>Custom:</strong> timeline confirmed in writing after a short scoping discussion</li>
       </ul>
-      <p>Timelines start once we receive your complete details and photos.</p>
+      <p>Timelines start once we receive your complete details and photos. If content or feedback is delayed from your side, the launch date shifts by the waiting time and we will tell you the revised date in writing. If anything is delayed from our side, we will inform you on WhatsApp before the deadline; your 7-day first-payment refund right stays exactly as written below.</p>
       <h2>Changes</h2>
       <p><strong>Two combined rounds of changes</strong> are included in every package before launch — send all your changes together in each round. Extra revision rounds and extra features outside your package are <strong>quoted clearly before work begins</strong> — no surprise charges.</p>
       <h2>Domain and ownership</h2>
@@ -2392,7 +2396,6 @@ html[data-theme="light"] .sample-tags .t-cat{border-color:#d8c5a3;color:#5c4a33}
         <a href="mailto:hello@horizonmarketinsights.com">hello@horizonmarketinsights.com</a>
         <a href="https://www.instagram.com/horizonwebstudio.in/" target="_blank" rel="noopener">Instagram: @horizonwebstudio.in</a>
         <a href="https://www.google.com/maps/search/?api=1&amp;query=Horizon+Web+Studio+Gurugram" target="_blank" rel="noopener">Find us on Google</a>
-        <span class="foot-hours">Hours: Mon–Sat, 10 AM–10 PM</span>
       </div>
     </div>
     <p class="terms">Simple terms: <span id="footerTermsPay">pay in milestones as you approve each stage — never full payment upfront</span>. Two combined revision rounds included in every package; extra rounds quoted before work. Your domain is registered in your own name at actual cost. Maintenance is optional. 30-day technical warranty included.</p>
@@ -2688,6 +2691,12 @@ document.addEventListener("click", function(e){
   if (!a) return;
   var href = a.getAttribute("href");
   if (!href || href === "#") return;
+  if (href === "#findYourWebsite") {
+    e.preventDefault(); showPage("home"); setPageHash("findYourWebsite");
+    var el = document.getElementById("findYourWebsite");
+    if (el) setTimeout(function(){ el.scrollIntoView({behavior:"smooth"}); }, 30);
+    return;
+  }
   var page = resolvePage(href);
   if (!page) return;
   e.preventDefault();
@@ -2702,6 +2711,12 @@ document.addEventListener("click", function(e){
 /* Back / forward buttons and a pasted #page link still work. A hashchange
    caused by our own fallback above is ignored — the page already switched. */
 function syncFromHash(){
+  if (window.location.hash === "#findYourWebsite") {
+    showPage("home");
+    var el = document.getElementById("findYourWebsite");
+    if (el) setTimeout(function(){ el.scrollIntoView(); }, 30);
+    return;
+  }
   var page = pageFromHash();
   if (page === "samples" && typeof setSampleFilter === "function") {
     setSampleFilter(sampleFilterFromHash() || "all", { updateHash: false });
@@ -2741,7 +2756,7 @@ function renderCheckout(){
   document.getElementById("payAmount").textContent = inr(due);
   document.getElementById("openUpiAmount").textContent = inr(due);
   document.getElementById("upiIdText").textContent = PAYMENT_CONFIG.upiId;
-  document.getElementById("openUpi").href = upiLink();
+  if (window.__invalidPkg) { document.getElementById("openUpi").removeAttribute("href"); } else { document.getElementById("openUpi").href = upiLink(); }
   var qrEl = document.getElementById("qr");
   qrEl.innerHTML = "";
   if (window.QRCode) {
@@ -2763,6 +2778,7 @@ function setPackage(pkg, opts){
   try { window.localStorage.setItem("horizonPkg", state.pkg); } catch (e) {}
   if (window.__syncStarterCard) window.__syncStarterCard(state.pkg === "starter-dynamic");
   if (window.__setQuotePlan) window.__setQuotePlan(state.pkg);
+  if (window.__invalidPkg) { window.__invalidPkg = false; var b=document.getElementById("pkgInvalid"); if(b)b.hidden=true; var sub=document.getElementById("submitOrder"); if(sub)sub.disabled=false; var u=document.getElementById("openUpi"); if(u)u.removeAttribute("aria-disabled"); }
   renderCheckout();
   if (opts.updateUrl) {
     try { window.history.pushState(null, "", "?pkg=" + state.pkg + "#book"); } catch (e) {}
@@ -3353,8 +3369,20 @@ if (!reduceMotion && finePointer) {
   }
   /* Direct booking link (?pkg=...#book) lands on Book with the
      package preselected; heading at top, clear of the sticky nav. */
-  showPage((urlPkg && PACKAGES[urlPkg]) ? "book" : pageFromHash());
-  if (window.location.hash || urlPkg) { scrollTopNow(); setTimeout(scrollTopNow, 120); setTimeout(scrollTopNow, 400); }
+  var invalidPkg = urlPkg && !PACKAGES[urlPkg];
+  if (invalidPkg) window.__invalidPkg = true;
+  showPage((urlPkg) ? "book" : pageFromHash());
+  if (invalidPkg) {
+    document.querySelectorAll('input[name="pkgChoice"]').forEach(function(r){ r.checked = false; });
+    var b = document.getElementById("pkgInvalid"); if (b) b.hidden = false;
+    var u = document.getElementById("openUpi"); if (u) { u.removeAttribute("href"); u.setAttribute("aria-disabled","true"); }
+    var sub = document.getElementById("submitOrder"); if (sub) sub.disabled = true;
+    window.__invalidPkg = true;
+  }
+  if (window.location.hash === "#findYourWebsite") {
+    var scrollFinder = function(){ var el = document.getElementById("findYourWebsite"); if (el) el.scrollIntoView(); };
+    setTimeout(scrollFinder, 60); setTimeout(scrollFinder, 350);
+  } else if (window.location.hash || urlPkg) { scrollTopNow(); setTimeout(scrollTopNow, 120); setTimeout(scrollTopNow, 400); }
 })();
 </script>
 
@@ -3373,9 +3401,10 @@ if (!reduceMotion && finePointer) {
  });
  function inr(n){return '₹'+n.toLocaleString('en-IN')}
  var current='starter';
+ function personalLines(){var q=window.__personalQuote;if(!q||q.plan!==current)return[];return ['Personalised for: '+q.business,'Goals: '+q.goals,'Preferred style: '+q.style,'Animation: '+q.animation];}
  function quoteText(){
   var p=plans[current],maint=document.getElementById('quoteMaintenance').checked;
-  var lines=['Horizon Web Studio — Sample quote (Sample only)','Package: '+p.name+' — '+(p.fee?inr(p.fee):inr(PRICING.customFrom)+'+ (quoted in writing)'),p.time,'Milestones:'];
+  var lines=['Horizon Web Studio — '+(personalLines().length?'Personalised quote':'Sample quote')+' (confirmed in writing before payment)'].concat(personalLines()).concat(['Package: '+p.name+' — '+(p.fee?inr(p.fee):inr(PRICING.customFrom)+'+ (quoted in writing)'),p.time,'Milestones:']);
   p.milestones.forEach(function(m){lines.push('- '+m[0]+(m[1]?': '+inr(m[1]):''))});
   lines.push('Domain: ₹'+PRICING.domain.min.toLocaleString('en-IN')+'–₹'+PRICING.domain.max.toLocaleString('en-IN')+'/year at actual cost, in your name','Standard hosting: no extra studio charge','First-year total without maintenance: '+p.first,'First-year total with annual maintenance (₹'+PRICING.maintenance.annual.toLocaleString('en-IN')+'/year): '+p.firstMaint,'Maintenance monthly plan instead: ₹'+PRICING.maintenance.monthly+'/month = ₹'+(PRICING.maintenance.monthly*12).toLocaleString('en-IN')+'/year');
   lines.push(maint?'Optional maintenance: ADDED to this sample (annual ₹'+PRICING.maintenance.annual.toLocaleString('en-IN')+'/year in the total above)':'Optional maintenance: not added to this sample');
@@ -3385,7 +3414,7 @@ if (!reduceMotion && finePointer) {
  function renderQuote(){
   var p=plans[current],maint=document.getElementById('quoteMaintenance').checked;
   var rows=p.milestones.map(function(m){return '<tr><td>'+m[0]+'</td><td>'+(m[1]?inr(m[1]):'Quoted in writing')+'</td></tr>'}).join('');
-  document.getElementById('quoteBox').innerHTML='<p class="p3-meta">Sample only · '+p.name+'</p><h3 style="margin:8px 0">'+p.name+' sample quote — '+(p.fee?inr(p.fee):inr(PRICING.customFrom)+'+ (quoted in writing)')+'</h3><p>'+p.time+'</p><table><tbody>'+rows+'<tr><td>Domain (your name, actual cost)</td><td>₹'+PRICING.domain.min.toLocaleString('en-IN')+'–₹'+PRICING.domain.max.toLocaleString('en-IN')+'/year</td></tr><tr><td>Standard hosting</td><td>No extra studio charge</td></tr><tr><td><strong>First-year total without maintenance</strong></td><td><strong>'+p.first+'</strong></td></tr><tr><td>Optional maintenance (annual plan)</td><td>'+(maint?'<strong>Added — ₹'+PRICING.maintenance.annual.toLocaleString('en-IN')+'/year</strong>':'₹'+PRICING.maintenance.annual.toLocaleString('en-IN')+'/year if added')+'</td></tr><tr><td><strong>First-year total with annual maintenance</strong></td><td><strong>'+p.firstMaint+'</strong></td></tr></tbody></table><p class="p3-note">Maintenance monthly plan instead: ₹'+PRICING.maintenance.monthly+'/month = ₹'+(PRICING.maintenance.monthly*12).toLocaleString('en-IN')+'/year. Two combined revision rounds included; extra rounds quoted before work.</p>';
+  var pl=personalLines();document.getElementById('quoteBox').innerHTML='<p class="p3-meta">'+(pl.length?'Personalised from your Find Your Website answers · ':'Sample only · ')+p.name+'</p><h3 style="margin:8px 0">'+p.name+(pl.length?' personalised quote':' sample quote')+' — '+(p.fee?inr(p.fee):inr(PRICING.customFrom)+'+ (quoted in writing)')+'</h3>'+(pl.length?'<div class="p3-personal" id="quotePersonal">'+pl.map(function(x){return '<p style="margin:4px 0">'+x.replace(/</g,'&lt;')+'</p>'}).join('')+'</div>':'')+'<p>'+p.time+'</p><table><tbody>'+rows+'<tr><td>Domain (your name, actual cost)</td><td>₹'+PRICING.domain.min.toLocaleString('en-IN')+'–₹'+PRICING.domain.max.toLocaleString('en-IN')+'/year</td></tr><tr><td>Standard hosting</td><td>No extra studio charge</td></tr><tr><td><strong>First-year total without maintenance</strong></td><td><strong>'+p.first+'</strong></td></tr><tr><td>Optional maintenance (annual plan)</td><td>'+(maint?'<strong>Added — ₹'+PRICING.maintenance.annual.toLocaleString('en-IN')+'/year</strong>':'₹'+PRICING.maintenance.annual.toLocaleString('en-IN')+'/year if added')+'</td></tr><tr><td><strong>First-year total with annual maintenance</strong></td><td><strong>'+p.firstMaint+'</strong></td></tr></tbody></table><p class="p3-note">Maintenance monthly plan instead: ₹'+PRICING.maintenance.monthly+'/month = ₹'+(PRICING.maintenance.monthly*12).toLocaleString('en-IN')+'/year. Two combined revision rounds included; extra rounds quoted before work.</p>';
  }
  function setQuotePlan(key){
   if(!plans[key])return;
@@ -3393,7 +3422,7 @@ if (!reduceMotion && finePointer) {
   document.querySelectorAll('[data-quote-plan]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.quotePlan===key?'true':'false')});
   renderQuote();
  }
- window.__setQuotePlan=setQuotePlan;
+ window.__setQuotePlan=setQuotePlan;window.__refreshQuote=renderQuote;window.__quoteText=quoteText;
  document.querySelectorAll('[data-quote-plan]').forEach(function(b){b.addEventListener('click',function(){
    setQuotePlan(b.dataset.quotePlan);
    /* Sync card + booking (Custom has no booking radio — quote only). */
@@ -3403,6 +3432,7 @@ if (!reduceMotion && finePointer) {
  /* Start in sync with the shared package state. */
  if(window.state&&plans[state.pkg])setQuotePlan(state.pkg);
  var qm=document.getElementById('quoteMaintenance'); if(qm){qm.addEventListener('change',renderQuote);renderQuote();}
+ var qr=document.getElementById('quoteReset'); if(qr)qr.addEventListener('click',function(){window.__personalQuote=null;var m=document.getElementById('quoteMaintenance');if(m)m.checked=false;setQuotePlan('starter');if(window.setPackage)window.setPackage('starter');document.getElementById('quoteStatus').textContent='Choices reset — sample quote.';});
  var qc=document.getElementById('quoteCopy'); if(qc)qc.addEventListener('click',function(){navigator.clipboard.writeText(quoteText()).then(function(){document.getElementById('quoteStatus').textContent='Sample quote copied.';});});
  var qp=document.getElementById('quotePrint'); if(qp)qp.addEventListener('click',function(){var d=document.createElement('div');d.className='p3-print';d.innerHTML='<h1>Horizon Web Studio</h1><pre style="white-space:pre-wrap;font:inherit">'+quoteText().replace(/</g,'&lt;')+'</pre>';document.body.appendChild(d);window.print();setTimeout(function(){d.remove()},500);});
 })();
@@ -3417,7 +3447,7 @@ if (!reduceMotion && finePointer) {
  var DEPTH={basic:'One basic immersive experience',multiple:'Multiple interactive 3D models',advanced:'Advanced cinematic environment'};
  var ADV={accounts:'customer login / accounts',inventory:'inventory management',dashboard:'admin dashboard',backend:'database / backend system',integrations:'third-party API integrations',automation:'AI chatbot / business automation'};
  var BIZ={cafe:'Café / Restaurant',salon:'Salon / Beauty',retail:'Retail / Kirana',bakery:'Bakery / Sweets',gym:'Gym / Fitness',clinic:'Clinic / Healthcare',boutique:'Boutique / Store',property:'Property / Hospitality',other:'Other local business'};
- var GOAL={find:'Help customers find my business',menu:'Show menu / services & prices',whatsapp:'Receive WhatsApp enquiries',booking:'Accept appointment / table bookings',orders:'Receive online orders',sell:'Sell products online',brand:'Build a premium brand image',portfolio:'Showcase my previous work',leads:'Generate leads / enquiries',interactive:'Create an interactive / 3D experience',notsure:'Not sure — recommend something'};
+ var GOAL={find:'Help customers find my business',menu:'Show menu / services & prices',whatsapp:'Receive WhatsApp enquiries',booking:'Accept appointment / table bookings',orders:'Receive online orders',sell:'Sell products online',brand:'Build a premium brand image',portfolio:'Showcase my previous work',leads:'Generate leads / enquiries',interactive:'Create an interactive / 3D experience',advanced:'Customer accounts / dashboard / inventory',notsure:'Not sure — recommend something'};
  var STYLE={clean:'Clean & Minimal',bright:'Bright & Friendly',premium:'Premium Dark & Gold',bold:'Bold & Modern',elegant:'Elegant Editorial',traditional:'Traditional Indian',cinematic:'Cinematic',notsure:'Recommend for me'};
  var ANIM={static:'Static',subtle:'Subtle',dynamic:'Dynamic',immersive:'Immersive / 3D'};
  var BUDGET={starter:'Around '+inr(PRICING.packages.starter.price),dynamic:'Around '+inr(PRICING.packages['starter-dynamic'].price)+'–₹10,000',business:'Around '+inr(PRICING.packages.business.price),growth:'Around '+inr(PRICING.packages.growth.price),custom:inr(PRICING.customFrom)+'+ Custom',notsure:'Not sure — recommend'};
@@ -3476,6 +3506,7 @@ if (!reduceMotion && finePointer) {
   if(state.depth==='multiple')customReasons.push('multiple interactive 3D models');
   if(state.depth==='advanced')customReasons.push('an advanced cinematic 3D environment');
   advList.forEach(function(k){customReasons.push(ADV[k]);});
+  if(g.indexOf('advanced')>-1&&!advList.length)customReasons.push('customer accounts / dashboard / inventory');
   var rec=customReasons.length?4:need;
   /* Animation pricing: Static/Subtle included everywhere; Dynamic
      +₹3,000 on Starter only (included in Business/Growth — never
@@ -3541,7 +3572,7 @@ if (!reduceMotion && finePointer) {
     +(r.rec<4?'Please share my free personalised preview website with my shop\'s own name.':'Please discuss a custom ('+inr(PRICING.customFrom)+'+) quote for my business.');
   var samplesHtml=r.samples.map(function(sm){
     var why=sm.why&&sm.why.length?'Matches '+sm.why.join(' + '):'Closest match for your choices';
-    return '<a class="fyw-sample" href="'+sm.u+'" target="_blank" rel="noopener"><img src="'+sm.img+'" alt="" loading="lazy" decoding="async"><span><b>'+esc(sm.n)+'</b><span>'+esc(sm.c)+' · '+PKG[sm.t].name+' level · '+PKG[sm.t].price+'</span><span>'+STYLE[sm.st]+' · '+ANIM[sm.an]+'</span><span class="fyw-why">'+esc(why)+'</span></span><span class="fyw-go">Demo ↗</span></a>';
+    return '<a class="fyw-sample" href="'+sm.u+'" target="_blank" rel="noopener"><img src="'+sm.img+'" alt="'+esc(sm.n)+' sample website preview" loading="lazy" decoding="async"><span><b>'+esc(sm.n)+'</b><span>'+esc(sm.c)+' · '+PKG[sm.t].name+' level · '+PKG[sm.t].price+'</span><span>'+STYLE[sm.st]+' · '+ANIM[sm.an]+'</span><span class="fyw-why">'+esc(why)+'</span></span><span class="fyw-go">Demo ↗</span></a>';
   }).join('');
   var animLine=r.rec===4?'Discussed, feasibility-checked and quoted in writing'
     :r.addon?ANIM[state.anim]+' animation — +'+inr(r.addon)
@@ -3577,6 +3608,7 @@ if (!reduceMotion && finePointer) {
     +(r.mismatch?'<div class="fyw-mismatch">'+r.mismatch+'</div>':'')
     +'<div class="fyw-actions">'
     +'<a class="btn btn-wa" id="fywWhatsApp" href="https://wa.me/'+WA+'?text='+encodeURIComponent(waText)+'" target="_blank" rel="noopener">Get my free personalised preview</a>'
+    +'<button type="button" class="btn btn-ghost" id="fywQuote">See my personalised quote</button>'
     +'<a class="btn btn-ghost" href="#samples">Explore all options</a>'
     +'<button type="button" class="btn btn-ghost" id="fywChange">Change answers</button>'
     +'</div>'
@@ -3587,11 +3619,20 @@ if (!reduceMotion && finePointer) {
   var box=document.getElementById('fywResult');
   box.innerHTML=html; box.classList.add('on');
   document.getElementById('fywChange').addEventListener('click',function(){showStep(1);});
+  var planKey=r.rec===1?(r.addon?'starter-dynamic':'starter'):r.rec===2?'business':r.rec===3?'growth':'custom';
+  window.__personalQuote={plan:planKey,business:BIZ[r.biz],goals:goalText,style:STYLE[r.style],animation:ANIM[state.anim]};
+  document.getElementById('fywQuote').addEventListener('click',function(){
+    if(planKey!=='custom'&&window.setPackage)window.setPackage(planKey);
+    if(window.__setQuotePlan)window.__setQuotePlan(planKey);
+    if(window.__refreshQuote)window.__refreshQuote();
+    location.hash='packages';
+    setTimeout(function(){var q=document.getElementById('sampleQuote');if(q)q.scrollIntoView({behavior:'smooth',block:'start'});},120);
+  });
   return r;
  }
  function needsConditional(){
   var g=goals();
-  return state.anim==='immersive'||g.indexOf('sell')>-1||g.indexOf('interactive')>-1;
+  return state.anim==='immersive'||g.indexOf('sell')>-1||g.indexOf('interactive')>-1||g.indexOf('advanced')>-1;
  }
  function stepSequence(){
   /* Budget is always last; the conditional advanced step (5)
